@@ -1,0 +1,31 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next
+/.next/
+/out/
+next-env.d.ts
+
+# Upstream logo repos, cloned by scripts/fetch-sources.sh (~380 MB).
+# Never committed: the pipeline regenerates public/logos from them, and
+# re-cloning keeps us in sync with upstream brand removals.
+/_sources/
+
+# Intermediate classification batches. overrides.json IS committed —
+# it holds the hand-vetted category assignments and must survive a rebuild.
+/_classify/batch-*.json
+/_classify/result-*.json
+
+# misc
+.DS_Store
+*.pem
+/coverage
+.env*
+!.env.example
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.vercel
+*.tsbuildinfo

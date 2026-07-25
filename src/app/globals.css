@@ -1,0 +1,229 @@
+@import "tailwindcss";
+
+/* ============================================================
+   BrandVault design tokens
+
+   The site displays 4,772 brand palettes at once. Chrome is
+   therefore pure white and near-black — literally #ffffff, no
+   warm tint — so nothing competes with the logos. Amber appears
+   only where it carries meaning: selection, focus, active filter.
+   ============================================================ */
+
+@theme {
+  /* -- colour ------------------------------------------------ */
+  --color-bg:        oklch(1 0 0);          /* pure white, chroma 0 */
+  --color-surface:   oklch(0.985 0 0);      /* recessed wells */
+  --color-ink:       oklch(0.18 0 0);       /* headings, primary text */
+  --color-ink-soft:  oklch(0.32 0 0);       /* secondary text */
+  --color-muted:     oklch(0.48 0 0);       /* 6.58:1 on white — AA body */
+  /* Measured, not assumed: at oklch(0.62) this was 3.64:1 and failed AA on
+     the search placeholder, filter counts and footer copy — all body-size.
+     0.55 measures 4.9:1 and still reads lighter than --color-muted. */
+  --color-faint:     oklch(0.55 0 0);
+  --color-line:      oklch(0.92 0 0);       /* hairlines */
+  --color-line-soft: oklch(0.955 0 0);      /* interior dividers */
+  --color-accent:    oklch(0.72 0.17 65);   /* honey — selection + focus */
+  --color-accent-ink:oklch(0.47 0.12 65);   /* 4.7:1 — accent text on white */
+  --color-accent-bg: oklch(0.97 0.03 65);   /* accent tint fill */
+
+  /* -- type -------------------------------------------------- */
+  /* -apple-system resolves to genuine SF Pro on macOS/iOS with
+     zero payload and zero licensing exposure. Inter is the
+     cross-platform fallback. */
+  --font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI",
+               Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, monospace;
+
+  --text-display:   clamp(2.75rem, 7vw, 6rem);   /* capped at 96px */
+  --text-h1:        clamp(2rem, 4.5vw, 3rem);
+  --text-h2:        clamp(1.5rem, 3vw, 2.25rem);
+  --text-h3:        1.75rem;
+  --text-h4:        1.375rem;
+  --text-lead:      1.125rem;
+  --text-body:      1rem;
+  --text-sm:        0.875rem;
+  --text-xs:        0.8125rem;
+
+  /* -- spacing: 4pt base, 8pt rhythm ------------------------- */
+  --spacing-1:  0.25rem;  /*  4 */
+  --spacing-2:  0.5rem;   /*  8 */
+  --spacing-3:  0.75rem;  /* 12 */
+  --spacing-4:  1rem;     /* 16 */
+  --spacing-6:  1.5rem;   /* 24 */
+  --spacing-8:  2rem;     /* 32 */
+  --spacing-12: 3rem;     /* 48 */
+  --spacing-16: 4rem;     /* 64 */
+  --spacing-24: 6rem;     /* 96 */
+  --spacing-32: 8rem;     /* 128 */
+
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.875rem;
+  --radius-xl: 1.25rem;
+
+  /* -- motion ------------------------------------------------ */
+  --ease-out-expo:  cubic-bezier(0.16, 1, 0.30, 1);
+  --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.50, 1);
+
+  /* -- z-scale: semantic, never arbitrary -------------------- */
+  --z-sticky:  20;
+  --z-dropdown:30;
+  --z-overlay: 40;
+  --z-modal:   50;
+  --z-bar:     60;
+  --z-toast:   70;
+}
+
+/* ============================================================
+   base
+   ============================================================ */
+
+* { min-width: 0; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-synthesis-weight: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4 {
+  text-wrap: balance;
+  letter-spacing: -0.03em;
+}
+p { text-wrap: pretty; }
+
+/* Focus is the accent's main job. Never remove it. */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+:focus:not(:focus-visible) { outline: none; }
+
+::selection {
+  background: var(--color-accent-bg);
+  color: var(--color-ink);
+}
+
+/* ============================================================
+   logo grid tile entrance
+
+   Deliberately CSS keyframes, not Framer stagger. A JS
+   staggerChildren over 4,772 items resolves the delay across the
+   whole set — the last tile would begin around two minutes in.
+   Clamping the index caps total stagger at 528ms regardless of
+   whether 60 or 3,000 tiles render.
+   ============================================================ */
+
+@keyframes tile-in {
+  from { opacity: 0; transform: translate3d(0, 8px, 0) scale(0.98); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* ------------------------------------------------------------
+   Entrance reveals — CSS, deliberately not JS.
+
+   requestAnimationFrame is throttled to zero in a hidden or
+   backgrounded tab, so a JS-driven reveal freezes at its initial
+   state and never lands. With initial opacity 0 (or a clip
+   offset) that ships a blank hero to anyone who opens the page
+   in a background tab, and to every crawler and social-preview
+   renderer. CSS animations are time-based and always resolve to
+   their final state, so the content cannot get stranded.
+   ------------------------------------------------------------ */
+
+@keyframes line-up {
+  from { transform: translate3d(0, 110%, 0); }
+  to   { transform: none; }
+}
+
+@keyframes rise-in {
+  from { opacity: 0; transform: translate3d(0, 12px, 0); }
+  to   { opacity: 1; transform: none; }
+}
+
+@keyframes blur-in {
+  from { opacity: 0; transform: translate3d(0, 12px, 0); filter: blur(6px); }
+  to   { opacity: 1; transform: none; filter: blur(0); }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes marquee {
+  from { transform: translate3d(0, 0, 0); }
+  to   { transform: translate3d(-100%, 0, 0); }
+}
+.marquee { animation: marquee 60s linear infinite; }
+
+.anim-line   { animation: line-up 900ms var(--ease-out-quint) both; }
+.anim-rise   { animation: rise-in 550ms var(--ease-out-expo) both; }
+.anim-blur   { animation: blur-in 650ms var(--ease-out-expo) both; }
+.anim-fade   { animation: fade-in 800ms var(--ease-out-expo) both; }
+
+.tile-in {
+  animation: tile-in 380ms var(--ease-out-quint) both;
+  animation-delay: calc(var(--i, 0) * 22ms);
+}
+
+/* Lets the browser skip layout + paint for offscreen tiles.
+   contain-intrinsic-size is mandatory here or the scrollbar jumps. */
+.tile-contain {
+  content-visibility: auto;
+  contain-intrinsic-size: 0 148px;
+}
+
+/* Logos are drawn in their own brand colours; a white-on-white
+   mark would vanish without this inset hairline. */
+.tile-ring::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px oklch(0 0 0 / 0.06);
+  pointer-events: none;
+}
+
+/* ============================================================
+   reduced motion
+
+   Two separate layers are required. MotionConfig handles
+   JS-driven motion but cannot reach CSS keyframes, which is
+   exactly what the grid stagger above uses.
+   ============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .tile-in,
+  .marquee,
+  .anim-line,
+  .anim-rise,
+  .anim-blur,
+  .anim-fade {
+    animation: none;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* thin, unobtrusive scrollbar for the filter rail */
+.scrollbar-none {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.scrollbar-none::-webkit-scrollbar { display: none; }
