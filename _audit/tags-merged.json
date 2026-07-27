@@ -146,6 +146,31 @@
   "aircraft manufacturer",
   "industrial"
  ],
+ "airflow": [
+  "workflow orchestration",
+  "scheduler",
+  "etl",
+  "dag",
+  "python"
+ ],
+ "airtable": [
+  "database",
+  "spreadsheet",
+  "no code",
+  "collaboration"
+ ],
+ "airtel": [
+  "telecom",
+  "mobile network",
+  "internet provider",
+  "india"
+ ],
+ "akamai": [
+  "cdn",
+  "content delivery network",
+  "cybersecurity",
+  "cloud"
+ ],
  "alibaba": [
   "ecommerce",
   "cloud",
@@ -157,6 +182,12 @@
   "wholesale",
   "marketplace",
   "sourcing"
+ ],
+ "aliexpress": [
+  "ecommerce",
+  "online shopping",
+  "marketplace",
+  "china"
  ],
  "amazon-q": [
   "ai",
@@ -186,10 +217,22 @@
   "credit card",
   "card network"
  ],
+ "amplitude": [
+  "product analytics",
+  "event tracking",
+  "analytics platform"
+ ],
  "android": [
   "operating system",
   "mobile",
   "google"
+ ],
+ "android-auto": [
+  "android",
+  "car",
+  "infotainment",
+  "google",
+  "mobile"
  ],
  "android-studio": [
   "ide",
@@ -283,6 +326,18 @@
   "audio",
   "apple"
  ],
+ "apple-news": [
+  "news",
+  "reading",
+  "subscription",
+  "apple"
+ ],
+ "apple-pay": [
+  "payments",
+  "wallet",
+  "mobile",
+  "apple"
+ ],
  "apple-podcasts": [
   "podcasts",
   "audio",
@@ -293,6 +348,12 @@
   "tv",
   "movies",
   "entertainment"
+ ],
+ "arch-linux": [
+  "linux",
+  "distro",
+  "operating system",
+  "rolling release"
  ],
  "arduino": [
   "microcontroller",
@@ -318,11 +379,29 @@
   "motherboards",
   "gaming hardware"
  ],
+ "at-and-t": [
+  "telecom",
+  "wireless",
+  "carrier",
+  "isp"
+ ],
  "atlassian": [
   "enterprise",
   "software",
   "collaboration",
   "devtools"
+ ],
+ "audacity": [
+  "audio editor",
+  "sound recording",
+  "open source",
+  "waveform"
+ ],
+ "audible": [
+  "audiobooks",
+  "audio",
+  "reading",
+  "amazon"
  ],
  "auth0": [
   "identity",
@@ -330,11 +409,34 @@
   "sso",
   "developer"
  ],
+ "autocad": [
+  "cad",
+  "engineering",
+  "design",
+  "autodesk",
+  "drafting"
+ ],
+ "autodesk": [
+  "cad software",
+  "3d design",
+  "engineering software"
+ ],
+ "avast": [
+  "antivirus",
+  "cybersecurity",
+  "malware protection"
+ ],
  "aws": [
   "cloud",
   "hosting",
   "infrastructure",
   "compute"
+ ],
+ "aws-api-gateway": [
+  "aws",
+  "api management",
+  "serverless",
+  "rest api"
  ],
  "aws-cloudfront": [
   "cdn",
@@ -430,6 +532,18 @@
   "backup",
   "object storage"
  ],
+ "baidu": [
+  "search engine",
+  "china",
+  "ai",
+  "internet"
+ ],
+ "bandcamp": [
+  "music",
+  "streaming",
+  "independent",
+  "store"
+ ],
  "bank-of-america": [
   "banking",
   "bank",
@@ -457,11 +571,22 @@
   "headphones",
   "earbuds"
  ],
+ "behance": [
+  "portfolio",
+  "creative network",
+  "design showcase",
+  "adobe"
+ ],
  "bereal": [
   "photos",
   "social",
   "authenticity",
   "daily"
+ ],
+ "bigcommerce": [
+  "ecommerce platform",
+  "online store",
+  "saas"
  ],
  "billboard": [
   "music charts",
@@ -508,6 +633,12 @@
   "network",
   "decentralized"
  ],
+ "bmw": [
+  "automobile",
+  "luxury cars",
+  "german engineering",
+  "motorsport"
+ ],
  "boeing": [
   "aerospace",
   "aircraft manufacturer",
@@ -525,6 +656,12 @@
   "ui",
   "responsive"
  ],
+ "bose": [
+  "audio",
+  "headphones",
+  "speakers",
+  "hardware"
+ ],
  "bower": [
   "package manager",
   "frontend",
@@ -541,6 +678,12 @@
   "checkout",
   "fintech",
   "paypal"
+ ],
+ "brave": [
+  "web browser",
+  "privacy",
+  "crypto",
+  "ad blocker"
  ],
  "british-airways": [
   "airline",
@@ -617,6 +760,23 @@
   "supermarket",
   "hypermarket"
  ],
+ "cash-app": [
+  "mobile payments",
+  "peer to peer",
+  "stock trading",
+  "bitcoin"
+ ],
+ "cassandra": [
+  "nosql database",
+  "distributed database",
+  "big data"
+ ],
+ "certbot": [
+  "ssl",
+  "certificates",
+  "security",
+  "automation"
+ ],
  "chainlink": [
   "cryptocurrency",
   "oracle network",
@@ -652,6 +812,12 @@
   "motion graphics",
   "vfx"
  ],
+ "circleci": [
+  "continuous integration",
+  "ci/cd",
+  "devops",
+  "automation"
+ ],
  "claude": [
   "ai",
   "llm",
@@ -680,6 +846,11 @@
   "programming language",
   "functional programming",
   "jvm",
+  "lisp"
+ ],
+ "clojurescript": [
+  "functional programming",
+  "javascript compiler",
   "lisp"
  ],
  "cloudflare": [
@@ -713,15 +884,54 @@
   "gadgets",
   "journalism"
  ],
+ "cnn": [
+  "news network",
+  "cable news",
+  "broadcast media",
+  "journalism"
+ ],
+ "cobol": [
+  "legacy programming",
+  "mainframe",
+  "business computing"
+ ],
+ "coca-cola": [
+  "beverage",
+  "soda",
+  "drinks",
+  "consumer"
+ ],
+ "cockroach-labs": [
+  "distributed sql",
+  "database",
+  "cloud native"
+ ],
+ "cocoapods": [
+  "ios dependency manager",
+  "swift",
+  "package manager",
+  "xcode"
+ ],
  "codecademy": [
   "education",
   "coding",
   "learning"
  ],
+ "codepen": [
+  "code playground",
+  "frontend",
+  "demos",
+  "sharing"
+ ],
  "codex": [
   "ai",
   "coding assistant",
   "code generation"
+ ],
+ "coffeescript": [
+  "javascript compiler",
+  "programming language",
+  "syntax sugar"
  ],
  "coinbase": [
   "crypto",
@@ -773,6 +983,12 @@
   "nonprofit",
   "licensing",
   "copyright"
+ ],
+ "crunchyroll": [
+  "streaming",
+  "anime",
+  "entertainment",
+  "video"
  ],
  "csharp": [
   "programming language",
@@ -833,16 +1049,32 @@
   "color grading",
   "post-production"
  ],
+ "dbt": [
+  "data transformation",
+  "analytics engineering",
+  "sql",
+  "elt"
+ ],
  "deepl": [
   "ai",
   "translation",
   "language tool"
+ ],
+ "deepmind": [
+  "artificial intelligence",
+  "machine learning research",
+  "alphago"
  ],
  "deepseek": [
   "ai",
   "llm",
   "open source",
   "chinese ai"
+ ],
+ "deezer": [
+  "music streaming",
+  "audio platform",
+  "playlists"
  ],
  "dell": [
   "computers",
@@ -860,6 +1092,12 @@
   "typescript",
   "backend",
   "server"
+ ],
+ "descript": [
+  "video editing",
+  "podcast editing",
+  "transcription",
+  "ai editing"
  ],
  "deviantart": [
   "art",
@@ -895,6 +1133,12 @@
   "tv",
   "entertainment"
  ],
+ "django": [
+  "python web framework",
+  "mvc",
+  "orm",
+  "web development"
+ ],
  "dji": [
   "drones",
   "cameras",
@@ -906,11 +1150,23 @@
   "deployment",
   "virtualization"
  ],
+ "dogecoin": [
+  "crypto",
+  "currency",
+  "meme",
+  "blockchain"
+ ],
  "dolby": [
   "audio",
   "sound",
   "cinema",
   "surround sound"
+ ],
+ "doordash": [
+  "delivery",
+  "food",
+  "logistics",
+  "marketplace"
  ],
  "dot-net": [
   "framework",
@@ -918,11 +1174,23 @@
   "backend",
   "runtime"
  ],
+ "dribbble": [
+  "design",
+  "portfolio",
+  "inspiration",
+  "community"
+ ],
  "drizzle": [
   "orm",
   "typescript",
   "database",
   "sql"
+ ],
+ "dropbox": [
+  "cloud storage",
+  "file sync",
+  "backup",
+  "saas"
  ],
  "drupal": [
   "cms",
@@ -934,6 +1202,11 @@
   "search engine",
   "privacy",
   "search"
+ ],
+ "ea": [
+  "video game publisher",
+  "gaming",
+  "sports games"
  ],
  "ebay": [
   "marketplace",
@@ -970,10 +1243,22 @@
   "cross-platform",
   "framework"
  ],
+ "elevenlabs": [
+  "ai voice",
+  "text-to-speech",
+  "audio",
+  "generative ai"
+ ],
  "eleventy": [
   "static site generator",
   "jamstack",
   "templating"
+ ],
+ "elixir": [
+  "functional programming",
+  "erlang vm",
+  "concurrency",
+  "phoenix framework"
  ],
  "emirates": [
   "airline",
@@ -992,6 +1277,12 @@
   "functional programming",
   "telecom"
  ],
+ "eslint": [
+  "linting",
+  "javascript",
+  "code quality",
+  "tooling"
+ ],
  "ethereum": [
   "crypto",
   "blockchain",
@@ -1004,6 +1295,11 @@
   "crafts",
   "ecommerce"
  ],
+ "eventbrite": [
+  "event ticketing",
+  "event management",
+  "rsvp"
+ ],
  "evernote": [
   "notes",
   "note-taking",
@@ -1015,6 +1311,12 @@
   "booking",
   "flights",
   "hotels"
+ ],
+ "expressvpn": [
+  "vpn",
+  "privacy",
+  "security",
+  "networking"
  ],
  "f": [
   "language",
@@ -1062,10 +1364,29 @@
   "community",
   "encyclopedia"
  ],
+ "fastapi": [
+  "framework",
+  "backend",
+  "python",
+  "api"
+ ],
  "fedora": [
   "operating system",
   "linux",
   "open source"
+ ],
+ "ferrari": [
+  "luxury sports car",
+  "italian automaker",
+  "formula 1",
+  "supercar"
+ ],
+ "ffmpeg": [
+  "video",
+  "encoding",
+  "transcoding",
+  "cli",
+  "media"
  ],
  "fifa": [
   "sports",
@@ -1087,17 +1408,34 @@
   "google",
   "baas"
  ],
+ "firefox": [
+  "browser",
+  "mozilla",
+  "open source",
+  "web"
+ ],
  "fish-shell": [
   "shell",
   "command line",
   "terminal",
   "unix"
  ],
+ "fitbit": [
+  "fitness tracker",
+  "wearable",
+  "health monitoring"
+ ],
  "fiverr": [
   "freelance",
   "gig economy",
   "marketplace",
   "services"
+ ],
+ "flask": [
+  "framework",
+  "backend",
+  "python",
+  "microframework"
  ],
  "flickr": [
   "photography",
@@ -1123,17 +1461,52 @@
   "text to image",
   "open source"
  ],
+ "font-awesome": [
+  "icon library",
+  "web icons",
+  "svg icons"
+ ],
+ "ford": [
+  "automotive",
+  "cars",
+  "manufacturer",
+  "trucks"
+ ],
+ "fortnite": [
+  "battle royale",
+  "video game",
+  "epic games",
+  "online multiplayer"
+ ],
  "fortran": [
   "programming language",
   "scientific computing",
   "legacy",
   "compiled"
  ],
+ "framermotion": [
+  "animation",
+  "react",
+  "javascript",
+  "ui"
+ ],
+ "freecodecamp": [
+  "education",
+  "coding",
+  "tutorials",
+  "free"
+ ],
  "freelancer": [
   "freelance",
   "gig economy",
   "marketplace",
   "outsourcing"
+ ],
+ "garmin": [
+  "gps device",
+  "smartwatch",
+  "navigation",
+  "fitness tracker"
  ],
  "gemini": [
   "ai",
@@ -1146,6 +1519,12 @@
   "music",
   "annotations"
  ],
+ "gimp": [
+  "image editing",
+  "raster",
+  "open source",
+  "graphics"
+ ],
  "giphy": [
   "gifs",
   "memes",
@@ -1156,6 +1535,11 @@
   "developer tool",
   "source control",
   "vcs"
+ ],
+ "git-lfs": [
+  "version control",
+  "large files",
+  "git extension"
  ],
  "gitea": [
   "git hosting",
@@ -1239,6 +1623,18 @@
   "systems",
   "concurrency"
  ],
+ "godaddy": [
+  "domains",
+  "hosting",
+  "registrar",
+  "web"
+ ],
+ "gofundme": [
+  "fundraising",
+  "crowdfunding",
+  "charity",
+  "donations"
+ ],
  "goland": [
   "ide",
   "golang",
@@ -1262,6 +1658,11 @@
   "tracking",
   "web",
   "marketing"
+ ],
+ "google-assistant": [
+  "voice assistant",
+  "smart speaker",
+  "ai assistant"
  ],
  "google-authenticator": [
   "two-factor authentication",
@@ -1314,6 +1715,11 @@
   "files",
   "sync",
   "google"
+ ],
+ "google-fonts": [
+  "web typography",
+  "free fonts",
+  "font library"
  ],
  "google-gemini": [
   "ai",
@@ -1381,6 +1787,12 @@
   "collaboration",
   "google"
  ],
+ "google-tag-manager": [
+  "analytics",
+  "tracking",
+  "marketing",
+  "tags"
+ ],
  "google-workspace": [
   "productivity",
   "email",
@@ -1392,6 +1804,12 @@
   "stacked prs",
   "git workflow",
   "developer tools"
+ ],
+ "graphql": [
+  "api",
+  "query language",
+  "data fetching",
+  "backend"
  ],
  "gravatar": [
   "avatar",
@@ -1429,6 +1847,12 @@
   "local offers",
   "ecommerce"
  ],
+ "grpc": [
+  "remote procedure call",
+  "protobuf",
+  "microservices",
+  "api"
+ ],
  "gsap": [
   "animation",
   "javascript",
@@ -1458,10 +1882,22 @@
   "retail",
   "clothing"
  ],
+ "hackerrank": [
+  "coding practice",
+  "technical interviews",
+  "programming",
+  "platform"
+ ],
  "harmonyos": [
   "operating system",
   "huawei",
   "mobile os"
+ ],
+ "haskell": [
+  "programming language",
+  "functional programming",
+  "compiler",
+  "open source"
  ],
  "hasura": [
   "graphql",
@@ -1510,6 +1946,18 @@
   "lodging",
   "hotel"
  ],
+ "honda": [
+  "automotive",
+  "cars",
+  "motorcycles",
+  "manufacturer"
+ ],
+ "hostinger": [
+  "web hosting",
+  "domains",
+  "cloud",
+  "hosting provider"
+ ],
  "hp": [
   "computers",
   "printers",
@@ -1532,16 +1980,52 @@
   "frontend",
   "standard"
  ],
+ "htop": [
+  "system monitoring",
+  "linux",
+  "cli tool",
+  "performance"
+ ],
  "httpie": [
   "cli tool",
   "http client",
   "api testing",
   "command line"
  ],
+ "huawei": [
+  "telecom equipment",
+  "smartphones",
+  "5g",
+  "china tech"
+ ],
+ "hubspot": [
+  "crm",
+  "marketing",
+  "sales",
+  "automation"
+ ],
+ "hugging-face": [
+  "ai",
+  "models",
+  "machine learning",
+  "open source",
+  "datasets"
+ ],
  "hugo": [
   "static site generator",
   "go",
   "ssg"
+ ],
+ "hulu": [
+  "streaming",
+  "tv",
+  "movies",
+  "entertainment"
+ ],
+ "hyundai": [
+  "automobile",
+  "korean carmaker",
+  "suv"
  ],
  "ibm": [
   "enterprise software",
@@ -1555,11 +2039,28 @@
   "apple",
   "backup"
  ],
+ "ideogram": [
+  "ai image generator",
+  "text to image",
+  "typography ai"
+ ],
+ "ikea": [
+  "furniture",
+  "retail",
+  "home",
+  "swedish"
+ ],
  "illustrator": [
   "design",
   "vector",
   "illustration",
   "adobe"
+ ],
+ "imdb": [
+  "movie database",
+  "ratings",
+  "film reviews",
+  "tv database"
  ],
  "imessage": [
   "messaging",
@@ -1603,10 +2104,10 @@
   "development"
  ],
  "intercom": [
-  "customer support",
-  "live chat",
+  "support",
+  "chat",
   "messaging",
-  "saas"
+  "customer service"
  ],
  "internet-archive": [
   "nonprofit",
@@ -1624,11 +2125,28 @@
   "fintech",
   "software"
  ],
+ "invision": [
+  "design collaboration",
+  "prototyping",
+  "ui design tool"
+ ],
+ "ionic": [
+  "mobile",
+  "hybrid apps",
+  "framework",
+  "cross platform"
+ ],
  "ios": [
   "operating system",
   "mobile",
   "apple",
   "iphone"
+ ],
+ "itunes": [
+  "media player",
+  "apple",
+  "music",
+  "software"
  ],
  "java": [
   "language",
@@ -1648,6 +2166,12 @@
   "frontend",
   "scripting"
  ],
+ "jbl": [
+  "audio",
+  "speakers",
+  "electronics",
+  "manufacturer"
+ ],
  "jcb": [
   "payments",
   "credit card",
@@ -1658,6 +2182,12 @@
   "automation",
   "build",
   "devops"
+ ],
+ "jest": [
+  "testing",
+  "javascript",
+  "unit tests",
+  "framework"
  ],
  "jfrog": [
   "artifact management",
@@ -1718,11 +2248,40 @@
   "unit testing",
   "tdd"
  ],
+ "kafka": [
+  "streaming",
+  "messaging",
+  "events",
+  "data pipeline"
+ ],
  "kakaotalk": [
   "messaging",
   "chat",
   "korea",
   "social"
+ ],
+ "kali-linux": [
+  "penetration testing",
+  "security distro",
+  "ethical hacking",
+  "linux"
+ ],
+ "kaspersky": [
+  "antivirus",
+  "cybersecurity",
+  "russian security firm"
+ ],
+ "keras": [
+  "machine learning",
+  "deep learning",
+  "python",
+  "neural networks"
+ ],
+ "kfc": [
+  "food",
+  "fast food",
+  "restaurant",
+  "chicken"
  ],
  "khan-academy": [
   "education",
@@ -1733,6 +2292,12 @@
  "kia": [
   "cars",
   "automaker"
+ ],
+ "kibana": [
+  "data visualization",
+  "elasticsearch",
+  "log analytics",
+  "dashboard"
  ],
  "kimi": [
   "ai",
@@ -1768,15 +2333,62 @@
   "devops",
   "infrastructure"
  ],
+ "lamborghini": [
+  "supercar",
+  "italian automaker",
+  "luxury sports car"
+ ],
+ "langchain": [
+  "llm framework",
+  "ai orchestration",
+  "python library",
+  "rag"
+ ],
+ "laravel": [
+  "php",
+  "web framework",
+  "backend",
+  "open source"
+ ],
+ "last-fm": [
+  "music",
+  "tracking",
+  "recommendations",
+  "social"
+ ],
+ "lastpass": [
+  "passwords",
+  "security",
+  "vault",
+  "identity"
+ ],
+ "latex": [
+  "typesetting",
+  "documents",
+  "publishing",
+  "markup"
+ ],
  "league-of-legends": [
   "video game",
   "esports",
   "riot games"
  ],
+ "leetcode": [
+  "education",
+  "interview prep",
+  "algorithms",
+  "practice"
+ ],
  "lenovo": [
   "computers",
   "laptops",
   "hardware"
+ ],
+ "letterboxd": [
+  "movies",
+  "reviews",
+  "social",
+  "film"
  ],
  "libreoffice": [
   "office suite",
@@ -1825,10 +2437,22 @@
   "linux",
   "open source"
  ],
+ "litecoin": [
+  "crypto",
+  "currency",
+  "blockchain",
+  "payments"
+ ],
  "lodash": [
   "javascript",
   "utility library",
   "functions"
+ ],
+ "looker": [
+  "analytics",
+  "business intelligence",
+  "dashboards",
+  "data"
  ],
  "loom": [
   "video",
@@ -1887,6 +2511,12 @@
   "web development",
   "mac"
  ],
+ "mariadb": [
+  "database",
+  "sql",
+  "relational",
+  "open source"
+ ],
  "markdown": [
   "markup language",
   "documentation",
@@ -1896,6 +2526,12 @@
   "travel",
   "lodging",
   "hotel"
+ ],
+ "mastercard": [
+  "payments",
+  "cards",
+  "finance",
+  "network"
  ],
  "mastodon": [
   "social",
@@ -1908,6 +2544,12 @@
   "ui",
   "google",
   "guidelines"
+ ],
+ "matlab": [
+  "numerical computing",
+  "engineering",
+  "math",
+  "simulation"
  ],
  "matplotlib": [
   "data visualization",
@@ -1926,6 +2568,11 @@
   "tv",
   "movies",
   "entertainment"
+ ],
+ "mcafee": [
+  "antivirus",
+  "cybersecurity",
+  "internet security"
  ],
  "mcdonald-s": [
   "fast food",
@@ -1951,6 +2598,12 @@
   "groups",
   "local"
  ],
+ "mercado-libre": [
+  "ecommerce",
+  "marketplace",
+  "latam",
+  "retail"
+ ],
  "mercurial": [
   "version control",
   "vcs",
@@ -1973,6 +2626,12 @@
   "chatbot",
   "meta",
   "facebook"
+ ],
+ "metamask": [
+  "crypto",
+  "wallet",
+  "web3",
+  "ethereum"
  ],
  "microsoft": [
   "software",
@@ -2072,11 +2731,23 @@
   "writing",
   "office"
  ],
+ "midjourney": [
+  "ai",
+  "image generation",
+  "art",
+  "text to image"
+ ],
  "mistral": [
   "ai",
   "llm",
   "open source",
   "french ai"
+ ],
+ "mixpanel": [
+  "analytics",
+  "product",
+  "events",
+  "tracking"
  ],
  "monday": [
   "project management",
@@ -2105,6 +2776,12 @@
   "phones",
   "electronics"
  ],
+ "mozilla": [
+  "web browser",
+  "open source",
+  "internet foundation",
+  "firefox maker"
+ ],
  "msi": [
   "computers",
   "laptops",
@@ -2117,6 +2794,12 @@
   "components",
   "frontend"
  ],
+ "mullvad": [
+  "vpn",
+  "privacy",
+  "security",
+  "sweden"
+ ],
  "mysql": [
   "database",
   "sql",
@@ -2128,6 +2811,35 @@
   "fintech",
   "neobank",
   "digital bank"
+ ],
+ "namecheap": [
+  "domains",
+  "hosting",
+  "registrar",
+  "ssl"
+ ],
+ "nasa": [
+  "space",
+  "science",
+  "research",
+  "government"
+ ],
+ "nba": [
+  "sports",
+  "basketball",
+  "league",
+  "entertainment"
+ ],
+ "neo4j": [
+  "graph database",
+  "database",
+  "cypher"
+ ],
+ "nestjs": [
+  "nodejs",
+  "backend",
+  "framework",
+  "typescript"
  ],
  "net": [
   "framework",
@@ -2147,11 +2859,28 @@
   "jamstack",
   "cdn"
  ],
+ "new-relic": [
+  "observability",
+  "apm",
+  "monitoring",
+  "devops"
+ ],
  "new-york-times": [
   "news",
   "journalism",
   "newspaper",
   "media"
+ ],
+ "newegg": [
+  "electronics",
+  "retailer",
+  "ecommerce"
+ ],
+ "next-js": [
+  "react",
+  "framework",
+  "javascript",
+  "web development"
  ],
  "nextdoor": [
   "community",
@@ -2165,6 +2894,17 @@
   "sportswear",
   "fashion"
  ],
+ "nikon": [
+  "camera",
+  "photography",
+  "lens",
+  "imaging"
+ ],
+ "nissan": [
+  "automobile",
+  "car",
+  "japan"
+ ],
  "node-js": [
   "runtime",
   "javascript",
@@ -2176,10 +2916,21 @@
   "electronics",
   "telecom equipment"
  ],
+ "nordvpn": [
+  "vpn",
+  "privacy",
+  "security"
+ ],
  "norton": [
   "antivirus",
   "security",
   "endpoint protection"
+ ],
+ "notebooklm": [
+  "ai",
+  "google",
+  "note taking",
+  "research tool"
  ],
  "notepad": [
   "text editor",
@@ -2204,6 +2955,12 @@
   "fintech",
   "neobank",
   "brazil"
+ ],
+ "numpy": [
+  "python",
+  "arrays",
+  "math",
+  "data science"
  ],
  "nuxt": [
   "vue",
@@ -2240,6 +2997,12 @@
   "security",
   "protocol"
  ],
+ "obs": [
+  "streaming",
+  "recording",
+  "broadcast",
+  "video"
+ ],
  "obs-studio": [
   "streaming software",
   "screen recording",
@@ -2249,6 +3012,11 @@
   "vr",
   "virtual reality",
   "headsets"
+ ],
+ "okcupid": [
+  "dating",
+  "app",
+  "matchmaking"
  ],
  "okta": [
   "identity",
@@ -2261,6 +3029,22 @@
   "trading",
   "cryptocurrency"
  ],
+ "ollama": [
+  "llm",
+  "local ai",
+  "models",
+  "opensource"
+ ],
+ "oneplus": [
+  "smartphone",
+  "android",
+  "china"
+ ],
+ "onlyfans": [
+  "subscription",
+  "creator platform",
+  "content"
+ ],
  "openai": [
   "ai",
   "llm",
@@ -2272,11 +3056,28 @@
   "api spec",
   "rest api"
  ],
+ "opencv": [
+  "computer vision",
+  "library",
+  "image processing",
+  "python"
+ ],
+ "opensea": [
+  "nft",
+  "marketplace",
+  "crypto",
+  "web3"
+ ],
  "openshift": [
   "kubernetes",
   "containers",
   "paas",
   "red hat"
+ ],
+ "opera": [
+  "web browser",
+  "internet",
+  "software"
  ],
  "opera-gx": [
   "browser",
@@ -2294,6 +3095,17 @@
   "hosting",
   "dedicated servers",
   "infrastructure"
+ ],
+ "palantir": [
+  "data analytics",
+  "government",
+  "software",
+  "ai"
+ ],
+ "panasonic": [
+  "electronics",
+  "appliances",
+  "japan"
  ],
  "pandas": [
   "python",
@@ -2318,6 +3130,12 @@
   "authorization",
   "nodejs",
   "middleware"
+ ],
+ "pastebin": [
+  "sharing",
+  "snippets",
+  "text",
+  "paste"
  ],
  "patreon": [
   "creators",
@@ -2359,11 +3177,23 @@
   "source control",
   "enterprise scm"
  ],
+ "perl": [
+  "programming language",
+  "scripting",
+  "open source",
+  "unix"
+ ],
  "perplexity": [
   "ai",
   "search engine",
   "chatbot",
   "answer engine"
+ ],
+ "phonepe": [
+  "payments",
+  "upi",
+  "fintech",
+  "india"
  ],
  "photopea": [
   "photo editing",
@@ -2383,6 +3213,16 @@
   "web",
   "server side"
  ],
+ "phpstorm": [
+  "ide",
+  "php",
+  "jetbrains"
+ ],
+ "picsart": [
+  "photo editing",
+  "app",
+  "design"
+ ],
  "pinterest": [
   "social",
   "visual",
@@ -2400,6 +3240,16 @@
   "console",
   "sony"
  ],
+ "playstation-4": [
+  "console",
+  "gaming",
+  "sony"
+ ],
+ "playstation-5": [
+  "console",
+  "gaming",
+  "sony"
+ ],
  "playwright": [
   "testing",
   "e2e",
@@ -2412,12 +3262,22 @@
   "devops",
   "virtualization"
  ],
+ "poe": [
+  "chatbot",
+  "ai",
+  "quora"
+ ],
  "polygon": [
   "cryptocurrency",
   "blockchain",
   "ethereum scaling",
   "crypto",
   "layer 2"
+ ],
+ "porsche": [
+  "automobile",
+  "sports car",
+  "germany"
  ],
  "postcss": [
   "css",
@@ -2431,10 +3291,26 @@
   "relational",
   "open source"
  ],
+ "powershell": [
+  "microsoft",
+  "shell",
+  "scripting",
+  "cli"
+ ],
  "premierepro": [
   "video editing",
   "post production",
   "adobe"
+ ],
+ "prestashop": [
+  "ecommerce",
+  "php",
+  "cms"
+ ],
+ "prettier": [
+  "code formatter",
+  "javascript",
+  "linting"
  ],
  "prime-video": [
   "streaming",
@@ -2507,11 +3383,22 @@
   "deep learning",
   "framework"
  ],
+ "qdrant": [
+  "vector database",
+  "search",
+  "ai",
+  "embeddings"
+ ],
  "qq": [
   "messaging",
   "chat",
   "china",
   "social"
+ ],
+ "quicktime": [
+  "apple",
+  "video player",
+  "media"
  ],
  "quizlet": [
   "education",
@@ -2561,6 +3448,17 @@
   "maker",
   "diy"
  ],
+ "razer": [
+  "gaming",
+  "peripherals",
+  "hardware"
+ ],
+ "razorpay": [
+  "payments",
+  "fintech",
+  "india",
+  "gateway"
+ ],
  "rclone": [
   "cloud storage sync",
   "file sync",
@@ -2574,10 +3472,22 @@
   "library",
   "facebook"
  ],
+ "react-router": [
+  "javascript",
+  "react",
+  "routing",
+  "spa"
+ ],
  "recaptcha": [
   "captcha",
   "bot protection",
   "security"
+ ],
+ "red-bull": [
+  "energy drink",
+  "beverage",
+  "sponsorship",
+  "extreme sports"
  ],
  "reddit": [
   "social",
@@ -2591,6 +3501,12 @@
   "key value",
   "in memory"
  ],
+ "redux": [
+  "state",
+  "react",
+  "javascript",
+  "library"
+ ],
  "remix": [
   "react",
   "framework",
@@ -2602,6 +3518,24 @@
   "automation",
   "ci",
   "devops"
+ ],
+ "replicate": [
+  "ai models",
+  "api",
+  "machine learning",
+  "hosting"
+ ],
+ "replit": [
+  "ide",
+  "cloud",
+  "coding",
+  "browser"
+ ],
+ "resharper": [
+  "ide extension",
+  "dotnet",
+  "jetbrains",
+  "code analysis"
  ],
  "retool": [
   "internal tools",
@@ -2638,6 +3572,12 @@
   "stocks",
   "fintech"
  ],
+ "roblox": [
+  "gaming",
+  "platform",
+  "ugc",
+  "kids"
+ ],
  "rockstar-games": [
   "game publisher",
   "video games"
@@ -2653,11 +3593,34 @@
   "javascript",
   "build tool"
  ],
+ "rotten-tomatoes": [
+  "movie reviews",
+  "ratings",
+  "film",
+  "critic scores"
+ ],
+ "rstudio": [
+  "r programming",
+  "ide",
+  "data science",
+  "statistics"
+ ],
+ "ruby": [
+  "language",
+  "scripting",
+  "backend",
+  "dynamic"
+ ],
  "ruby-on-rails": [
   "framework",
   "backend",
   "ruby",
   "mvc"
+ ],
+ "rubymine": [
+  "ide",
+  "ruby",
+  "jetbrains"
  ],
  "ruff": [
   "python linter",
@@ -2677,6 +3640,24 @@
   "memory safe",
   "performance"
  ],
+ "rxjs": [
+  "reactive programming",
+  "javascript",
+  "observables",
+  "async"
+ ],
+ "ryanair": [
+  "airline",
+  "budget",
+  "europe",
+  "flights"
+ ],
+ "safari": [
+  "web browser",
+  "apple",
+  "macos",
+  "ios"
+ ],
  "salesforce": [
   "crm",
   "sales",
@@ -2689,16 +3670,50 @@
   "displays",
   "electronics"
  ],
+ "samsung-pay": [
+  "mobile payments",
+  "wallet",
+  "nfc"
+ ],
  "sap": [
   "erp",
   "enterprise software",
   "business software",
   "saas"
  ],
+ "scala": [
+  "language",
+  "jvm",
+  "functional",
+  "backend"
+ ],
+ "scikit-learn": [
+  "python",
+  "machine learning",
+  "library",
+  "data science"
+ ],
+ "scribd": [
+  "documents",
+  "ebooks",
+  "reading",
+  "subscription"
+ ],
  "sega": [
   "game publisher",
   "console maker",
   "video games"
+ ],
+ "segment": [
+  "customer data platform",
+  "analytics",
+  "cdp"
+ ],
+ "semantic-release": [
+  "ci/cd",
+  "versioning",
+  "npm",
+  "automation"
  ],
  "semver": [
   "versioning",
@@ -2706,16 +3721,20 @@
   "release management"
  ],
  "sendgrid": [
-  "email",
-  "api",
-  "developer tool",
-  "transactional email"
+  "email api",
+  "transactional email",
+  "marketing"
  ],
  "sepa": [
   "payments",
   "bank transfer",
   "europe",
   "banking"
+ ],
+ "shazam": [
+  "music recognition",
+  "app",
+  "apple"
  ],
  "shell": [
   "energy",
@@ -2733,11 +3752,22 @@
   "retail",
   "checkout"
  ],
+ "showtime": [
+  "streaming",
+  "tv network",
+  "cable"
+ ],
  "sidekiq": [
   "background jobs",
   "ruby",
   "job queue",
   "async processing"
+ ],
+ "siemens": [
+  "engineering",
+  "industrial",
+  "electronics",
+  "germany"
  ],
  "signal": [
   "messaging",
@@ -2786,6 +3816,16 @@
   "photos",
   "ephemeral"
  ],
+ "snowflake": [
+  "cloud data warehouse",
+  "analytics",
+  "big data"
+ ],
+ "snyk": [
+  "security",
+  "vulnerability scanning",
+  "devsecops"
+ ],
  "solana": [
   "cryptocurrency",
   "blockchain",
@@ -2798,11 +3838,40 @@
   "javascript",
   "reactive"
  ],
+ "solidity": [
+  "ethereum",
+  "smart contracts",
+  "blockchain",
+  "programming language"
+ ],
+ "sonarqube": [
+  "code quality",
+  "static analysis",
+  "security",
+  "devops"
+ ],
+ "sonos": [
+  "audio",
+  "speakers",
+  "smart home",
+  "hardware"
+ ],
  "sony": [
   "electronics",
   "cameras",
   "audio",
   "entertainment"
+ ],
+ "sora": [
+  "ai video generation",
+  "text-to-video",
+  "openai"
+ ],
+ "soundcloud": [
+  "music streaming",
+  "audio",
+  "podcasts",
+  "indie artists"
  ],
  "southwest-airlines": [
   "airline",
@@ -2810,11 +3879,35 @@
   "flights",
   "budget"
  ],
+ "spacex": [
+  "space",
+  "rockets",
+  "aerospace",
+  "launch"
+ ],
+ "splunk": [
+  "logs",
+  "monitoring",
+  "security",
+  "analytics"
+ ],
  "spotify": [
   "music",
   "streaming",
   "audio",
   "podcasts"
+ ],
+ "spring": [
+  "java",
+  "framework",
+  "backend",
+  "enterprise"
+ ],
+ "spring-boot": [
+  "java",
+  "framework",
+  "microservices",
+  "spring"
  ],
  "spss": [
   "statistical analysis",
@@ -2836,6 +3929,11 @@
  "square-enix": [
   "game publisher",
   "video games"
+ ],
+ "squarespace": [
+  "website builder",
+  "cms",
+  "ecommerce"
  ],
  "ssh": [
   "remote access",
@@ -2866,6 +3964,11 @@
   "pc",
   "distribution"
  ],
+ "steam-deck": [
+  "handheld gaming",
+  "pc gaming",
+  "valve"
+ ],
  "strapi": [
   "headless cms",
   "content management",
@@ -2878,11 +3981,34 @@
   "cycling",
   "social"
  ],
+ "streamlit": [
+  "python",
+  "data app",
+  "dashboard",
+  "machine learning"
+ ],
  "stripe": [
   "payments",
   "checkout",
   "billing",
   "fintech"
+ ],
+ "stubhub": [
+  "tickets",
+  "events",
+  "marketplace",
+  "resale"
+ ],
+ "styled-components": [
+  "css-in-js",
+  "react",
+  "styling"
+ ],
+ "sublime-text": [
+  "editor",
+  "text editor",
+  "development",
+  "lightweight"
  ],
  "substack": [
   "newsletter",
@@ -2902,6 +4028,11 @@
   "auth",
   "baas"
  ],
+ "surfshark": [
+  "vpn",
+  "privacy",
+  "security"
+ ],
  "suzuki": [
   "cars",
   "motorcycles",
@@ -2912,6 +4043,12 @@
   "framework",
   "javascript",
   "compiler"
+ ],
+ "sveltekit": [
+  "javascript",
+  "framework",
+  "ssr",
+  "web"
  ],
  "swc": [
   "compiler",
@@ -2925,10 +4062,20 @@
   "apple",
   "mobile"
  ],
+ "swiggy": [
+  "food delivery",
+  "india",
+  "app"
+ ],
  "symantec": [
   "security",
   "antivirus",
   "enterprise security"
+ ],
+ "symfony": [
+  "php",
+  "framework",
+  "web development"
  ],
  "tableau": [
   "analytics",
@@ -2949,10 +4096,21 @@
   "frontend",
   "styling"
  ],
+ "taobao": [
+  "ecommerce",
+  "china",
+  "marketplace",
+  "online shopping"
+ ],
  "target": [
   "retail",
   "department store",
   "ecommerce"
+ ],
+ "teamcity": [
+  "ci/cd",
+  "jetbrains",
+  "build automation"
  ],
  "teamspeak": [
   "voice",
@@ -3041,6 +4199,12 @@
   "meta",
   "network"
  ],
+ "three-js": [
+  "3d graphics",
+  "webgl",
+  "javascript",
+  "rendering"
+ ],
  "tidal": [
   "music",
   "streaming",
@@ -3051,6 +4215,17 @@
   "social",
   "short form",
   "bytedance"
+ ],
+ "tinder": [
+  "dating",
+  "app",
+  "swipe",
+  "matchmaking"
+ ],
+ "tinkercad": [
+  "3d design",
+  "cad",
+  "education"
  ],
  "tmux": [
   "terminal",
@@ -3075,17 +4250,59 @@
   "browser",
   "security"
  ],
+ "toshiba": [
+  "hardware",
+  "electronics",
+  "storage",
+  "manufacturer"
+ ],
+ "toyota": [
+  "automobile",
+  "car",
+  "japan",
+  "hybrid"
+ ],
+ "tradingview": [
+  "trading",
+  "charts",
+  "finance",
+  "markets"
+ ],
  "trello": [
   "project management",
   "kanban",
   "boards",
   "atlassian"
  ],
+ "tripadvisor": [
+  "travel",
+  "reviews",
+  "hotels",
+  "restaurants"
+ ],
  "tron": [
   "cryptocurrency",
   "blockchain",
   "crypto",
   "smart contracts"
+ ],
+ "trpc": [
+  "typescript",
+  "api",
+  "rpc",
+  "type-safe"
+ ],
+ "trustpilot": [
+  "reviews",
+  "ratings",
+  "consumer",
+  "feedback"
+ ],
+ "tubi": [
+  "streaming",
+  "free tv",
+  "movies",
+  "ad supported"
  ],
  "tumblr": [
   "blogging",
@@ -3129,6 +4346,16 @@
   "mobility",
   "delivery"
  ],
+ "uber-eats": [
+  "food delivery",
+  "app",
+  "uber"
+ ],
+ "ubisoft": [
+  "video games",
+  "publisher",
+  "france"
+ ],
  "ubuntu": [
   "linux",
   "operating system",
@@ -3140,11 +4367,22 @@
   "online courses",
   "learning"
  ],
+ "ufc": [
+  "sports",
+  "mma",
+  "fighting",
+  "entertainment"
+ ],
  "uml": [
   "modeling",
   "diagrams",
   "software design",
   "architecture"
+ ],
+ "unionpay": [
+  "payments",
+  "china",
+  "card network"
  ],
  "uniqlo": [
   "fashion",
@@ -3177,6 +4415,12 @@
   "realtime",
   "epic"
  ],
+ "unsplash": [
+  "photos",
+  "stock images",
+  "free",
+  "royalty free"
+ ],
  "upwork": [
   "freelance",
   "gig economy",
@@ -3200,6 +4444,11 @@
   "dev environment",
   "provisioning",
   "devops"
+ ],
+ "valorant": [
+  "fps",
+  "riot games",
+  "esports"
  ],
  "valve": [
   "game developer",
@@ -3234,10 +4483,21 @@
   "voip",
   "calls"
  ],
+ "vimeo": [
+  "video hosting",
+  "streaming",
+  "creators"
+ ],
  "virtualbox": [
   "virtualization",
   "virtual machine",
   "hypervisor"
+ ],
+ "virustotal": [
+  "malware scanning",
+  "security",
+  "virus scanner",
+  "threat intelligence"
  ],
  "visa": [
   "payments",
@@ -3264,6 +4524,11 @@
   "javascript",
   "dev server"
  ],
+ "vitest": [
+  "testing framework",
+  "javascript",
+  "vite"
+ ],
  "vivo": [
   "phones",
   "electronics"
@@ -3285,6 +4550,16 @@
   "infrastructure",
   "hypervisor"
  ],
+ "vodafone": [
+  "telecom",
+  "mobile carrier",
+  "uk"
+ ],
+ "volkswagen": [
+  "automobile",
+  "car",
+  "germany"
+ ],
  "vsco": [
   "photo editing",
   "filters",
@@ -3303,11 +4578,22 @@
   "javascript",
   "progressive"
  ],
+ "vuetify": [
+  "ui components",
+  "vue framework",
+  "material design",
+  "frontend"
+ ],
  "vulkan": [
   "graphics api",
   "gpu",
   "rendering",
   "gaming"
+ ],
+ "w3schools": [
+  "web development",
+  "tutorials",
+  "coding education"
  ],
  "wasabi": [
   "cloud storage",
@@ -3320,10 +4606,21 @@
   "compiler target",
   "runtime"
  ],
+ "wattpad": [
+  "storytelling",
+  "ebooks",
+  "writing community"
+ ],
  "wear-os": [
   "operating system",
   "smartwatch",
   "wearables"
+ ],
+ "webassembly": [
+  "runtime",
+  "browser",
+  "performance",
+  "compilation"
  ],
  "webpack": [
   "module bundler",
@@ -3335,6 +4632,11 @@
   "realtime communication",
   "protocol",
   "networking"
+ ],
+ "webstorm": [
+  "ide",
+  "javascript",
+  "jetbrains"
  ],
  "weights-and-biases": [
   "ai",
@@ -3368,6 +4670,11 @@
   "operating system",
   "desktop",
   "microsoft"
+ ],
+ "windows11": [
+  "operating system",
+  "microsoft",
+  "os"
  ],
  "wish": [
   "marketplace",
@@ -3419,6 +4726,11 @@
   "news",
   "rebrand"
  ],
+ "xai": [
+  "artificial intelligence",
+  "llm",
+  "chatbot"
+ ],
  "xamarin": [
   "mobile development",
   "cross-platform",
@@ -3439,9 +4751,9 @@
  ],
  "xcode": [
   "ide",
-  "ios development",
-  "macos development",
-  "apple"
+  "ios",
+  "apple",
+  "development"
  ],
  "xero": [
   "accounting",
@@ -3470,6 +4782,12 @@
   "venture capital",
   "incubator"
  ],
+ "yahoo": [
+  "search engine",
+  "email",
+  "portal",
+  "internet"
+ ],
  "yelp": [
   "reviews",
   "local business",
@@ -3479,6 +4797,11 @@
   "seo",
   "wordpress plugin",
   "content optimization"
+ ],
+ "youtrack": [
+  "issue tracking",
+  "jetbrains",
+  "project management"
  ],
  "youtube": [
   "video",
@@ -3491,6 +4814,11 @@
   "streaming",
   "audio",
   "google"
+ ],
+ "youtube-tv": [
+  "streaming",
+  "live tv",
+  "cord-cutting"
  ],
  "zabbix": [
   "monitoring",
@@ -3510,6 +4838,12 @@
   "vietnam",
   "social"
  ],
+ "zapier": [
+  "automation",
+  "integrations",
+  "no code",
+  "workflows"
+ ],
  "zara": [
   "fashion",
   "retail",
@@ -3526,6 +4860,12 @@
   "p2p",
   "banking",
   "transfer"
+ ],
+ "zendesk": [
+  "support",
+  "helpdesk",
+  "ticketing",
+  "customer service"
  ],
  "zeplin": [
   "design handoff",
@@ -3566,5 +4906,10 @@
   "scripting",
   "cli",
   "unix"
+ ],
+ "zustand": [
+  "state management",
+  "react",
+  "javascript"
  ]
 }
