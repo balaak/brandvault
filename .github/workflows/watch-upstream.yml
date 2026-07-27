@@ -1,0 +1,112 @@
+name: Watch upstream
+
+# Morning, afternoon and evening IST. Detection is free here — no LLM, five
+# HTTP requests — so the usual "nothing changed" run costs nothing and tells
+# nobody. Only a real finding produces an Issue.
+on:
+  schedule:
+    - cron: "30 2 * * *"   # 08:00 IST
+    - cron: "30 8 * * *"   # 14:00 IST
+    - cron: "30 14 * * *"  # 20:00 IST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: watch-upstream
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+
+      - name: Check upstream sources
+        id: watch
+        run: |
+          node scripts/watch-upstream.mjs > report.json
+          echo "actionable=$(node -p "require('./report.json').actionable")" >> "$GITHUB_OUTPUT"
+          cat report.json
+
+      - name: Open or update the sync issue
+        if: steps.watch.outputs.actionable == 'true'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const r = require('./report.json');
+            const TITLE = '🔄 Upstream sync — new logos available';
+
+            const lines = [
+              `_Last checked: ${r.checkedAt}_`,
+              '',
+              `Index currently holds **${r.indexCount}** brands.`,
+              '',
+            ];
+
+            if (r.totalNewUpstream > 0) {
+              lines.push(`## ${r.totalNewUpstream} new brand(s) upstream`, '');
+              for (const [src, list] of Object.entries(r.newBySource ?? {})) {
+                lines.push(`**${src}** — ${list.length}`);
+                lines.push('```');
+                lines.push(list.slice(0, 60).join('\n'));
+                if (list.length > 60) lines.push(`… and ${list.length - 60} more`);
+                lines.push('```', '');
+              }
+              lines.push('To pull these in:', '```bash',
+                './scripts/fetch-sources.sh && npm run data && npm run build:pages', '```', '');
+            }
+
+            if (r.wantedFound?.length) {
+              lines.push('## 🎯 From the wanted list — now available upstream', '');
+              lines.push(r.wantedFound.map((w) => `- ${w}`).join('\n'), '');
+            }
+
+            if (Object.keys(r.errors ?? {}).length) {
+              lines.push('## ⚠️ Source errors', '');
+              for (const [k, v] of Object.entries(r.errors)) lines.push(`- \`${k}\`: ${v}`);
+              lines.push('');
+            }
+
+            lines.push(`_${r.wantedStillMissingCount} brands on the wanted list are still absent everywhere._`);
+
+            const body = lines.join('\n');
+            const { owner, repo } = context.repo;
+            const existing = await github.rest.issues.listForRepo({
+              owner, repo, state: 'open', labels: 'upstream-sync', per_page: 5,
+            });
+
+            if (existing.data.length) {
+              // Update in place rather than opening a new issue three times a
+              // day — the board should show one live item, not a changelog.
+              await github.rest.issues.update({
+                owner, repo, issue_number: existing.data[0].number, title: TITLE, body,
+              });
+              core.info(`Updated #${existing.data[0].number}`);
+            } else {
+              const created = await github.rest.issues.create({
+                owner, repo, title: TITLE, body, labels: ['upstream-sync', 'backlog'],
+              });
+              core.info(`Opened #${created.data.number}`);
+            }
+
+      - name: Close the sync issue when nothing is pending
+        if: steps.watch.outputs.actionable != 'true'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const open = await github.rest.issues.listForRepo({
+              owner, repo, state: 'open', labels: 'upstream-sync', per_page: 5,
+            });
+            for (const i of open.data) {
+              await github.rest.issues.createComment({
+                owner, repo, issue_number: i.number,
+                body: '✅ Upstream is now in sync — closing automatically.',
+              });
+              await github.rest.issues.update({ owner, repo, issue_number: i.number, state: 'closed' });
+            }
