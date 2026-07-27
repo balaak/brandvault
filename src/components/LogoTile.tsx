@@ -105,11 +105,17 @@ function LogoTileImpl({
         {selected && <Check className="h-3 w-3 text-white" strokeWidth={3.5} />}
       </button>
 
-      {/* Logo well — click opens detail, ⌘-click selects, shift-click ranges. */}
+      {/* Logo well — click opens detail, ⌘-click selects, shift-click ranges.
+          A handful of marks are white-on-transparent and would be an empty
+          square on white, so the well goes dark for those rather than us
+          recolouring somebody's trademark. */}
       <button
         type="button"
         onClick={handleWellClick}
-        className="grid h-[104px] w-full place-items-center rounded-t-lg px-6"
+        className={cn(
+          "grid h-[104px] w-full place-items-center rounded-t-lg px-6",
+          logo.darkBg && "m-[1px] h-[102px] w-[calc(100%-2px)] rounded-t-[11px] bg-[oklch(0.22_0_0)]",
+        )}
         aria-label={`View ${logo.name}`}
       >
         {file && (
@@ -132,6 +138,9 @@ function LogoTileImpl({
         <p className="truncate text-[13px] font-medium leading-tight text-ink" title={logo.name}>
           {logo.name}
         </p>
+        {logo.tags?.length ? (
+          <p className="sr-only">{logo.tags.join(", ")}</p>
+        ) : null}
 
         <div className="flex items-center gap-1">
           {/* The chip is simultaneously the swatch, the value, and the copy

@@ -1,0 +1,2708 @@
+{
+ "1password": [
+  "1pass",
+  "one password",
+  "agilebits"
+ ],
+ "4chan": [
+  "chan",
+  "imageboard"
+ ],
+ "9gag": [
+  "meme feed",
+  "viral content site"
+ ],
+ "acer": [
+  "acer inc",
+  "predator"
+ ],
+ "adidas": [
+  "adidas ag",
+  "three stripes"
+ ],
+ "adobe": [
+  "adobe systems",
+  "creative cloud",
+  "adobe cc"
+ ],
+ "adobe-after-effects": [
+  "after effects",
+  "ae",
+  "aftereffects"
+ ],
+ "adobe-animate": [
+  "animate",
+  "flash",
+  "adobe flash",
+  "flash professional"
+ ],
+ "adobe-dreamweaver": [
+  "dreamweaver",
+  "dw",
+  "macromedia dreamweaver"
+ ],
+ "adobe-illustrator": [
+  "illustrator",
+  "ai",
+  "illy",
+  "adobe ai"
+ ],
+ "adobe-indesign": [
+  "indesign",
+  "id",
+  "in design"
+ ],
+ "adobe-lightroom": [
+  "lightroom",
+  "lr",
+  "light room"
+ ],
+ "adobe-photoshop": [
+  "photoshop",
+  "ps",
+  "psd",
+  "photoshopp",
+  "photshop"
+ ],
+ "adobe-premiere": [
+  "premiere",
+  "pr",
+  "premiere pro",
+  "adobe pr"
+ ],
+ "adobe-sign": [
+  "echosign",
+  "adobe echosign",
+  "esign"
+ ],
+ "adobe-xd": [
+  "xd",
+  "experience design",
+  "adobe experience design"
+ ],
+ "adobefirefly": [
+  "firefly",
+  "adobe ai"
+ ],
+ "adyen": [
+  "adyen nv",
+  "adyen payments"
+ ],
+ "affinity-designer": [
+  "affinity",
+  "serif affinity designer"
+ ],
+ "affinity-photo": [
+  "affinity",
+  "serif affinity photo"
+ ],
+ "after-effects": [
+  "ae",
+  "adobe after effects"
+ ],
+ "afterpay": [
+  "clearpay",
+  "afterpay us"
+ ],
+ "air-france": [
+  "af",
+  "air france airlines"
+ ],
+ "airbnb": [
+  "abnb",
+  "airbandb"
+ ],
+ "airbus": [
+  "airbus se",
+  "airbus group"
+ ],
+ "alibaba": [
+  "aliyun",
+  "alibaba group"
+ ],
+ "alibaba-com": [
+  "alibaba group",
+  "alibaba wholesale",
+  "alibaba b2b"
+ ],
+ "amazon-q": [
+  "aws q",
+  "amazon q developer"
+ ],
+ "amazon-web-services": [
+  "aws",
+  "amazon cloud",
+  "amzn cloud"
+ ],
+ "amd": [
+  "radeon",
+  "ryzen",
+  "advanced micro devices"
+ ],
+ "american-airlines": [
+  "aa",
+  "american air"
+ ],
+ "american-express": [
+  "amex",
+  "amex card"
+ ],
+ "android": [
+  "android os",
+  "google android",
+  "droid"
+ ],
+ "android-studio": [
+  "as",
+  "android ide",
+  "google android ide"
+ ],
+ "angular": [
+  "ng",
+  "angular2"
+ ],
+ "angularjs": [
+  "angular 1",
+  "ng1"
+ ],
+ "ansible": [
+  "red hat ansible",
+  "ansible playbook"
+ ],
+ "anthropic": [
+  "claude",
+  "claude ai",
+  "anthropic ai"
+ ],
+ "apache-airflow": [
+  "airflow",
+  "python airflow"
+ ],
+ "apache-hadoop": [
+  "hadoop",
+  "hdfs",
+  "map reduce"
+ ],
+ "apache-kafka": [
+  "kafka",
+  "event streaming"
+ ],
+ "apache-maven": [
+  "maven",
+  "mvn"
+ ],
+ "apache-spark": [
+  "spark",
+  "pyspark"
+ ],
+ "apache-tomcat": [
+  "tomcat",
+  "apache tomcat server"
+ ],
+ "app-store": [
+  "apple app store",
+  "ios app store",
+  "itunes app store"
+ ],
+ "apple": [
+  "aapl",
+  "apple inc",
+  "apple computer"
+ ],
+ "apple-ios-app-store": [
+  "app store",
+  "ios app store",
+  "itunes store"
+ ],
+ "apple-music": [
+  "itunes",
+  "apple itunes",
+  "i tunes"
+ ],
+ "apple-podcasts": [
+  "itunes podcasts",
+  "podcasts app"
+ ],
+ "apple-tv": [
+  "apple tv plus",
+  "atv"
+ ],
+ "arduino": [
+  "arduino uno",
+  "arduino nano"
+ ],
+ "asana": [
+  "assana",
+  "asana tasks"
+ ],
+ "astro": [
+  "astrojs",
+  "astro build"
+ ],
+ "asus": [
+  "republic of gamers",
+  "rog"
+ ],
+ "atlassian": [
+  "jira maker",
+  "confluence maker"
+ ],
+ "auth0": [
+  "auth zero",
+  "okta auth0"
+ ],
+ "aws": [
+  "amazon web services",
+  "amazon cloud"
+ ],
+ "aws-cloudfront": [
+  "cloudfront",
+  "amazon cdn"
+ ],
+ "aws-dynamodb": [
+  "dynamodb",
+  "dynamo",
+  "amazon dynamo"
+ ],
+ "aws-ec2-elastic-compute-cloud": [
+  "ec2",
+  "amazon ec2",
+  "elastic compute"
+ ],
+ "aws-eks-elastic-kubernetes-service": [
+  "eks",
+  "amazon eks",
+  "managed kubernetes"
+ ],
+ "aws-iam-identity-and-access-management": [
+  "iam",
+  "aws iam",
+  "amazon iam"
+ ],
+ "aws-kms-key-management-service": [
+  "kms",
+  "aws kms"
+ ],
+ "aws-lambda": [
+  "lambda",
+  "amazon lambda",
+  "serverless"
+ ],
+ "aws-rds-relational-database-service": [
+  "rds",
+  "amazon rds"
+ ],
+ "aws-route-53": [
+  "route 53",
+  "route53",
+  "r53",
+  "amazon route 53"
+ ],
+ "aws-s3-simple-storage-service": [
+  "s3",
+  "amazon s3",
+  "simple storage"
+ ],
+ "aws-waf-web-application-firewall": [
+  "waf",
+  "aws waf"
+ ],
+ "axios": [
+  "axios.js",
+  "axois"
+ ],
+ "azure": [
+  "microsoft azure",
+  "ms azure",
+  "windows azure"
+ ],
+ "azuredevops": [
+  "vsts",
+  "tfs",
+  "ado"
+ ],
+ "babel": [
+  "babel.js",
+  "babeljs"
+ ],
+ "backblaze": [
+  "b2",
+  "backblaze b2"
+ ],
+ "bank-of-america": [
+  "boa",
+  "bofa",
+  "bank of america merrill lynch"
+ ],
+ "barclays": [
+  "barclaycard",
+  "barclays bank"
+ ],
+ "bash": [
+  "bourne again shell",
+  "bash shell",
+  "sh"
+ ],
+ "bazel": [
+  "bazel build",
+  "google bazel"
+ ],
+ "beats-by-dre": [
+  "beats",
+  "beats headphones",
+  "dr dre headphones"
+ ],
+ "bereal": [
+  "daily photo app",
+  "authentic photo app"
+ ],
+ "billboard": [
+  "billboard charts",
+  "billboard magazine"
+ ],
+ "binance": [
+  "bnb",
+  "binance exchange"
+ ],
+ "bing": [
+  "microsoft bing",
+  "bing search"
+ ],
+ "bitcoin": [
+  "btc",
+  "satoshi"
+ ],
+ "black": [
+  "black formatter",
+  "python black"
+ ],
+ "blackberry": [
+  "research in motion",
+  "rim",
+  "blackberry mobile"
+ ],
+ "blender": [
+  "blender 3d",
+  "blendr"
+ ],
+ "bluesky": [
+  "bsky",
+  "atproto",
+  "twitter alternative"
+ ],
+ "boeing": [
+  "boeing company",
+  "boeing aircraft"
+ ],
+ "booking-com": [
+  "booking",
+  "booking app"
+ ],
+ "bootstrap": [
+  "twitter bootstrap",
+  "bootstrapcss"
+ ],
+ "bower": [
+  "bower.io",
+  "bower package manager"
+ ],
+ "box": [
+  "box.com",
+  "box.net"
+ ],
+ "braintree": [
+  "braintree payments",
+  "paypal braintree"
+ ],
+ "british-airways": [
+  "ba",
+  "british air"
+ ],
+ "bruno": [
+  "bruno api client",
+  "usebruno"
+ ],
+ "bun": [
+  "bunjs",
+  "bun.sh"
+ ],
+ "burger-king": [
+  "bk",
+  "burger king corp"
+ ],
+ "buzzfeed": [
+  "buzzfeed news",
+  "listicles site"
+ ],
+ "bytedance": [
+  "tiktok parent",
+  "tiktok owner"
+ ],
+ "c": [
+  "c language",
+  "ansi c",
+  "c lang"
+ ],
+ "c-sharp-c": [
+  "c sharp",
+  "csharp",
+  "c#",
+  "see sharp"
+ ],
+ "caddy": [
+  "caddy server",
+  "caddyserver"
+ ],
+ "calendly": [
+  "calendly scheduling",
+  "calendly app"
+ ],
+ "canva": [
+  "cava",
+  "canva design"
+ ],
+ "cardano": [
+  "ada",
+  "ada coin"
+ ],
+ "carrefour": [
+  "carrefour market",
+  "carrefour express"
+ ],
+ "chainlink": [
+  "link",
+  "chainlink oracle"
+ ],
+ "chase": [
+  "jpmorgan chase",
+  "jp morgan",
+  "chase bank"
+ ],
+ "chef": [
+  "chef infra",
+  "opscode chef"
+ ],
+ "chrome": [
+  "google chrome",
+  "chrome browser"
+ ],
+ "chrome-web-store": [
+  "chrome store",
+  "chrome extensions store"
+ ],
+ "cinema-4d": [
+  "c4d",
+  "maxon cinema 4d"
+ ],
+ "claude": [
+  "anthropic",
+  "claude ai",
+  "claude sonnet",
+  "claude opus"
+ ],
+ "claude-ai": [
+  "claude",
+  "anthropic",
+  "claude chat"
+ ],
+ "claude-code": [
+  "claude cli",
+  "anthropic cli",
+  "cc"
+ ],
+ "clion": [
+  "jetbrains clion",
+  "clion ide"
+ ],
+ "clojure": [
+  "clojure lang",
+  "clojure programming"
+ ],
+ "cloudflare": [
+  "cf",
+  "cloudfare"
+ ],
+ "cloudflare-pages": [
+  "cf pages",
+  "pages",
+  "cloudflare hosting"
+ ],
+ "cloudflare-workers": [
+  "cf workers",
+  "workers",
+  "edge functions"
+ ],
+ "clubhouse": [
+  "drop-in audio app",
+  "audio chat rooms"
+ ],
+ "cnet": [
+  "tech news site",
+  "product reviews site"
+ ],
+ "codecademy": [
+  "code academy",
+  "codecademy pro"
+ ],
+ "codex": [
+  "openai codex",
+  "gpt codex"
+ ],
+ "coinbase": [
+  "cbse",
+  "coinbase exchange"
+ ],
+ "conda": [
+  "anaconda conda",
+  "miniconda"
+ ],
+ "confluence": [
+  "atlassian confluence",
+  "confluance"
+ ],
+ "consul": [
+  "hashicorp consul",
+  "consul.io"
+ ],
+ "contentful": [
+  "contentfull",
+  "headless cms contentful"
+ ],
+ "copilot": [
+  "github copilot",
+  "code copilot"
+ ],
+ "coursera": [
+  "coursera plus",
+  "coursera courses"
+ ],
+ "cplusplus": [
+  "c++",
+  "cpp"
+ ],
+ "creative-commons": [
+  "cc license",
+  "cc0"
+ ],
+ "csharp": [
+  "c#",
+  "dotnet csharp"
+ ],
+ "css": [
+  "css3",
+  "stylesheets",
+  "cascading style sheets"
+ ],
+ "css-new": [
+  "css3",
+  "css",
+  "cascading style sheets"
+ ],
+ "curl": [
+  "curl command",
+  "libcurl"
+ ],
+ "cursor": [
+  "cursor ai",
+  "cursor editor"
+ ],
+ "cypress": [
+  "cypress.io",
+  "cypressjs"
+ ],
+ "d3": [
+  "d3.js",
+  "d3js"
+ ],
+ "dart": [
+  "dart lang",
+  "dartlang"
+ ],
+ "databricks": [
+  "lakehouse",
+  "spark cloud"
+ ],
+ "davinci-resolve": [
+  "resolve",
+  "dvr",
+  "davinci"
+ ],
+ "deepl": [
+  "deepl translate",
+  "deepl translator"
+ ],
+ "deepseek": [
+  "deepseek ai",
+  "deepseek r1",
+  "deepseek v3"
+ ],
+ "dell": [
+  "alienware",
+  "dell computers"
+ ],
+ "delta": [
+  "delta air lines",
+  "delta airlines"
+ ],
+ "deno": [
+  "denojs",
+  "deno.land"
+ ],
+ "deviantart": [
+  "da",
+  "fan art site"
+ ],
+ "digitalocean": [
+  "do",
+  "droplets"
+ ],
+ "diners-club": [
+  "diners club international",
+  "dci"
+ ],
+ "discord": [
+  "discrod",
+  "disord",
+  "discord chat"
+ ],
+ "discover": [
+  "discover card",
+  "discover it"
+ ],
+ "disney": [
+  "disney plus",
+  "the walt disney company"
+ ],
+ "dji": [
+  "dji drones",
+  "mavic"
+ ],
+ "docker": [
+  "dockr",
+  "docker engine",
+  "containers"
+ ],
+ "dolby": [
+  "dolby atmos",
+  "dolby digital",
+  "dolby labs"
+ ],
+ "dot-net": [
+  ".net",
+  ".net framework",
+  "microsoft dotnet"
+ ],
+ "drizzle": [
+  "drizzle orm",
+  "drizzleorm"
+ ],
+ "drupal": [
+  "drupal cms",
+  "drupel"
+ ],
+ "duckduckgo": [
+  "ddg",
+  "private search engine"
+ ],
+ "ebay": [
+  "ebay motors",
+  "half.com"
+ ],
+ "eclipse": [
+  "eclipse ide",
+  "eclipse foundation"
+ ],
+ "edge": [
+  "microsoft edge",
+  "ms edge"
+ ],
+ "elastic": [
+  "elasticsearch",
+  "es",
+  "elk"
+ ],
+ "elasticsearch": [
+  "es",
+  "elk",
+  "elastic"
+ ],
+ "electron": [
+  "electronjs",
+  "electron.js"
+ ],
+ "eleventy": [
+  "11ty",
+  "eleventy.js"
+ ],
+ "emirates": [
+  "emirates airline",
+  "fly emirates"
+ ],
+ "emmet": [
+  "emmet.io",
+  "zen coding"
+ ],
+ "erlang": [
+  "erlang/otp",
+  "erlang lang"
+ ],
+ "ethereum": [
+  "eth",
+  "ether",
+  "evm"
+ ],
+ "etsy": [
+  "etsy shop",
+  "handmade marketplace"
+ ],
+ "evernote": [
+  "evernote app",
+  "evernote notes"
+ ],
+ "expedia": [
+  "expedia.com",
+  "expedia travel"
+ ],
+ "f": [
+  "f sharp",
+  "fsharp"
+ ],
+ "f1": [
+  "formula 1",
+  "formula one"
+ ],
+ "facebook": [
+  "meta",
+  "fb",
+  "facebok"
+ ],
+ "facebook-gaming": [
+  "fb gaming",
+  "facebook live gaming"
+ ],
+ "facebook-live": [
+  "fb live",
+  "live streaming"
+ ],
+ "faker": [
+  "faker.js",
+  "fakerjs"
+ ],
+ "fandango": [
+  "fandango movies",
+  "fandango tickets"
+ ],
+ "fandom": [
+  "wikia",
+  "fan wiki"
+ ],
+ "fedora": [
+  "fedora linux",
+  "fedora core"
+ ],
+ "fifa": [
+  "federation internationale de football association",
+  "world cup organizer"
+ ],
+ "figma": [
+  "figam",
+  "fimga",
+  "figma design",
+  "figmaa"
+ ],
+ "firebase": [
+  "google firebase",
+  "firestore"
+ ],
+ "fish-shell": [
+  "fish",
+  "friendly interactive shell"
+ ],
+ "fiverr": [
+  "fiverr gigs",
+  "fiverr pro"
+ ],
+ "flickr": [
+  "flicker",
+  "flikr"
+ ],
+ "flipboard": [
+  "news magazine app",
+  "content aggregator"
+ ],
+ "flutter": [
+  "flutter dart",
+  "google flutter"
+ ],
+ "flux": [
+  "black forest labs",
+  "flux ai"
+ ],
+ "fortran": [
+  "fortran77",
+  "fortran language"
+ ],
+ "freelancer": [
+  "freelancer.com",
+  "getafreelancer"
+ ],
+ "gemini": [
+  "google gemini",
+  "bard",
+  "gemini ai"
+ ],
+ "genius": [
+  "rap genius",
+  "genius lyrics"
+ ],
+ "giphy": [
+  "giffy",
+  "giphy gifs"
+ ],
+ "git": [
+  "git scm",
+  "version control"
+ ],
+ "gitea": [
+  "gitea.io",
+  "giteaa"
+ ],
+ "gitee": [
+  "gitee.com",
+  "chinese github"
+ ],
+ "github": [
+  "githb",
+  "gihub",
+  "gh"
+ ],
+ "github-actions": [
+  "gh actions",
+  "github ci"
+ ],
+ "github-copilot": [
+  "copilot",
+  "gh copilot",
+  "github ai"
+ ],
+ "github-pages": [
+  "gh pages",
+  "github.io"
+ ],
+ "github-sponsors": [
+  "gh sponsors",
+  "github sponsorship"
+ ],
+ "githubcodespaces": [
+  "codespaces",
+  "gh codespaces"
+ ],
+ "gitlab": [
+  "gl",
+  "gitlab ci"
+ ],
+ "glovo": [
+  "glovo delivery",
+  "glovoapp"
+ ],
+ "gmail": [
+  "google mail",
+  "googlemail"
+ ],
+ "gnu-bash": [
+  "bash",
+  "bourne again shell"
+ ],
+ "gnu-emacs": [
+  "emacs",
+  "emacs editor"
+ ],
+ "go": [
+  "golang",
+  "go lang",
+  "google go"
+ ],
+ "goland": [
+  "jetbrains goland",
+  "go ide"
+ ],
+ "goodreads": [
+  "gr",
+  "amazon goodreads",
+  "book tracker"
+ ],
+ "google": [
+  "alphabet",
+  "googl",
+  "gooogle"
+ ],
+ "google-analytics": [
+  "ga",
+  "ga4",
+  "google stats",
+  "universal analytics"
+ ],
+ "google-authenticator": [
+  "gauth",
+  "google auth"
+ ],
+ "google-bard": [
+  "bard",
+  "gemini",
+  "google ai chat"
+ ],
+ "google-bigquery": [
+  "bigquery",
+  "bq",
+  "big query"
+ ],
+ "google-chat": [
+  "hangouts chat",
+  "gchat"
+ ],
+ "google-chrome": [
+  "chrome",
+  "chrome browser",
+  "google browser"
+ ],
+ "google-classroom": [
+  "gclassroom",
+  "classroom"
+ ],
+ "google-cloud": [
+  "gcp",
+  "google cloud platform",
+  "g cloud"
+ ],
+ "google-docs": [
+  "gdocs",
+  "g docs",
+  "docs"
+ ],
+ "google-drive": [
+  "gdrive",
+  "g drive",
+  "drive"
+ ],
+ "google-gemini": [
+  "gemini",
+  "bard",
+  "google bard",
+  "google ai"
+ ],
+ "google-gmail": [
+  "gmail",
+  "google mail",
+  "g mail"
+ ],
+ "google-maps": [
+  "gmaps",
+  "g maps",
+  "maps"
+ ],
+ "google-meet": [
+  "meet",
+  "hangouts",
+  "google hangouts",
+  "gmeet"
+ ],
+ "google-messages": [
+  "android messages",
+  "messages by google"
+ ],
+ "google-news": [
+  "news aggregator",
+  "google news app"
+ ],
+ "google-pay": [
+  "gpay",
+  "g pay",
+  "android pay",
+  "google wallet"
+ ],
+ "google-play": [
+  "play store",
+  "android market",
+  "google play store"
+ ],
+ "google-scholar": [
+  "gscholar",
+  "scholar.google"
+ ],
+ "google-sheets": [
+  "gsheets",
+  "g sheets",
+  "sheets"
+ ],
+ "google-slides": [
+  "gslides",
+  "g slides",
+  "slides"
+ ],
+ "google-workspace": [
+  "g suite",
+  "gsuite",
+  "google apps",
+  "google suite"
+ ],
+ "graphite": [
+  "graphite.dev",
+  "graphite app"
+ ],
+ "gravatar": [
+  "globally recognized avatar",
+  "avatar service"
+ ],
+ "grok": [
+  "grok ai",
+  "xai grok"
+ ],
+ "groovy": [
+  "apache groovy",
+  "groovy lang"
+ ],
+ "groq": [
+  "groq chip",
+  "groq inference"
+ ],
+ "groupme": [
+  "group texting app",
+  "microsoft groupme"
+ ],
+ "groupon": [
+  "groupon deals",
+  "groupon goods"
+ ],
+ "gsap": [
+  "greensock",
+  "gsap animation"
+ ],
+ "gumroad": [
+  "gumroad shop",
+  "gumroad store"
+ ],
+ "gunicorn": [
+  "green unicorn",
+  "gunicorn wsgi"
+ ],
+ "gutenberg": [
+  "wordpress gutenberg",
+  "block editor"
+ ],
+ "h-and-m": [
+  "hennes and mauritz",
+  "hennes & mauritz"
+ ],
+ "harmonyos": [
+  "hongmeng os",
+  "huawei os"
+ ],
+ "hasura": [
+  "hasura graphql",
+  "hasura engine"
+ ],
+ "hbo": [
+  "max",
+  "hbo max",
+  "home box office"
+ ],
+ "hbo-max": [
+  "max",
+  "hbo"
+ ],
+ "headspace": [
+  "headspace app",
+  "headspace meditation"
+ ],
+ "helm": [
+  "helm charts",
+  "kubernetes helm"
+ ],
+ "heroku": [
+  "heruko",
+  "heroko",
+  "dynos"
+ ],
+ "hetzner": [
+  "hetzner cloud",
+  "hetzner online"
+ ],
+ "hilton": [
+  "hilton hotels",
+  "hilton honors"
+ ],
+ "hp": [
+  "hewlett-packard",
+  "hewlett packard",
+  "hp inc"
+ ],
+ "hsbc": [
+  "hongkong and shanghai banking corporation",
+  "hsbc bank"
+ ],
+ "htc": [
+  "htc corporation",
+  "htc vive maker"
+ ],
+ "html5": [
+  "html",
+  "hypertext markup"
+ ],
+ "httpie": [
+  "http pie",
+  "httpie cli"
+ ],
+ "hugo": [
+  "gohugo",
+  "hugo static"
+ ],
+ "ibm": [
+  "international business machines",
+  "big blue"
+ ],
+ "icloud": [
+  "apple cloud",
+  "icloud drive"
+ ],
+ "illustrator": [
+  "ai",
+  "adobe illustrator",
+  "illy"
+ ],
+ "imessage": [
+  "apple messages",
+  "blue bubbles"
+ ],
+ "indesign": [
+  "id",
+  "adobe indesign"
+ ],
+ "insomnia": [
+  "insomnia rest client",
+  "insomnia api"
+ ],
+ "instacart": [
+  "instacart shopper",
+  "instacart grocery"
+ ],
+ "instagram": [
+  "insta",
+  "ig",
+  "instgram",
+  "gram"
+ ],
+ "intel": [
+  "core i7",
+  "intel corp",
+  "xeon"
+ ],
+ "intellij-idea": [
+  "intellij",
+  "idea",
+  "jetbrains idea"
+ ],
+ "intercom": [
+  "intercom messenger",
+  "intercom inc"
+ ],
+ "internet-archive": [
+  "archive.org",
+  "wayback machine"
+ ],
+ "internet-explorer": [
+  "ie",
+  "explorer",
+  "msie"
+ ],
+ "intuit": [
+  "quickbooks",
+  "qb",
+  "turbotax",
+  "mint"
+ ],
+ "ios": [
+  "iphone os",
+  "apple ios",
+  "ipados"
+ ],
+ "java": [
+  "jvm",
+  "java se",
+  "jdk"
+ ],
+ "javascript": [
+  "js",
+  "ecmascript",
+  "javascrpt"
+ ],
+ "javascript-js": [
+  "js",
+  "ecmascript",
+  "java script"
+ ],
+ "jcb": [
+  "japan credit bureau",
+  "jcb card"
+ ],
+ "jenkins": [
+  "hudson",
+  "jenkins ci"
+ ],
+ "jfrog": [
+  "jfrog artifactory",
+  "jfrog platform"
+ ],
+ "jio": [
+  "reliance jio",
+  "jio mobile"
+ ],
+ "jira": [
+  "atlassian jira",
+  "jira tickets",
+  "jira software"
+ ],
+ "jira-software": [
+  "jira",
+  "atlassian jira"
+ ],
+ "jordan": [
+  "air jordan",
+  "jordan brand"
+ ],
+ "jquery": [
+  "jquery.js",
+  "jqry"
+ ],
+ "json": [
+  "json format",
+  "javascript object notation"
+ ],
+ "json-web-tokens": [
+  "jwt",
+  "jwt.io"
+ ],
+ "julia": [
+  "julia lang",
+  "julialang"
+ ],
+ "junit5": [
+  "junit",
+  "java testing framework"
+ ],
+ "kakaotalk": [
+  "kakao",
+  "kkt"
+ ],
+ "khan-academy": [
+  "khan",
+  "khan academy kids"
+ ],
+ "kia": [
+  "kia motors",
+  "kia corporation"
+ ],
+ "kimi": [
+  "kimi ai",
+  "moonshot kimi"
+ ],
+ "kling": [
+  "kling ai",
+  "kuaishou kling"
+ ],
+ "klm": [
+  "klm royal dutch airlines",
+  "royal dutch airlines"
+ ],
+ "kotlin": [
+  "kt",
+  "kotlin lang",
+  "android kotlin"
+ ],
+ "krita": [
+  "kde krita",
+  "krita foundation"
+ ],
+ "kubernetes": [
+  "k8s",
+  "kube",
+  "kubernets",
+  "k8"
+ ],
+ "league-of-legends": [
+  "lol",
+  "league"
+ ],
+ "lenovo": [
+  "thinkpad maker",
+  "ibm laptops"
+ ],
+ "libreoffice": [
+  "openoffice",
+  "open office"
+ ],
+ "lighthouse": [
+  "google lighthouse",
+  "lighthouse ci"
+ ],
+ "line": [
+  "line messenger",
+  "naver line"
+ ],
+ "linear": [
+  "linear app",
+  "linear.app"
+ ],
+ "linkedin": [
+  "li",
+  "linkdin"
+ ],
+ "linode": [
+  "akamai linode",
+  "linode.com"
+ ],
+ "linux": [
+  "gnu linux",
+  "tux",
+  "linux kernel"
+ ],
+ "linux-mint": [
+  "mint linux",
+  "mint"
+ ],
+ "lodash": [
+  "lodash.js",
+  "low dash"
+ ],
+ "loom": [
+  "loom video",
+  "screen recorder"
+ ],
+ "lua": [
+  "lua lang",
+  "lua scripting"
+ ],
+ "lufthansa": [
+  "lh",
+  "lufthansa airlines"
+ ],
+ "luma": [
+  "luma ai",
+  "luma labs",
+  "dream machine"
+ ],
+ "macos": [
+  "os x",
+  "osx",
+  "apple os",
+  "mac"
+ ],
+ "macports": [
+  "port",
+  "macports.org"
+ ],
+ "maestro": [
+  "maestro card",
+  "mastercard maestro"
+ ],
+ "mahindra": [
+  "mahindra and mahindra",
+  "m&m"
+ ],
+ "mailchimp": [
+  "mailchimp email",
+  "chimp"
+ ],
+ "mamp": [
+  "mac apache mysql php",
+  "mamp pro"
+ ],
+ "markdown": [
+  "md",
+  "markdown lang"
+ ],
+ "marriott": [
+  "marriott hotels",
+  "marriott bonvoy"
+ ],
+ "mastodon": [
+  "masto",
+  "fediverse"
+ ],
+ "material-design": [
+  "material ui",
+  "google material",
+  "material you"
+ ],
+ "matplotlib": [
+  "mpl",
+  "pyplot"
+ ],
+ "maven": [
+  "apache maven",
+  "mvn"
+ ],
+ "max": [
+  "hbo max",
+  "hbo",
+  "warner bros discovery",
+  "hbomax"
+ ],
+ "mcdonald-s": [
+  "mcd",
+  "maccas",
+  "mickey d's"
+ ],
+ "mdn": [
+  "mdn web docs",
+  "mozilla developer network"
+ ],
+ "medium": [
+  "medium.com",
+  "medium blog"
+ ],
+ "meetup": [
+  "meetup.com",
+  "local events app"
+ ],
+ "mercurial": [
+  "hg",
+  "mercurial scm"
+ ],
+ "messenger": [
+  "fb messenger",
+  "facebook messenger"
+ ],
+ "meta": [
+  "facebook",
+  "fb",
+  "meta platforms",
+  "facebook inc"
+ ],
+ "meta-ai": [
+  "facebook ai",
+  "llama",
+  "meta assistant"
+ ],
+ "microsoft": [
+  "msft",
+  "ms",
+  "micosoft"
+ ],
+ "microsoft-azure": [
+  "azure",
+  "ms azure",
+  "windows azure",
+  "azur"
+ ],
+ "microsoft-copilot": [
+  "copilot",
+  "bing chat",
+  "ms copilot",
+  "office copilot"
+ ],
+ "microsoft-defender": [
+  "windows defender",
+  "ms defender",
+  "defender antivirus"
+ ],
+ "microsoft-edge": [
+  "edge",
+  "ms edge",
+  "edge browser"
+ ],
+ "microsoft-excel": [
+  "excel",
+  "xls",
+  "xlsx",
+  "spreadsheet",
+  "ms excel"
+ ],
+ "microsoft-net": [
+  "dot net",
+  ".net",
+  "dotnet",
+  "ms dotnet"
+ ],
+ "microsoft-office": [
+  "office",
+  "ms office",
+  "office 365",
+  "o365",
+  "microsoft 365"
+ ],
+ "microsoft-onedrive": [
+  "onedrive",
+  "skydrive",
+  "one drive"
+ ],
+ "microsoft-outlook": [
+  "outlook",
+  "hotmail",
+  "ms outlook",
+  "exchange mail"
+ ],
+ "microsoft-power-bi": [
+  "power bi",
+  "powerbi",
+  "pbi"
+ ],
+ "microsoft-powerpoint": [
+  "powerpoint",
+  "ppt",
+  "pptx",
+  "slides",
+  "deck"
+ ],
+ "microsoft-sharepoint": [
+  "sharepoint",
+  "ms sharepoint"
+ ],
+ "microsoft-sql-server": [
+  "sql server",
+  "mssql",
+  "ms sql",
+  "t-sql"
+ ],
+ "microsoft-teams": [
+  "teams",
+  "ms teams",
+  "msteams"
+ ],
+ "microsoft-windows": [
+  "windows",
+  "win",
+  "windows 11",
+  "win11",
+  "microsoft os"
+ ],
+ "microsoft-word": [
+  "word",
+  "doc",
+  "docx",
+  "ms word"
+ ],
+ "mistral": [
+  "mistral ai",
+  "mistral 7b"
+ ],
+ "monday": [
+  "monday.com",
+  "mondaycom",
+  "monday work os"
+ ],
+ "monero": [
+  "xmr",
+  "monero coin"
+ ],
+ "mongodb": [
+  "mongo",
+  "nosql"
+ ],
+ "monzo": [
+  "monzo bank",
+  "mondo"
+ ],
+ "motorola": [
+  "moto",
+  "motorola mobility"
+ ],
+ "msi": [
+  "micro-star",
+  "msi gaming"
+ ],
+ "mui": [
+  "material ui",
+  "material-ui"
+ ],
+ "mysql": [
+  "mysqldb",
+  "sql database"
+ ],
+ "n26": [
+  "number26",
+  "n26 bank"
+ ],
+ "net": [
+  "dot net",
+  ".net framework",
+  "dotnet"
+ ],
+ "netflix": [
+  "nflx",
+  "netfilx"
+ ],
+ "netlify": [
+  "netlfy",
+  "netifly"
+ ],
+ "new-york-times": [
+  "nyt",
+  "the times",
+  "the paper of record"
+ ],
+ "nextdoor": [
+  "neighborhood app",
+  "local community app"
+ ],
+ "nike": [
+  "nike inc",
+  "swoosh"
+ ],
+ "node-js": [
+  "node",
+  "nodej"
+ ],
+ "nokia": [
+  "nokia mobile",
+  "hmd global"
+ ],
+ "norton": [
+  "norton antivirus",
+  "norton lifelock",
+  "symantec norton"
+ ],
+ "notepad": [
+  "npp",
+  "notepad plus plus"
+ ],
+ "notion": [
+  "notion so",
+  "notion app"
+ ],
+ "npm": [
+  "node package manager",
+  "npmjs",
+  "npm registry"
+ ],
+ "nubank": [
+  "nu holdings",
+  "nubank roxinho"
+ ],
+ "nuxt": [
+  "nuxtjs",
+  "nuxt.js",
+  "nuxt js"
+ ],
+ "nvidia": [
+  "geforce",
+  "rtx",
+  "cuda",
+  "nvida"
+ ],
+ "nvm": [
+  "node version manager",
+  "nvm.sh"
+ ],
+ "nx": [
+  "nx.dev",
+  "nrwl nx"
+ ],
+ "o2": [
+  "o2 telefonica",
+  "o2 uk"
+ ],
+ "oauth": [
+  "oauth2",
+  "oauth 2.0"
+ ],
+ "obs-studio": [
+  "obs",
+  "open broadcaster software"
+ ],
+ "oculus": [
+  "meta quest",
+  "oculus rift",
+  "oculus quest"
+ ],
+ "okta": [
+  "okta identity",
+  "auth0 parent"
+ ],
+ "okx": [
+  "okex",
+  "ok exchange"
+ ],
+ "openai": [
+  "chatgpt",
+  "gpt",
+  "chat gpt",
+  "gpt4"
+ ],
+ "openapi": [
+  "swagger",
+  "openapi spec"
+ ],
+ "openshift": [
+  "red hat openshift",
+  "ocp"
+ ],
+ "opera-gx": [
+  "opera gx browser",
+  "gaming browser"
+ ],
+ "oracle": [
+  "oracle corporation",
+  "oracle db",
+  "oracle cloud"
+ ],
+ "ovh": [
+  "ovhcloud",
+  "ovh cloud"
+ ],
+ "pandas": [
+  "pandas python",
+  "panda"
+ ],
+ "pandoc": [
+  "pandoc.org",
+  "document converter"
+ ],
+ "paramount": [
+  "paramount plus",
+  "cbs all access"
+ ],
+ "passport": [
+  "passport.js",
+  "passportjs"
+ ],
+ "patreon": [
+  "patron",
+  "membership platform"
+ ],
+ "payoneer": [
+  "payoneer inc",
+  "payoneer card"
+ ],
+ "paypal": [
+  "paypall",
+  "pp"
+ ],
+ "paytm": [
+  "one97 communications",
+  "paytm wallet"
+ ],
+ "peloton": [
+  "peloton bike",
+  "peloton interactive"
+ ],
+ "percy": [
+  "percy.io",
+  "browserstack percy"
+ ],
+ "perforce": [
+  "p4",
+  "helix core"
+ ],
+ "perplexity": [
+  "perplexity ai",
+  "pplx"
+ ],
+ "photopea": [
+  "photopea online",
+  "free photoshop online"
+ ],
+ "photoshop": [
+  "ps",
+  "psd",
+  "adobe photoshop",
+  "photshop"
+ ],
+ "php": [
+  "php lang",
+  "hypertext preprocessor"
+ ],
+ "pinterest": [
+  "pin",
+  "pintrest",
+  "pinterest boards"
+ ],
+ "pixlr": [
+  "pixlr editor",
+  "pixlr express"
+ ],
+ "playstation": [
+  "ps5",
+  "ps4",
+  "sony playstation",
+  "psn"
+ ],
+ "playwright": [
+  "playwright.dev",
+  "ms playwright"
+ ],
+ "podman": [
+  "podman desktop",
+  "libpod"
+ ],
+ "polygon": [
+  "matic",
+  "matic network"
+ ],
+ "postcss": [
+  "postcss.org",
+  "autoprefixer"
+ ],
+ "postgresql": [
+  "postgres",
+  "pg",
+  "psql",
+  "postgre",
+  "postgress"
+ ],
+ "premierepro": [
+  "pr",
+  "premiere",
+  "adobe premiere"
+ ],
+ "prime-video": [
+  "amazon prime video",
+  "amazon video"
+ ],
+ "product-hunt": [
+  "ph",
+  "startup launch site"
+ ],
+ "prometheus": [
+  "prometheus.io",
+  "prometheus monitoring"
+ ],
+ "proton": [
+  "protonmail",
+  "proton mail",
+  "proton vpn"
+ ],
+ "proxmox": [
+  "proxmox ve",
+  "proxmox virtual environment"
+ ],
+ "pubg": [
+  "playerunknown's battlegrounds",
+  "battlegrounds"
+ ],
+ "puma": [
+  "puma se",
+  "puma sports"
+ ],
+ "puppet": [
+  "puppet labs",
+  "puppetlabs"
+ ],
+ "puppeteer": [
+  "puppeteer.js",
+  "headless chrome"
+ ],
+ "pusher": [
+  "pusher.com",
+  "pusher channels"
+ ],
+ "python": [
+  "py",
+  "pyhton",
+  "phyton",
+  "python3"
+ ],
+ "pytorch": [
+  "torch",
+  "meta ai framework"
+ ],
+ "qq": [
+  "tencent qq",
+  "oicq"
+ ],
+ "quizlet": [
+  "quizlet flashcards",
+  "quizlet app"
+ ],
+ "quora": [
+  "q&a site",
+  "questions and answers"
+ ],
+ "qwen": [
+  "alibaba qwen",
+  "tongyi qianwen"
+ ],
+ "r": [
+  "r lang",
+  "r language",
+  "r stats"
+ ],
+ "r-language": [
+  "r",
+  "r lang",
+  "r stats",
+  "cran"
+ ],
+ "rakuten": [
+  "rakuten ichiba",
+  "ebates",
+  "rakuten rewards"
+ ],
+ "rancher": [
+  "rancher labs",
+  "suse rancher"
+ ],
+ "raspberry-pi": [
+  "rpi",
+  "pi",
+  "raspi",
+  "rasberry pi"
+ ],
+ "rclone": [
+  "rclone.org",
+  "rsync for cloud"
+ ],
+ "react": [
+  "reactjs",
+  "react.js"
+ ],
+ "recaptcha": [
+  "google recaptcha",
+  "captcha"
+ ],
+ "reddit": [
+  "subreddit",
+  "redit",
+  "reddit inc"
+ ],
+ "redis": [
+  "redis cache",
+  "redis db"
+ ],
+ "remix": [
+  "remix run",
+  "remixjs"
+ ],
+ "renovate": [
+  "renovate bot",
+  "renovatebot"
+ ],
+ "retool": [
+  "retool.com",
+  "internal tool builder"
+ ],
+ "revolut": [
+  "revolut bank",
+  "revolut card"
+ ],
+ "rhinoceros": [
+  "rhino",
+  "rhino3d",
+  "rhino 3d"
+ ],
+ "rider": [
+  "jetbrains rider",
+  "rider ide"
+ ],
+ "ripple": [
+  "xrp",
+  "ripple labs"
+ ],
+ "robinhood": [
+  "rh",
+  "hood",
+  "robinhood markets"
+ ],
+ "rockstar-games": [
+  "rockstar",
+  "gta maker"
+ ],
+ "roku": [
+  "roku tv",
+  "roku streaming stick"
+ ],
+ "rollup": [
+  "rollup.js",
+  "rollupjs"
+ ],
+ "ruby-on-rails": [
+  "rails",
+  "ror",
+  "ruby rails",
+  "rails framework"
+ ],
+ "ruff": [
+  "astral ruff",
+  "ruff linter"
+ ],
+ "runway": [
+  "runwayml",
+  "runway ml"
+ ],
+ "rust": [
+  "rust lang",
+  "rustlang",
+  "cargo"
+ ],
+ "salesforce": [
+  "sfdc",
+  "crm"
+ ],
+ "samsung": [
+  "galaxy",
+  "samsung electronics"
+ ],
+ "sap": [
+  "sap se",
+  "sap erp",
+  "sap hana"
+ ],
+ "sega": [
+  "sega corporation",
+  "sega genesis"
+ ],
+ "semver": [
+  "semantic versioning",
+  "semver.org"
+ ],
+ "sendgrid": [
+  "twilio sendgrid",
+  "email api"
+ ],
+ "sepa": [
+  "single euro payments area",
+  "sepa transfer"
+ ],
+ "shell": [
+  "royal dutch shell",
+  "shell oil"
+ ],
+ "shopee": [
+  "shopee mall",
+  "shope"
+ ],
+ "shopify": [
+  "shopfiy",
+  "shopify store",
+  "shopfy"
+ ],
+ "sidekiq": [
+  "sidekiq.org",
+  "ruby background jobs"
+ ],
+ "signal": [
+  "private messenger",
+  "encrypted chat app"
+ ],
+ "sina-weibo": [
+  "weibo",
+  "chinese twitter"
+ ],
+ "singapore-airlines": [
+  "sq",
+  "singapore air"
+ ],
+ "sketch": [
+  "sketch app",
+  "bohemian coding"
+ ],
+ "sketchup": [
+  "google sketchup",
+  "trimble sketchup"
+ ],
+ "skype": [
+  "voip call app",
+  "video calling"
+ ],
+ "slack": [
+  "slak",
+  "slack chat"
+ ],
+ "snapchat": [
+  "snap",
+  "snap inc",
+  "snapchat inc"
+ ],
+ "solana": [
+  "sol",
+  "sol coin"
+ ],
+ "solid": [
+  "solidjs",
+  "solid.js"
+ ],
+ "sony": [
+  "sony corporation",
+  "sony electronics"
+ ],
+ "southwest-airlines": [
+  "southwest",
+  "swa"
+ ],
+ "spotify": [
+  "spotfy",
+  "spotifiy",
+  "spot"
+ ],
+ "spss": [
+  "ibm spss",
+  "statistical package for the social sciences"
+ ],
+ "sqlite": [
+  "sql lite",
+  "lite db"
+ ],
+ "square": [
+  "block",
+  "block inc",
+  "square pos"
+ ],
+ "square-enix": [
+  "squaresoft",
+  "final fantasy maker"
+ ],
+ "ssh": [
+  "secure shell",
+  "openssh"
+ ],
+ "stability-ai": [
+  "stable diffusion",
+  "stability",
+  "sd"
+ ],
+ "stack-exchange": [
+  "se network",
+  "q&a network"
+ ],
+ "starbucks": [
+  "sbux",
+  "starbucks coffee"
+ ],
+ "steam": [
+  "valve",
+  "steam store",
+  "steampowered"
+ ],
+ "strapi": [
+  "strapi cms",
+  "strapi.io"
+ ],
+ "strava": [
+  "strava app",
+  "strava running"
+ ],
+ "stripe": [
+  "stripe payments",
+  "stripe checkout"
+ ],
+ "substack": [
+  "newsletter platform",
+  "paid newsletter site"
+ ],
+ "subversion": [
+  "svn",
+  "apache subversion"
+ ],
+ "supabase": [
+  "supbase",
+  "firebase alternative"
+ ],
+ "suzuki": [
+  "suzuki motor corporation",
+  "maruti suzuki"
+ ],
+ "svelte": [
+  "svelte.js",
+  "sveltejs"
+ ],
+ "swc": [
+  "speedy web compiler",
+  "swc.rs"
+ ],
+ "swift": [
+  "swift lang",
+  "apple swift",
+  "swiftui lang"
+ ],
+ "symantec": [
+  "broadcom symantec",
+  "symantec corp"
+ ],
+ "tableau": [
+  "tablaeu",
+  "tableu",
+  "salesforce tableau"
+ ],
+ "taco-bell": [
+  "tb",
+  "taco bell corp"
+ ],
+ "tailwind-css": [
+  "tailwind",
+  "tailwing",
+  "tw"
+ ],
+ "target": [
+  "target corp",
+  "tgt",
+  "super target"
+ ],
+ "teamspeak": [
+  "ts3",
+  "voice chat"
+ ],
+ "techcrunch": [
+  "tc",
+  "tech news site"
+ ],
+ "telegram": [
+  "tg",
+  "telegram messenger",
+  "telegam"
+ ],
+ "temporal": [
+  "temporal.io",
+  "temporal workflow"
+ ],
+ "tencent": [
+  "qq parent",
+  "wechat owner"
+ ],
+ "tensorflow": [
+  "tf",
+  "keras backend"
+ ],
+ "terraform": [
+  "tf",
+  "hashicorp terraform",
+  "iac"
+ ],
+ "tesco": [
+  "tesco clubcard",
+  "tesco extra"
+ ],
+ "tesla": [
+  "tsla",
+  "tesla motors"
+ ],
+ "testing-library": [
+  "react testing library",
+  "rtl"
+ ],
+ "tether": [
+  "usdt",
+  "tether stablecoin"
+ ],
+ "the-guardian": [
+  "guardian",
+  "the grauniad"
+ ],
+ "the-north-face": [
+  "tnf",
+  "north face"
+ ],
+ "the-washington-post": [
+  "wapo",
+  "the post"
+ ],
+ "threads": [
+  "meta threads",
+  "twitter alternative by meta"
+ ],
+ "tidal": [
+  "tidal music",
+  "jay z tidal"
+ ],
+ "tiktok": [
+  "douyin",
+  "tictok"
+ ],
+ "tmux": [
+  "terminal multiplexer",
+  "tmux sessions"
+ ],
+ "together-ai": [
+  "together compute",
+  "together"
+ ],
+ "tor-browser": [
+  "tor",
+  "onion browser"
+ ],
+ "tor-project": [
+  "tor",
+  "tor browser",
+  "the onion router"
+ ],
+ "trello": [
+  "trelo",
+  "trello boards",
+  "kanban"
+ ],
+ "tron": [
+  "trx",
+  "tron network"
+ ],
+ "tumblr": [
+  "fandom blogging site",
+  "gifs and blogs"
+ ],
+ "turbo": [
+  "turborepo",
+  "vercel turbo"
+ ],
+ "twilio": [
+  "twillio",
+  "twilo",
+  "twilio sms"
+ ],
+ "twitch": [
+  "twitch tv",
+  "twitch.tv"
+ ],
+ "twitter": [
+  "x",
+  "x.com",
+  "tweet",
+  "bird app",
+  "twiter"
+ ],
+ "typescript": [
+  "ts",
+  "typscript"
+ ],
+ "uber": [
+  "uber ride",
+  "ubr"
+ ],
+ "ubuntu": [
+  "canonical",
+  "ubuntu linux",
+  "ubunutu"
+ ],
+ "udemy": [
+  "udemy courses",
+  "udemy business"
+ ],
+ "uml": [
+  "unified modeling language",
+  "uml diagrams"
+ ],
+ "uniqlo": [
+  "uniqlo japan",
+  "fast retailing"
+ ],
+ "united-airlines": [
+  "united",
+  "ual"
+ ],
+ "united-nations": [
+  "un",
+  "u.n."
+ ],
+ "unity": [
+  "unity3d",
+  "unity engine",
+  "unity 3d"
+ ],
+ "unix": [
+  "*nix",
+  "posix"
+ ],
+ "unreal-engine": [
+  "unreal",
+  "ue5",
+  "ue4",
+  "epic engine"
+ ],
+ "upwork": [
+  "odesk",
+  "elance",
+  "elance-odesk"
+ ],
+ "uv": [
+  "astral uv",
+  "uv python"
+ ],
+ "v0": [
+  "v0.dev",
+  "vercel v0"
+ ],
+ "vagrant": [
+  "hashicorp vagrant",
+  "vagrantfile"
+ ],
+ "valve": [
+  "valve corporation",
+  "valve software"
+ ],
+ "vault": [
+  "hashicorp vault",
+  "hcvault"
+ ],
+ "venmo": [
+  "venmo app",
+  "venmo card"
+ ],
+ "vercel": [
+  "zeit",
+  "now sh",
+  "zeit now"
+ ],
+ "verizon": [
+  "verizon wireless",
+  "verizon communications"
+ ],
+ "viber": [
+  "rakuten viber",
+  "viber messenger"
+ ],
+ "virtualbox": [
+  "oracle virtualbox",
+  "vbox"
+ ],
+ "visa": [
+  "visa card",
+  "visa inc"
+ ],
+ "visual-studio": [
+  "vs",
+  "msvs",
+  "visual studio ide"
+ ],
+ "visual-studio-code": [
+  "vs code",
+  "vscode",
+  "code editor",
+  "vs-code",
+  "visual code"
+ ],
+ "vite": [
+  "vite.js",
+  "vitejs"
+ ],
+ "vivo": [
+  "vivo mobile",
+  "iqoo"
+ ],
+ "vk": [
+  "vkontakte",
+  "russian facebook"
+ ],
+ "vlc-media-player": [
+  "vlc",
+  "videolan"
+ ],
+ "vmware": [
+  "vmware inc",
+  "broadcom vmware"
+ ],
+ "vsco": [
+  "vsco cam",
+  "vsco girl"
+ ],
+ "vscode": [
+  "visual studio code",
+  "code editor",
+  "visual code"
+ ],
+ "vue": [
+  "vue.js",
+  "vuejs",
+  "vue js"
+ ],
+ "vulkan": [
+  "vulkan api",
+  "khronos vulkan"
+ ],
+ "wasabi": [
+  "wasabi cloud storage",
+  "wasabi technologies"
+ ],
+ "wasm": [
+  "webassembly",
+  "wasm module"
+ ],
+ "wear-os": [
+  "android wear",
+  "google wear"
+ ],
+ "webpack": [
+  "webpack.js",
+  "webpack.config"
+ ],
+ "websocket": [
+  "websockets",
+  "ws"
+ ],
+ "weights-and-biases": [
+  "wandb",
+  "w&b"
+ ],
+ "wells-fargo": [
+  "wf",
+  "wells",
+  "wells fargo bank"
+ ],
+ "western-union": [
+  "wu",
+  "western union money transfer"
+ ],
+ "whatsapp": [
+  "wa",
+  "whatapp",
+  "whatsup"
+ ],
+ "wikipedia": [
+  "wiki",
+  "the free encyclopedia"
+ ],
+ "windows": [
+  "microsoft windows",
+  "win",
+  "win11",
+  "windows 11"
+ ],
+ "wish": [
+  "contextlogic",
+  "wish shopping app"
+ ],
+ "wix": [
+  "wix.com",
+  "wix website builder"
+ ],
+ "woo": [
+  "woocommerce",
+  "woo commerce",
+  "wordpress ecommerce"
+ ],
+ "woocommerce": [
+  "woo",
+  "wordpress store",
+  "woocomerce"
+ ],
+ "wordpress": [
+  "wp",
+  "wordpres"
+ ],
+ "world-health-organization": [
+  "who",
+  "w.h.o."
+ ],
+ "wwe": [
+  "world wrestling entertainment",
+  "wwe wrestling"
+ ],
+ "x": [
+  "twitter",
+  "tweet",
+  "x.com",
+  "twiter",
+  "xitter"
+ ],
+ "x-formerly-twitter": [
+  "twitter",
+  "x",
+  "tweet",
+  "x.com"
+ ],
+ "xamarin": [
+  "microsoft xamarin",
+  ".net maui"
+ ],
+ "xampp": [
+  "apache friends xampp",
+  "xampp stack"
+ ],
+ "xbox": [
+  "xbox series x",
+  "microsoft xbox",
+  "xbox live"
+ ],
+ "xcode": [
+  "apple xcode",
+  "xcode ide"
+ ],
+ "xero": [
+  "xero accounting",
+  "xero hq"
+ ],
+ "xiaohongshu": [
+  "red note",
+  "little red book",
+  "rednote"
+ ],
+ "xiaomi": [
+  "mi",
+  "redmi",
+  "poco"
+ ],
+ "xml": [
+  "extensible markup language",
+  "xml format"
+ ],
+ "y-combinator": [
+  "yc",
+  "y combinator startup school"
+ ],
+ "yelp": [
+  "yelp reviews",
+  "yelp app"
+ ],
+ "yoast": [
+  "yoast seo",
+  "team yoast"
+ ],
+ "youtube": [
+  "yt",
+  "youtub"
+ ],
+ "youtube-music": [
+  "yt music",
+  "google play music",
+  "ytm"
+ ],
+ "zabbix": [
+  "zabbix monitoring",
+  "zabbix server"
+ ],
+ "zalando": [
+  "zalando lounge",
+  "zalando se"
+ ],
+ "zalo": [
+  "zalo app",
+  "vng zalo"
+ ],
+ "zara": [
+  "zara.com",
+  "inditex"
+ ],
+ "zed": [
+  "zed editor",
+  "zed.dev"
+ ],
+ "zelle": [
+  "clearxchange",
+  "zelle pay"
+ ],
+ "zeplin": [
+  "zepplin",
+  "zeplin app"
+ ],
+ "zhipu": [
+  "zhipu ai",
+  "z.ai",
+  "glm"
+ ],
+ "zillow": [
+  "zillow group",
+  "zestimate"
+ ],
+ "zoho": [
+  "zoho corp",
+  "zoho crm"
+ ],
+ "zomato": [
+  "zomato app",
+  "eternal"
+ ],
+ "zoom": [
+  "zoom meetings",
+  "zoom video",
+  "zooom"
+ ],
+ "zsh": [
+  "z shell",
+  "oh my zsh"
+ ]
+}

@@ -1,0 +1,5760 @@
+[
+ {
+  "slug": "99designs",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "abstract",
+  "cats": [
+   "design",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "acrobat-reader",
+  "cats": [
+   "productivity",
+   "software"
+  ]
+ },
+ {
+  "slug": "adobe-aero",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "adobe-after-effects",
+  "cats": [
+   "design",
+   "media"
+  ]
+ },
+ {
+  "slug": "adobe-animate",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "adobe-dreamweaver",
+  "cats": [
+   "design",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "adobe-fonts",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "adobe-illustrator",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "adobe-incopy",
+  "cats": [
+   "design",
+   "productivity"
+  ]
+ },
+ {
+  "slug": "adobe-indesign",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "adobe-lightroom",
+  "cats": [
+   "design",
+   "media"
+  ]
+ },
+ {
+  "slug": "adobe-photoshop",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "adobe-premiere",
+  "cats": [
+   "design",
+   "media"
+  ]
+ },
+ {
+  "slug": "adobe-stock",
+  "cats": [
+   "design",
+   "media"
+  ]
+ },
+ {
+  "slug": "adobe-xd",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "adobe",
+  "cats": [
+   "design",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "affinity-designer",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "affinity-photo",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "affinity-publisher",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "after-effects",
+  "cats": [
+   "design",
+   "media"
+  ]
+ },
+ {
+  "slug": "aiqfome",
+  "cats": [
+   "food-drink",
+   "commerce"
+  ]
+ },
+ {
+  "slug": "airplay-audio",
+  "cats": [
+   "media",
+   "hardware"
+  ]
+ },
+ {
+  "slug": "airplay-video",
+  "cats": [
+   "media",
+   "hardware"
+  ]
+ },
+ {
+  "slug": "alipay",
+  "cats": [
+   "finance"
+  ]
+ },
+ {
+  "slug": "altair",
+  "cats": [
+   "industrial",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "animate",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "anki",
+  "cats": [
+   "education",
+   "productivity"
+  ]
+ },
+ {
+  "slug": "antennapod",
+  "cats": [
+   "media",
+   "software"
+  ]
+ },
+ {
+  "slug": "appmanager",
+  "cats": [
+   "software"
+  ]
+ },
+ {
+  "slug": "appium",
+  "cats": [
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "apple-podcasts",
+  "cats": [
+   "media"
+  ]
+ },
+ {
+  "slug": "archicad",
+  "cats": [
+   "design",
+   "industrial"
+  ]
+ },
+ {
+  "slug": "argo",
+  "cats": [
+   "dev-tools",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "ariakit",
+  "cats": [
+   "frameworks",
+   "design"
+  ]
+ },
+ {
+  "slug": "artstation",
+  "cats": [
+   "design",
+   "social"
+  ]
+ },
+ {
+  "slug": "aseprite",
+  "cats": [
+   "design",
+   "software"
+  ]
+ },
+ {
+  "slug": "astra",
+  "cats": [
+   "design",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "atomic",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "audition",
+  "cats": [
+   "design",
+   "media"
+  ]
+ },
+ {
+  "slug": "authentik",
+  "cats": [
+   "security"
+  ]
+ },
+ {
+  "slug": "autocad",
+  "cats": [
+   "design",
+   "industrial"
+  ]
+ },
+ {
+  "slug": "autocannon",
+  "cats": [
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "autodesk-revit",
+  "cats": [
+   "design",
+   "industrial"
+  ]
+ },
+ {
+  "slug": "autodesk",
+  "cats": [
+   "design",
+   "industrial"
+  ]
+ },
+ {
+  "slug": "awwwards",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "axure",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "b4x",
+  "cats": [
+   "languages",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "bamboo",
+  "cats": [
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "behance",
+  "cats": [
+   "design",
+   "social"
+  ]
+ },
+ {
+  "slug": "bigbluebutton",
+  "cats": [
+   "communication",
+   "education"
+  ]
+ },
+ {
+  "slug": "biome",
+  "cats": [
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "bitbucket",
+  "cats": [
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "blackmagic-design",
+  "cats": [
+   "media",
+   "hardware"
+  ]
+ },
+ {
+  "slug": "blazor",
+  "cats": [
+   "frameworks"
+  ]
+ },
+ {
+  "slug": "blender",
+  "cats": [
+   "design",
+   "software"
+  ]
+ },
+ {
+  "slug": "blockbench",
+  "cats": [
+   "design",
+   "gaming"
+  ]
+ },
+ {
+  "slug": "blocs",
+  "cats": [
+   "design",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "boxy-svg",
+  "cats": [
+   "design",
+   "software"
+  ]
+ },
+ {
+  "slug": "brandfetch",
+  "cats": [
+   "design",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "brandfolder",
+  "cats": [
+   "design",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "bricks",
+  "cats": [
+   "design",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "bridge",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "css-design-awards",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "calibre-web",
+  "cats": [
+   "media",
+   "software"
+  ]
+ },
+ {
+  "slug": "canonical",
+  "cats": [
+   "browsers-os",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "canva",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "captivate",
+  "cats": [
+   "education",
+   "design"
+  ]
+ },
+ {
+  "slug": "capture",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "carlsberg-group",
+  "cats": [
+   "food-drink"
+  ]
+ },
+ {
+  "slug": "character-animator",
+  "cats": [
+   "design",
+   "media"
+  ]
+ },
+ {
+  "slug": "chatbot",
+  "cats": [
+   "ai",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "cinema-4d",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "codeberg",
+  "cats": [
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "comicfury",
+  "cats": [
+   "media",
+   "social"
+  ]
+ },
+ {
+  "slug": "compiler-explorer",
+  "cats": [
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "corona-renderer",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "dhl",
+  "cats": [
+   "enterprise",
+   "commerce"
+  ]
+ },
+ {
+  "slug": "davinci-resolve",
+  "cats": [
+   "design",
+   "media"
+  ]
+ },
+ {
+  "slug": "dassault-systemes",
+  "cats": [
+   "industrial",
+   "design"
+  ]
+ },
+ {
+  "slug": "depositphotos",
+  "cats": [
+   "design",
+   "media"
+  ]
+ },
+ {
+  "slug": "designali",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "designer-news",
+  "cats": [
+   "design",
+   "social"
+  ]
+ },
+ {
+  "slug": "deviantart",
+  "cats": [
+   "design",
+   "social"
+  ]
+ },
+ {
+  "slug": "devpost",
+  "cats": [
+   "dev-tools",
+   "social"
+  ]
+ },
+ {
+  "slug": "dicebear",
+  "cats": [
+   "design",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "docsify",
+  "cats": [
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "dovetail",
+  "cats": [
+   "design",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "dracula",
+  "cats": [
+   "design",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "dragonframe",
+  "cats": [
+   "design",
+   "media"
+  ]
+ },
+ {
+  "slug": "dribbble",
+  "cats": [
+   "design",
+   "social"
+  ]
+ },
+ {
+  "slug": "dunked",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "duolingo",
+  "cats": [
+   "education"
+  ]
+ },
+ {
+  "slug": "eagle",
+  "cats": [
+   "design",
+   "software"
+  ]
+ },
+ {
+  "slug": "easyeda",
+  "cats": [
+   "design",
+   "hardware"
+  ]
+ },
+ {
+  "slug": "elemental-ui",
+  "cats": [
+   "frameworks",
+   "design"
+  ]
+ },
+ {
+  "slug": "elementor",
+  "cats": [
+   "design",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "envato",
+  "cats": [
+   "design",
+   "commerce"
+  ]
+ },
+ {
+  "slug": "eraser",
+  "cats": [
+   "design",
+   "productivity"
+  ]
+ },
+ {
+  "slug": "esoteric-software",
+  "cats": [
+   "design",
+   "gaming"
+  ]
+ },
+ {
+  "slug": "ethnio",
+  "cats": [
+   "design",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "evergreen",
+  "cats": [
+   "frameworks",
+   "design"
+  ]
+ },
+ {
+  "slug": "excalidraw",
+  "cats": [
+   "design",
+   "productivity"
+  ]
+ },
+ {
+  "slug": "exercism",
+  "cats": [
+   "education",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "express",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "figma",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "firefox-browser",
+  "cats": [
+   "browsers-os"
+  ]
+ },
+ {
+  "slug": "flat-ui",
+  "cats": [
+   "design",
+   "frameworks"
+  ]
+ },
+ {
+  "slug": "folo",
+  "cats": [
+   "news",
+   "software"
+  ]
+ },
+ {
+  "slug": "font-awesome",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "fontbase",
+  "cats": [
+   "design",
+   "software"
+  ]
+ },
+ {
+  "slug": "fontforge",
+  "cats": [
+   "design",
+   "software"
+  ]
+ },
+ {
+  "slug": "fontfolio",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "framemaker",
+  "cats": [
+   "productivity",
+   "design"
+  ]
+ },
+ {
+  "slug": "framermotion",
+  "cats": [
+   "frameworks",
+   "design"
+  ]
+ },
+ {
+  "slug": "framer",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "freecad",
+  "cats": [
+   "design",
+   "industrial"
+  ]
+ },
+ {
+  "slug": "freepik",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "fresco",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "freshrss",
+  "cats": [
+   "news",
+   "software"
+  ]
+ },
+ {
+  "slug": "frontify",
+  "cats": [
+   "design",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "fusion",
+  "cats": [
+   "design",
+   "industrial"
+  ]
+ },
+ {
+  "slug": "gimp",
+  "cats": [
+   "design",
+   "software"
+  ]
+ },
+ {
+  "slug": "gsap",
+  "cats": [
+   "frameworks",
+   "design"
+  ]
+ },
+ {
+  "slug": "ghost",
+  "cats": [
+   "news",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "goldman-sachs",
+  "cats": [
+   "finance"
+  ]
+ },
+ {
+  "slug": "google-fonts",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "google-photos",
+  "cats": [
+   "media",
+   "software"
+  ]
+ },
+ {
+  "slug": "greensock-gsap",
+  "cats": [
+   "frameworks",
+   "design"
+  ]
+ },
+ {
+  "slug": "greensock",
+  "cats": [
+   "frameworks",
+   "design"
+  ]
+ },
+ {
+  "slug": "grid-ai",
+  "cats": [
+   "ai",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "grida",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "grocy",
+  "cats": [
+   "productivity",
+   "food-drink"
+  ]
+ },
+ {
+  "slug": "grommet",
+  "cats": [
+   "frameworks",
+   "design"
+  ]
+ },
+ {
+  "slug": "handlebars-js",
+  "cats": [
+   "frameworks"
+  ]
+ },
+ {
+  "slug": "harbor",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "hashcat",
+  "cats": [
+   "security"
+  ]
+ },
+ {
+  "slug": "have-i-been-pwned",
+  "cats": [
+   "security"
+  ]
+ },
+ {
+  "slug": "helium-browser",
+  "cats": [
+   "browsers-os"
+  ]
+ },
+ {
+  "slug": "helpdesk",
+  "cats": [
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "heroic-games-launcher",
+  "cats": [
+   "gaming",
+   "software"
+  ]
+ },
+ {
+  "slug": "houdini",
+  "cats": [
+   "design",
+   "media"
+  ]
+ },
+ {
+  "slug": "houzz",
+  "cats": [
+   "design",
+   "commerce"
+  ]
+ },
+ {
+  "slug": "icon",
+  "cats": [
+   "crypto"
+  ]
+ },
+ {
+  "slug": "icomoon",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "iconjar",
+  "cats": [
+   "design",
+   "software"
+  ]
+ },
+ {
+  "slug": "iconfinder",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "iconify",
+  "cats": [
+   "design",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "icons8",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "illustrator",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "image-toolbox",
+  "cats": [
+   "design",
+   "software"
+  ]
+ },
+ {
+  "slug": "immich",
+  "cats": [
+   "media",
+   "software"
+  ]
+ },
+ {
+  "slug": "incopy",
+  "cats": [
+   "design",
+   "productivity"
+  ]
+ },
+ {
+  "slug": "indesign-server",
+  "cats": [
+   "design",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "indesign",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "indeed",
+  "cats": [
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "inkdrop",
+  "cats": [
+   "productivity",
+   "software"
+  ]
+ },
+ {
+  "slug": "interactjs",
+  "cats": [
+   "frameworks"
+  ]
+ },
+ {
+  "slug": "interaction-design-foundation",
+  "cats": [
+   "education",
+   "design"
+  ]
+ },
+ {
+  "slug": "invision",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "jaeger",
+  "cats": [
+   "dev-tools",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "jira",
+  "cats": [
+   "productivity",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "jupyter",
+  "cats": [
+   "data",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "kando",
+  "cats": [
+   "software",
+   "productivity"
+  ]
+ },
+ {
+  "slug": "katana",
+  "cats": [
+   "design",
+   "media"
+  ]
+ },
+ {
+  "slug": "kdenlive",
+  "cats": [
+   "media",
+   "software"
+  ]
+ },
+ {
+  "slug": "kedro",
+  "cats": [
+   "data",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "kicad",
+  "cats": [
+   "design",
+   "hardware"
+  ]
+ },
+ {
+  "slug": "klarna",
+  "cats": [
+   "finance",
+   "commerce"
+  ]
+ },
+ {
+  "slug": "knowledgebase",
+  "cats": [
+   "enterprise",
+   "productivity"
+  ]
+ },
+ {
+  "slug": "konva",
+  "cats": [
+   "frameworks",
+   "design"
+  ]
+ },
+ {
+  "slug": "krita",
+  "cats": [
+   "design",
+   "software"
+  ]
+ },
+ {
+  "slug": "langflow",
+  "cats": [
+   "ai",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "layers",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "lazyvim",
+  "cats": [
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "lens",
+  "cats": [
+   "dev-tools",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "libretube",
+  "cats": [
+   "media",
+   "software"
+  ]
+ },
+ {
+  "slug": "lightburn",
+  "cats": [
+   "design",
+   "industrial"
+  ]
+ },
+ {
+  "slug": "lightning",
+  "cats": [
+   "ai",
+   "frameworks"
+  ]
+ },
+ {
+  "slug": "lightroom-classic",
+  "cats": [
+   "design",
+   "media"
+  ]
+ },
+ {
+  "slug": "lightroom",
+  "cats": [
+   "design",
+   "media"
+  ]
+ },
+ {
+  "slug": "linuxserver",
+  "cats": [
+   "dev-tools",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "livechat",
+  "cats": [
+   "enterprise",
+   "communication"
+  ]
+ },
+ {
+  "slug": "logseq",
+  "cats": [
+   "productivity",
+   "software"
+  ]
+ },
+ {
+  "slug": "longhorn",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "lookback",
+  "cats": [
+   "design",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "lospec",
+  "cats": [
+   "design",
+   "gaming"
+  ]
+ },
+ {
+  "slug": "lottiefiles",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "lottielab",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "lucid",
+  "cats": [
+   "productivity",
+   "design"
+  ]
+ },
+ {
+  "slug": "lucide",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "lunacy",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "maas",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "mdx",
+  "cats": [
+   "dev-tools",
+   "frameworks"
+  ]
+ },
+ {
+  "slug": "mlflow",
+  "cats": [
+   "ai",
+   "data"
+  ]
+ },
+ {
+  "slug": "marvel",
+  "cats": [
+   "media"
+  ]
+ },
+ {
+  "slug": "marvelapp",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "material-design-icons",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "material-design",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "materializecss",
+  "cats": [
+   "frameworks",
+   "design"
+  ]
+ },
+ {
+  "slug": "medibang-paint",
+  "cats": [
+   "design",
+   "software"
+  ]
+ },
+ {
+  "slug": "media-encoder",
+  "cats": [
+   "media",
+   "design"
+  ]
+ },
+ {
+  "slug": "medium",
+  "cats": [
+   "news",
+   "social"
+  ]
+ },
+ {
+  "slug": "microsoft-clipchamp",
+  "cats": [
+   "media",
+   "design"
+  ]
+ },
+ {
+  "slug": "microsoft-designer",
+  "cats": [
+   "design",
+   "ai"
+  ]
+ },
+ {
+  "slug": "microsoft-powerpoint",
+  "cats": [
+   "productivity"
+  ]
+ },
+ {
+  "slug": "microstation",
+  "cats": [
+   "design",
+   "industrial"
+  ]
+ },
+ {
+  "slug": "milvus",
+  "cats": [
+   "data",
+   "ai"
+  ]
+ },
+ {
+  "slug": "miro",
+  "cats": [
+   "productivity",
+   "design"
+  ]
+ },
+ {
+  "slug": "mockflow",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "moq",
+  "cats": [
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "moqups",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "nats-io",
+  "cats": [
+   "dev-tools",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "neutralinojs",
+  "cats": [
+   "frameworks"
+  ]
+ },
+ {
+  "slug": "newpipe",
+  "cats": [
+   "media",
+   "software"
+  ]
+ },
+ {
+  "slug": "newgrounds",
+  "cats": [
+   "gaming",
+   "social"
+  ]
+ },
+ {
+  "slug": "noun-project",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "nucleo",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "nuke",
+  "cats": [
+   "design",
+   "media"
+  ]
+ },
+ {
+  "slug": "numba",
+  "cats": [
+   "dev-tools",
+   "languages"
+  ]
+ },
+ {
+  "slug": "onnx",
+  "cats": [
+   "ai",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "opnsense",
+  "cats": [
+   "security",
+   "browsers-os"
+  ]
+ },
+ {
+  "slug": "oppo",
+  "cats": [
+   "hardware"
+  ]
+ },
+ {
+  "slug": "obtainium",
+  "cats": [
+   "software"
+  ]
+ },
+ {
+  "slug": "open-containers-initiative",
+  "cats": [
+   "nonprofit",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "open3d",
+  "cats": [
+   "dev-tools",
+   "design"
+  ]
+ },
+ {
+  "slug": "openjs-foundation",
+  "cats": [
+   "nonprofit",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "openscad",
+  "cats": [
+   "design",
+   "industrial"
+  ]
+ },
+ {
+  "slug": "openverse",
+  "cats": [
+   "design",
+   "media"
+  ]
+ },
+ {
+  "slug": "orshot",
+  "cats": [
+   "design",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "oxygen",
+  "cats": [
+   "design",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "pdf",
+  "cats": [
+   "productivity"
+  ]
+ },
+ {
+  "slug": "paper",
+  "cats": [
+   "productivity"
+  ]
+ },
+ {
+  "slug": "peak-design",
+  "cats": [
+   "consumer-goods",
+   "hardware"
+  ]
+ },
+ {
+  "slug": "penpot",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "pexels",
+  "cats": [
+   "design",
+   "media"
+  ]
+ },
+ {
+  "slug": "phosphor-icons",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "photopea",
+  "cats": [
+   "design",
+   "software"
+  ]
+ },
+ {
+  "slug": "photoshop-camera",
+  "cats": [
+   "design",
+   "media"
+  ]
+ },
+ {
+  "slug": "photoshop-elements",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "photoshop-express",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "photoshop",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "picrew",
+  "cats": [
+   "design",
+   "social"
+  ]
+ },
+ {
+  "slug": "picsart",
+  "cats": [
+   "design",
+   "software"
+  ]
+ },
+ {
+  "slug": "picxy",
+  "cats": [
+   "design",
+   "media"
+  ]
+ },
+ {
+  "slug": "pinboard",
+  "cats": [
+   "productivity",
+   "social"
+  ]
+ },
+ {
+  "slug": "pitch",
+  "cats": [
+   "productivity",
+   "design"
+  ]
+ },
+ {
+  "slug": "pixabay",
+  "cats": [
+   "design",
+   "media"
+  ]
+ },
+ {
+  "slug": "pixlr",
+  "cats": [
+   "design",
+   "software"
+  ]
+ },
+ {
+  "slug": "plasmic",
+  "cats": [
+   "design",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "pomerium",
+  "cats": [
+   "security"
+  ]
+ },
+ {
+  "slug": "porkbun",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "portfolio",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "premid",
+  "cats": [
+   "gaming",
+   "software"
+  ]
+ },
+ {
+  "slug": "precursor",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "premiere-elements",
+  "cats": [
+   "design",
+   "media"
+  ]
+ },
+ {
+  "slug": "premiere-rush",
+  "cats": [
+   "design",
+   "media"
+  ]
+ },
+ {
+  "slug": "premiere",
+  "cats": [
+   "design",
+   "media"
+  ]
+ },
+ {
+  "slug": "printables",
+  "cats": [
+   "design",
+   "hardware"
+  ]
+ },
+ {
+  "slug": "processon",
+  "cats": [
+   "productivity",
+   "design"
+  ]
+ },
+ {
+  "slug": "processing-foundation",
+  "cats": [
+   "design",
+   "nonprofit"
+  ]
+ },
+ {
+  "slug": "pronouns-page",
+  "cats": [
+   "social",
+   "nonprofit"
+  ]
+ },
+ {
+  "slug": "proteus",
+  "cats": [
+   "design",
+   "hardware"
+  ]
+ },
+ {
+  "slug": "proto-io",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "prott",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "pysyft",
+  "cats": [
+   "ai",
+   "security"
+  ]
+ },
+ {
+  "slug": "pytest",
+  "cats": [
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "quarkus",
+  "cats": [
+   "frameworks"
+  ]
+ },
+ {
+  "slug": "quarto",
+  "cats": [
+   "productivity",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "quasar",
+  "cats": [
+   "frameworks"
+  ]
+ },
+ {
+  "slug": "quickbooks",
+  "cats": [
+   "finance",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "reactive-resume",
+  "cats": [
+   "productivity",
+   "software"
+  ]
+ },
+ {
+  "slug": "refined-github",
+  "cats": [
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "rhinoceros",
+  "cats": [
+   "design",
+   "industrial"
+  ]
+ },
+ {
+  "slug": "rive",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "rocky-linux",
+  "cats": [
+   "browsers-os"
+  ]
+ },
+ {
+  "slug": "svg",
+  "cats": [
+   "design",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "sencha",
+  "cats": [
+   "frameworks",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "shields-io",
+  "cats": [
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "simple-icons",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "sketch",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "sketchup",
+  "cats": [
+   "design",
+   "industrial"
+  ]
+ },
+ {
+  "slug": "sketchfab",
+  "cats": [
+   "design",
+   "media"
+  ]
+ },
+ {
+  "slug": "smashing-magazine",
+  "cats": [
+   "design",
+   "news"
+  ]
+ },
+ {
+  "slug": "snapcraft",
+  "cats": [
+   "browsers-os",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "society6",
+  "cats": [
+   "commerce",
+   "design"
+  ]
+ },
+ {
+  "slug": "songkick",
+  "cats": [
+   "media"
+  ]
+ },
+ {
+  "slug": "sourcetree",
+  "cats": [
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "spine",
+  "cats": [
+   "design",
+   "gaming"
+  ]
+ },
+ {
+  "slug": "squarespace",
+  "cats": [
+   "commerce",
+   "design"
+  ]
+ },
+ {
+  "slug": "storyblocks",
+  "cats": [
+   "media",
+   "design"
+  ]
+ },
+ {
+  "slug": "stremio",
+  "cats": [
+   "media",
+   "software"
+  ]
+ },
+ {
+  "slug": "substance-3d-designer",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "substance-3d-painter",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "substance-3d-sampler",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "substance-3d-stager",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "super-user",
+  "cats": [
+   "social",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "svgtrace",
+  "cats": [
+   "design",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "svgator",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "ted",
+  "cats": [
+   "media",
+   "education"
+  ]
+ },
+ {
+  "slug": "tui",
+  "cats": [
+   "travel"
+  ]
+ },
+ {
+  "slug": "tuxedo-computers",
+  "cats": [
+   "hardware"
+  ]
+ },
+ {
+  "slug": "talenthouse",
+  "cats": [
+   "design",
+   "social"
+  ]
+ },
+ {
+  "slug": "teepublic",
+  "cats": [
+   "commerce",
+   "design"
+  ]
+ },
+ {
+  "slug": "tekton",
+  "cats": [
+   "dev-tools",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "teradata",
+  "cats": [
+   "data",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "thangs",
+  "cats": [
+   "design",
+   "hardware"
+  ]
+ },
+ {
+  "slug": "thingiverse",
+  "cats": [
+   "design",
+   "hardware"
+  ]
+ },
+ {
+  "slug": "thunderbird",
+  "cats": [
+   "communication",
+   "software"
+  ]
+ },
+ {
+  "slug": "ticketmaster",
+  "cats": [
+   "commerce",
+   "media"
+  ]
+ },
+ {
+  "slug": "tilda-publishing",
+  "cats": [
+   "design",
+   "commerce"
+  ]
+ },
+ {
+  "slug": "tinkercad",
+  "cats": [
+   "design",
+   "education"
+  ]
+ },
+ {
+  "slug": "tomtom",
+  "cats": [
+   "travel",
+   "hardware"
+  ]
+ },
+ {
+  "slug": "trilium",
+  "cats": [
+   "productivity",
+   "software"
+  ]
+ },
+ {
+  "slug": "trusted-shops",
+  "cats": [
+   "commerce",
+   "security"
+  ]
+ },
+ {
+  "slug": "turbosquid",
+  "cats": [
+   "design",
+   "commerce"
+  ]
+ },
+ {
+  "slug": "twinmotion",
+  "cats": [
+   "design",
+   "industrial"
+  ]
+ },
+ {
+  "slug": "unifiedmodelinglanguage",
+  "cats": [
+   "dev-tools",
+   "design"
+  ]
+ },
+ {
+  "slug": "unlicense",
+  "cats": [
+   "nonprofit",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "unsplash",
+  "cats": [
+   "design",
+   "media"
+  ]
+ },
+ {
+  "slug": "uplabs",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "usertesting",
+  "cats": [
+   "design",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "vsco",
+  "cats": [
+   "media",
+   "design"
+  ]
+ },
+ {
+  "slug": "vaultwarden",
+  "cats": [
+   "security"
+  ]
+ },
+ {
+  "slug": "vectary",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "vector-logo-zone",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "vectorworks",
+  "cats": [
+   "design",
+   "industrial"
+  ]
+ },
+ {
+  "slug": "velog",
+  "cats": [
+   "news",
+   "social"
+  ]
+ },
+ {
+  "slug": "vencord",
+  "cats": [
+   "software",
+   "communication"
+  ]
+ },
+ {
+  "slug": "voron-design",
+  "cats": [
+   "hardware",
+   "industrial"
+  ]
+ },
+ {
+  "slug": "vowpal-wabbit",
+  "cats": [
+   "ai",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "wallabag",
+  "cats": [
+   "productivity",
+   "software"
+  ]
+ },
+ {
+  "slug": "wasmer",
+  "cats": [
+   "dev-tools",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "wechat",
+  "cats": [
+   "communication",
+   "social"
+  ]
+ },
+ {
+  "slug": "webex",
+  "cats": [
+   "communication",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "wezterm",
+  "cats": [
+   "dev-tools",
+   "software"
+  ]
+ },
+ {
+  "slug": "wise",
+  "cats": [
+   "finance"
+  ]
+ },
+ {
+  "slug": "wix",
+  "cats": [
+   "commerce",
+   "design"
+  ]
+ },
+ {
+  "slug": "xd",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "yubico",
+  "cats": [
+   "security",
+   "hardware"
+  ]
+ },
+ {
+  "slug": "zcool",
+  "cats": [
+   "design",
+   "social"
+  ]
+ },
+ {
+  "slug": "zeplin",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "zola",
+  "cats": [
+   "dev-tools",
+   "frameworks"
+  ]
+ },
+ {
+  "slug": "commitlint",
+  "cats": [
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "freecodecamp",
+  "cats": [
+   "education",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "gitignore-io",
+  "cats": [
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "gltf",
+  "cats": [
+   "design",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "homify",
+  "cats": [
+   "design",
+   "commerce"
+  ]
+ },
+ {
+  "slug": "iterm2",
+  "cats": [
+   "dev-tools",
+   "software"
+  ]
+ },
+ {
+  "slug": "niri",
+  "cats": [
+   "browsers-os"
+  ]
+ },
+ {
+  "slug": "pixiv",
+  "cats": [
+   "design",
+   "social"
+  ]
+ },
+ {
+  "slug": "remove-bg",
+  "cats": [
+   "design",
+   "ai"
+  ]
+ },
+ {
+  "slug": "stylelint",
+  "cats": [
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "tldraw",
+  "cats": [
+   "design",
+   "productivity"
+  ]
+ },
+ {
+  "slug": "wasmcloud",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "what3words",
+  "cats": [
+   "travel"
+  ]
+ },
+ {
+  "slug": "yabai",
+  "cats": [
+   "software",
+   "browsers-os"
+  ]
+ },
+ {
+  "slug": "zeroheight",
+  "cats": [
+   "design",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "4chan",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "500px",
+  "cats": [
+   "media",
+   "social"
+  ]
+ },
+ {
+  "slug": "9gag",
+  "cats": [
+   "social",
+   "media"
+  ]
+ },
+ {
+  "slug": "activitypub",
+  "cats": [
+   "social",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "alternativeto",
+  "cats": [
+   "software",
+   "social"
+  ]
+ },
+ {
+  "slug": "ameba",
+  "cats": [
+   "social",
+   "news"
+  ]
+ },
+ {
+  "slug": "anilist",
+  "cats": [
+   "social",
+   "media"
+  ]
+ },
+ {
+  "slug": "answer",
+  "cats": [
+   "social",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "arc",
+  "cats": [
+   "browsers-os"
+  ]
+ },
+ {
+  "slug": "archive-of-our-own",
+  "cats": [
+   "social",
+   "media"
+  ]
+ },
+ {
+  "slug": "babelio",
+  "cats": [
+   "social",
+   "media"
+  ]
+ },
+ {
+  "slug": "badoo",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "bastyon",
+  "cats": [
+   "social",
+   "crypto"
+  ]
+ },
+ {
+  "slug": "bereal",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "bento",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "bio-link",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "bloglovin",
+  "cats": [
+   "social",
+   "news"
+  ]
+ },
+ {
+  "slug": "bluesky",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "boardgamegeek",
+  "cats": [
+   "gaming",
+   "social"
+  ]
+ },
+ {
+  "slug": "bookmeter",
+  "cats": [
+   "social",
+   "media"
+  ]
+ },
+ {
+  "slug": "buffer",
+  "cats": [
+   "enterprise",
+   "social"
+  ]
+ },
+ {
+  "slug": "csdn",
+  "cats": [
+   "dev-tools",
+   "social"
+  ]
+ },
+ {
+  "slug": "carrd",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "clubhouse",
+  "cats": [
+   "social",
+   "communication"
+  ]
+ },
+ {
+  "slug": "codenewbie",
+  "cats": [
+   "education",
+   "social"
+  ]
+ },
+ {
+  "slug": "codeproject",
+  "cats": [
+   "dev-tools",
+   "social"
+  ]
+ },
+ {
+  "slug": "codepen",
+  "cats": [
+   "dev-tools",
+   "design"
+  ]
+ },
+ {
+  "slug": "codersrank",
+  "cats": [
+   "dev-tools",
+   "social"
+  ]
+ },
+ {
+  "slug": "coderwall",
+  "cats": [
+   "dev-tools",
+   "social"
+  ]
+ },
+ {
+  "slug": "create-react-app",
+  "cats": [
+   "frameworks",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "curseforge",
+  "cats": [
+   "gaming"
+  ]
+ },
+ {
+  "slug": "developer-student-club",
+  "cats": [
+   "education",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "diaspora",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "digg",
+  "cats": [
+   "social",
+   "news"
+  ]
+ },
+ {
+  "slug": "discord",
+  "cats": [
+   "social",
+   "communication",
+   "gaming"
+  ]
+ },
+ {
+  "slug": "discourse",
+  "cats": [
+   "social",
+   "software"
+  ]
+ },
+ {
+  "slug": "disqus",
+  "cats": [
+   "social",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "douban",
+  "cats": [
+   "social",
+   "media"
+  ]
+ },
+ {
+  "slug": "draugiem-lv",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "drooble",
+  "cats": [
+   "social",
+   "media"
+  ]
+ },
+ {
+  "slug": "elk",
+  "cats": [
+   "social",
+   "software"
+  ]
+ },
+ {
+  "slug": "experts-exchange",
+  "cats": [
+   "social",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "facebook-gaming",
+  "cats": [
+   "gaming",
+   "media",
+   "social"
+  ]
+ },
+ {
+  "slug": "facebook-live",
+  "cats": [
+   "media",
+   "social"
+  ]
+ },
+ {
+  "slug": "facebook",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "fandom",
+  "cats": [
+   "media",
+   "social"
+  ]
+ },
+ {
+  "slug": "fanfou",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "farcaster",
+  "cats": [
+   "social",
+   "crypto"
+  ]
+ },
+ {
+  "slug": "firefish",
+  "cats": [
+   "social",
+   "software"
+  ]
+ },
+ {
+  "slug": "flarum",
+  "cats": [
+   "social",
+   "software"
+  ]
+ },
+ {
+  "slug": "flickr",
+  "cats": [
+   "media",
+   "social"
+  ]
+ },
+ {
+  "slug": "fluent-bit",
+  "cats": [
+   "dev-tools",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "foursquare",
+  "cats": [
+   "social",
+   "travel"
+  ]
+ },
+ {
+  "slug": "fur-affinity",
+  "cats": [
+   "social",
+   "design"
+  ]
+ },
+ {
+  "slug": "furry-network",
+  "cats": [
+   "social",
+   "design"
+  ]
+ },
+ {
+  "slug": "gnu-social",
+  "cats": [
+   "social",
+   "software"
+  ]
+ },
+ {
+  "slug": "gitter",
+  "cats": [
+   "communication",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "glass",
+  "cats": [
+   "media",
+   "social"
+  ]
+ },
+ {
+  "slug": "goodreads",
+  "cats": [
+   "social",
+   "media"
+  ]
+ },
+ {
+  "slug": "gravatar",
+  "cats": [
+   "social",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "habr",
+  "cats": [
+   "news",
+   "social"
+  ]
+ },
+ {
+  "slug": "hackster",
+  "cats": [
+   "hardware",
+   "social"
+  ]
+ },
+ {
+  "slug": "hashnode",
+  "cats": [
+   "news",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "hatena-bookmark",
+  "cats": [
+   "social",
+   "news"
+  ]
+ },
+ {
+  "slug": "haxl",
+  "cats": [
+   "frameworks",
+   "languages"
+  ]
+ },
+ {
+  "slug": "hootsuite",
+  "cats": [
+   "enterprise",
+   "social"
+  ]
+ },
+ {
+  "slug": "humhub",
+  "cats": [
+   "social",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "image-sc",
+  "cats": [
+   "social",
+   "education"
+  ]
+ },
+ {
+  "slug": "imgur",
+  "cats": [
+   "media",
+   "social"
+  ]
+ },
+ {
+  "slug": "immutable",
+  "cats": [
+   "crypto",
+   "gaming"
+  ]
+ },
+ {
+  "slug": "indie-hackers",
+  "cats": [
+   "social",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "indieweb",
+  "cats": [
+   "social",
+   "nonprofit"
+  ]
+ },
+ {
+  "slug": "infojobs",
+  "cats": [
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "instagram",
+  "cats": [
+   "social",
+   "media"
+  ]
+ },
+ {
+  "slug": "instructables",
+  "cats": [
+   "education",
+   "social"
+  ]
+ },
+ {
+  "slug": "juejin",
+  "cats": [
+   "dev-tools",
+   "social"
+  ]
+ },
+ {
+  "slug": "kitsu",
+  "cats": [
+   "social",
+   "media"
+  ]
+ },
+ {
+  "slug": "known",
+  "cats": [
+   "social",
+   "news"
+  ]
+ },
+ {
+  "slug": "kred",
+  "cats": [
+   "social",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "kuaishou",
+  "cats": [
+   "media",
+   "social"
+  ]
+ },
+ {
+  "slug": "lemmy",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "letterboxd",
+  "cats": [
+   "social",
+   "media"
+  ]
+ },
+ {
+  "slug": "librarything",
+  "cats": [
+   "social",
+   "media"
+  ]
+ },
+ {
+  "slug": "linkedin",
+  "cats": [
+   "social",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "linktree",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "literal",
+  "cats": [
+   "social",
+   "media"
+  ]
+ },
+ {
+  "slug": "livejournal",
+  "cats": [
+   "social",
+   "news"
+  ]
+ },
+ {
+  "slug": "lobsters",
+  "cats": [
+   "social",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "manzdev",
+  "cats": [
+   "education",
+   "social"
+  ]
+ },
+ {
+  "slug": "mastodon",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "matrix",
+  "cats": [
+   "communication",
+   "social"
+  ]
+ },
+ {
+  "slug": "mewe",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "meetup",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "messenger",
+  "cats": [
+   "communication",
+   "social"
+  ]
+ },
+ {
+  "slug": "meta",
+  "cats": [
+   "social",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "metafilter",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "metro",
+  "cats": [
+   "dev-tools",
+   "frameworks"
+  ]
+ },
+ {
+  "slug": "micro-blog",
+  "cats": [
+   "social",
+   "news"
+  ]
+ },
+ {
+  "slug": "microsoft-sharepoint",
+  "cats": [
+   "productivity",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "microsoft-teams",
+  "cats": [
+   "communication",
+   "productivity",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "minds",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "misskey",
+  "cats": [
+   "social",
+   "software"
+  ]
+ },
+ {
+  "slug": "mix",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "myanimelist",
+  "cats": [
+   "social",
+   "media"
+  ]
+ },
+ {
+  "slug": "myspace",
+  "cats": [
+   "social",
+   "media"
+  ]
+ },
+ {
+  "slug": "namu-wiki",
+  "cats": [
+   "social",
+   "education"
+  ]
+ },
+ {
+  "slug": "nextdoor",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "nodebb",
+  "cats": [
+   "social",
+   "software"
+  ]
+ },
+ {
+  "slug": "odnoklassniki",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "onlyfans",
+  "cats": [
+   "social",
+   "media"
+  ]
+ },
+ {
+  "slug": "openhunts",
+  "cats": [
+   "social",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "origami",
+  "cats": [
+   "design"
+  ]
+ },
+ {
+  "slug": "patreon",
+  "cats": [
+   "social",
+   "finance"
+  ]
+ },
+ {
+  "slug": "peertube",
+  "cats": [
+   "media",
+   "social"
+  ]
+ },
+ {
+  "slug": "peerlist",
+  "cats": [
+   "social",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "photocrowd",
+  "cats": [
+   "media",
+   "social"
+  ]
+ },
+ {
+  "slug": "pinterest",
+  "cats": [
+   "social",
+   "design"
+  ]
+ },
+ {
+  "slug": "pixelfed",
+  "cats": [
+   "social",
+   "media"
+  ]
+ },
+ {
+  "slug": "pleroma",
+  "cats": [
+   "social",
+   "software"
+  ]
+ },
+ {
+  "slug": "plurk",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "polywork",
+  "cats": [
+   "social",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "postiz",
+  "cats": [
+   "enterprise",
+   "social"
+  ]
+ },
+ {
+  "slug": "postqued",
+  "cats": [
+   "enterprise",
+   "social"
+  ]
+ },
+ {
+  "slug": "product-hunt",
+  "cats": [
+   "social",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "qq",
+  "cats": [
+   "communication",
+   "social"
+  ]
+ },
+ {
+  "slug": "qiita",
+  "cats": [
+   "dev-tools",
+   "social"
+  ]
+ },
+ {
+  "slug": "quora",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "qzone",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "ravelry",
+  "cats": [
+   "social",
+   "consumer-goods"
+  ]
+ },
+ {
+  "slug": "read-cv",
+  "cats": [
+   "social",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "reddit",
+  "cats": [
+   "social",
+   "news"
+  ]
+ },
+ {
+  "slug": "renren",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "researchgate",
+  "cats": [
+   "education",
+   "social"
+  ]
+ },
+ {
+  "slug": "rocksdb",
+  "cats": [
+   "data",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "rumble",
+  "cats": [
+   "media",
+   "social"
+  ]
+ },
+ {
+  "slug": "scp-foundation",
+  "cats": [
+   "social",
+   "media"
+  ]
+ },
+ {
+  "slug": "shikimori",
+  "cats": [
+   "social",
+   "media"
+  ]
+ },
+ {
+  "slug": "showwcase",
+  "cats": [
+   "social",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "sina-weibo",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "skype",
+  "cats": [
+   "communication",
+   "social"
+  ]
+ },
+ {
+  "slug": "snap-svg",
+  "cats": [
+   "frameworks",
+   "design"
+  ]
+ },
+ {
+  "slug": "snapchat",
+  "cats": [
+   "social",
+   "communication"
+  ]
+ },
+ {
+  "slug": "social-blade",
+  "cats": [
+   "data",
+   "social"
+  ]
+ },
+ {
+  "slug": "spark-ar",
+  "cats": [
+   "design",
+   "social"
+  ]
+ },
+ {
+  "slug": "stack-exchange",
+  "cats": [
+   "social",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "stackshare",
+  "cats": [
+   "dev-tools",
+   "social"
+  ]
+ },
+ {
+  "slug": "steemit",
+  "cats": [
+   "social",
+   "crypto"
+  ]
+ },
+ {
+  "slug": "stetho",
+  "cats": [
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "swarm",
+  "cats": [
+   "social",
+   "travel"
+  ]
+ },
+ {
+  "slug": "telegram",
+  "cats": [
+   "communication",
+   "social"
+  ]
+ },
+ {
+  "slug": "the-mighty",
+  "cats": [
+   "health",
+   "social"
+  ]
+ },
+ {
+  "slug": "the-storygraph",
+  "cats": [
+   "social",
+   "media"
+  ]
+ },
+ {
+  "slug": "threads",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "tiktok",
+  "cats": [
+   "social",
+   "media"
+  ]
+ },
+ {
+  "slug": "tinder",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "top-gg",
+  "cats": [
+   "gaming",
+   "social"
+  ]
+ },
+ {
+  "slug": "triller",
+  "cats": [
+   "social",
+   "media"
+  ]
+ },
+ {
+  "slug": "tumblr",
+  "cats": [
+   "social",
+   "news"
+  ]
+ },
+ {
+  "slug": "twitter",
+  "cats": [
+   "social",
+   "news"
+  ]
+ },
+ {
+  "slug": "uxanarangel",
+  "cats": [
+   "design",
+   "social"
+  ]
+ },
+ {
+  "slug": "uxcorprangel",
+  "cats": [
+   "design",
+   "social"
+  ]
+ },
+ {
+  "slug": "untappd",
+  "cats": [
+   "food-drink",
+   "social"
+  ]
+ },
+ {
+  "slug": "v2ex",
+  "cats": [
+   "social",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "vk",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "vrchat",
+  "cats": [
+   "gaming",
+   "social"
+  ]
+ },
+ {
+  "slug": "viadeo",
+  "cats": [
+   "social",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "viblo",
+  "cats": [
+   "dev-tools",
+   "social"
+  ]
+ },
+ {
+  "slug": "watchman",
+  "cats": [
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "wattpad",
+  "cats": [
+   "media",
+   "social"
+  ]
+ },
+ {
+  "slug": "weasyl",
+  "cats": [
+   "design",
+   "social"
+  ]
+ },
+ {
+  "slug": "whatsapp",
+  "cats": [
+   "social",
+   "communication"
+  ]
+ },
+ {
+  "slug": "wykop",
+  "cats": [
+   "social",
+   "news"
+  ]
+ },
+ {
+  "slug": "x-formerly-twitter",
+  "cats": [
+   "social",
+   "news"
+  ]
+ },
+ {
+  "slug": "x",
+  "cats": [
+   "social",
+   "news"
+  ]
+ },
+ {
+  "slug": "xda-developers",
+  "cats": [
+   "social",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "xiaohongshu",
+  "cats": [
+   "social",
+   "commerce"
+  ]
+ },
+ {
+  "slug": "xing",
+  "cats": [
+   "social",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "youtube",
+  "cats": [
+   "media",
+   "social"
+  ]
+ },
+ {
+  "slug": "zenn",
+  "cats": [
+   "dev-tools",
+   "social"
+  ]
+ },
+ {
+  "slug": "zhihu",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "zulip",
+  "cats": [
+   "communication",
+   "productivity"
+  ]
+ },
+ {
+  "slug": "about-me",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "daily-dev",
+  "cats": [
+   "news",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "dev-to",
+  "cats": [
+   "dev-tools",
+   "social",
+   "news"
+  ]
+ },
+ {
+  "slug": "devrant",
+  "cats": [
+   "social",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "ello",
+  "cats": [
+   "social",
+   "design"
+  ]
+ },
+ {
+  "slug": "midudev",
+  "cats": [
+   "education",
+   "social"
+  ]
+ },
+ {
+  "slug": "okcupid",
+  "cats": [
+   "social"
+  ]
+ },
+ {
+  "slug": "phpbb",
+  "cats": [
+   "social",
+   "software"
+  ]
+ },
+ {
+  "slug": "rest-li",
+  "cats": [
+   "frameworks",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "teratail",
+  "cats": [
+   "social",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "vbulletin",
+  "cats": [
+   "social",
+   "software"
+  ]
+ },
+ {
+  "slug": "1-and-1",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "100tb",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "alist",
+  "cats": [
+   "cloud",
+   "software"
+  ]
+ },
+ {
+  "slug": "aws-api-gateway",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "aws-ampliify",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "aws-app-mesh",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "aws-appflow",
+  "cats": [
+   "cloud",
+   "data"
+  ]
+ },
+ {
+  "slug": "aws-appsync",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "aws-athena",
+  "cats": [
+   "cloud",
+   "data"
+  ]
+ },
+ {
+  "slug": "aws-aurora",
+  "cats": [
+   "cloud",
+   "data"
+  ]
+ },
+ {
+  "slug": "aws-backup",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "aws-batch",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "aws-certificate-manager",
+  "cats": [
+   "cloud",
+   "security"
+  ]
+ },
+ {
+  "slug": "aws-cloudformation",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "aws-cloudfront",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "aws-cloudsearch",
+  "cats": [
+   "cloud",
+   "search"
+  ]
+ },
+ {
+  "slug": "aws-cloudtrail",
+  "cats": [
+   "cloud",
+   "security"
+  ]
+ },
+ {
+  "slug": "aws-cloudwatch",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "aws-codebuild",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "aws-codecommit",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "aws-codedeploy",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "aws-codepipeline",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "aws-codestar",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "aws-cognito",
+  "cats": [
+   "cloud",
+   "security"
+  ]
+ },
+ {
+  "slug": "aws-config",
+  "cats": [
+   "cloud",
+   "security"
+  ]
+ },
+ {
+  "slug": "aws-documentdb",
+  "cats": [
+   "cloud",
+   "data"
+  ]
+ },
+ {
+  "slug": "aws-dynamodb",
+  "cats": [
+   "cloud",
+   "data"
+  ]
+ },
+ {
+  "slug": "aws-ec2-elastic-compute-cloud",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "aws-ecs-elastic-container-service",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "aws-eks-elastic-kubernetes-service",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "aws-elb-elastic-load-balancing",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "aws-elasticache",
+  "cats": [
+   "cloud",
+   "data"
+  ]
+ },
+ {
+  "slug": "aws-elastic-beanstalk",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "aws-eventbridge",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "aws-fargate",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "aws-glacier",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "aws-glue",
+  "cats": [
+   "cloud",
+   "data"
+  ]
+ },
+ {
+  "slug": "aws-iam-identity-and-access-management",
+  "cats": [
+   "cloud",
+   "security"
+  ]
+ },
+ {
+  "slug": "aws-kms-key-management-service",
+  "cats": [
+   "cloud",
+   "security"
+  ]
+ },
+ {
+  "slug": "aws-keyspaces",
+  "cats": [
+   "cloud",
+   "data"
+  ]
+ },
+ {
+  "slug": "aws-kinesis",
+  "cats": [
+   "cloud",
+   "data"
+  ]
+ },
+ {
+  "slug": "aws-lake-formation",
+  "cats": [
+   "cloud",
+   "data"
+  ]
+ },
+ {
+  "slug": "aws-lambda",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "aws-lightsail",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "aws-mq",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "aws-msk-managed-streaming-for-kafka",
+  "cats": [
+   "cloud",
+   "data"
+  ]
+ },
+ {
+  "slug": "aws-neptune",
+  "cats": [
+   "cloud",
+   "data"
+  ]
+ },
+ {
+  "slug": "aws-open-search",
+  "cats": [
+   "cloud",
+   "search",
+   "data"
+  ]
+ },
+ {
+  "slug": "aws-opworks",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "aws-quicksight",
+  "cats": [
+   "cloud",
+   "data"
+  ]
+ },
+ {
+  "slug": "aws-rds-relational-database-service",
+  "cats": [
+   "cloud",
+   "data"
+  ]
+ },
+ {
+  "slug": "aws-redshift",
+  "cats": [
+   "cloud",
+   "data"
+  ]
+ },
+ {
+  "slug": "aws-route-53",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "aws-s3-simple-storage-service",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "aws-ses-simple-email-service",
+  "cats": [
+   "cloud",
+   "communication"
+  ]
+ },
+ {
+  "slug": "aws-sns-simple-notification-service",
+  "cats": [
+   "cloud",
+   "communication"
+  ]
+ },
+ {
+  "slug": "aws-sqs-simple-queue-service",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "aws-secrets-manager",
+  "cats": [
+   "cloud",
+   "security"
+  ]
+ },
+ {
+  "slug": "aws-shield",
+  "cats": [
+   "cloud",
+   "security"
+  ]
+ },
+ {
+  "slug": "aws-step-functions",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "aws-systems-manager",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "aws-timestream",
+  "cats": [
+   "cloud",
+   "data"
+  ]
+ },
+ {
+  "slug": "aws-vpc-virtual-private-cloud",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "aws-waf-web-application-firewall",
+  "cats": [
+   "cloud",
+   "security"
+  ]
+ },
+ {
+  "slug": "aws-x-ray",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "adobe-sign",
+  "cats": [
+   "productivity",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "ahrefs",
+  "cats": [
+   "enterprise",
+   "search"
+  ]
+ },
+ {
+  "slug": "akamai",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "alwaysdata",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "amazon-chime",
+  "cats": [
+   "communication",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "amazon-connect",
+  "cats": [
+   "communication",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "apache-cloudstack",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "app-store",
+  "cats": [
+   "software",
+   "commerce"
+  ]
+ },
+ {
+  "slug": "architect",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "aurora",
+  "cats": [
+   "cloud",
+   "data"
+  ]
+ },
+ {
+  "slug": "azuredevops",
+  "cats": [
+   "dev-tools",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "azuresqldatabase",
+  "cats": [
+   "cloud",
+   "data"
+  ]
+ },
+ {
+  "slug": "backblaze",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "backendless",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "balena",
+  "cats": [
+   "hardware",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "ballerina",
+  "cats": [
+   "languages"
+  ]
+ },
+ {
+  "slug": "bisecthosting",
+  "cats": [
+   "gaming",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "bitnami",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "box",
+  "cats": [
+   "cloud",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "bunny",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "caprover",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "captivate-prime",
+  "cats": [
+   "education",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "centos",
+  "cats": [
+   "browsers-os"
+  ]
+ },
+ {
+  "slug": "cilium",
+  "cats": [
+   "cloud",
+   "security"
+  ]
+ },
+ {
+  "slug": "civo",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "clever-cloud",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "clickhouse",
+  "cats": [
+   "data"
+  ]
+ },
+ {
+  "slug": "clickup",
+  "cats": [
+   "productivity",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "cloud-66",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "cloud-foundry",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "cloud-native-build",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "cloudcannon",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "cloudcraft",
+  "cats": [
+   "cloud",
+   "design"
+  ]
+ },
+ {
+  "slug": "cloudflare-pages",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "cloudflare",
+  "cats": [
+   "cloud",
+   "security"
+  ]
+ },
+ {
+  "slug": "cloudinary",
+  "cats": [
+   "cloud",
+   "media"
+  ]
+ },
+ {
+  "slug": "cloudron",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "cloudrun",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "comsol",
+  "cats": [
+   "industrial",
+   "software"
+  ]
+ },
+ {
+  "slug": "connect",
+  "cats": [
+   "communication",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "contabo",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "convox",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "coolify",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "cosmosdb",
+  "cats": [
+   "cloud",
+   "data"
+  ]
+ },
+ {
+  "slug": "couchbase",
+  "cats": [
+   "data"
+  ]
+ },
+ {
+  "slug": "credly",
+  "cats": [
+   "education",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "d-edge",
+  "cats": [
+   "travel",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "dc-os",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "dapr",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "debian",
+  "cats": [
+   "browsers-os"
+  ]
+ },
+ {
+  "slug": "debrid-link",
+  "cats": [
+   "cloud",
+   "media"
+  ]
+ },
+ {
+  "slug": "detaspace",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "dialogflow",
+  "cats": [
+   "ai",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "discloud",
+  "cats": [
+   "cloud",
+   "gaming"
+  ]
+ },
+ {
+  "slug": "dreamhost",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "dropbox",
+  "cats": [
+   "cloud",
+   "productivity"
+  ]
+ },
+ {
+  "slug": "dyn",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "dynatrace",
+  "cats": [
+   "dev-tools",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "edge-impulse",
+  "cats": [
+   "ai",
+   "hardware"
+  ]
+ },
+ {
+  "slug": "edgio",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "egnyte",
+  "cats": [
+   "cloud",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "elastic-cloud",
+  "cats": [
+   "cloud",
+   "search",
+   "data"
+  ]
+ },
+ {
+  "slug": "engine-yard",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "ente",
+  "cats": [
+   "cloud",
+   "security"
+  ]
+ },
+ {
+  "slug": "envoy-proxy",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "envoy",
+  "cats": [
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "epic-games",
+  "cats": [
+   "gaming",
+   "commerce"
+  ]
+ },
+ {
+  "slug": "equinix-metal",
+  "cats": [
+   "cloud",
+   "hardware"
+  ]
+ },
+ {
+  "slug": "exoscale",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "experience-platform",
+  "cats": [
+   "enterprise",
+   "data"
+  ]
+ },
+ {
+  "slug": "fastly",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "file-io",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "filen",
+  "cats": [
+   "cloud",
+   "security"
+  ]
+ },
+ {
+  "slug": "firebase",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "fly",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "fly-io",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "fozzy",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "framemaker-server",
+  "cats": [
+   "enterprise",
+   "productivity"
+  ]
+ },
+ {
+  "slug": "fuga-cloud",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "gandi",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "gardener",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "gcore",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "giant-swarm",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "gitcode",
+  "cats": [
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "githubcodespaces",
+  "cats": [
+   "dev-tools",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "github-pages",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "gitpod",
+  "cats": [
+   "dev-tools",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "godaddy",
+  "cats": [
+   "cloud",
+   "commerce"
+  ]
+ },
+ {
+  "slug": "google-bigquery",
+  "cats": [
+   "data",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "google-bigtable",
+  "cats": [
+   "data",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "google-cloud-composer",
+  "cats": [
+   "cloud",
+   "data"
+  ]
+ },
+ {
+  "slug": "google-cloud-functions",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "google-cloud-run",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "google-cloud-spanner",
+  "cats": [
+   "cloud",
+   "data"
+  ]
+ },
+ {
+  "slug": "google-cloud-storage",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "google-cloud",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "google-colab",
+  "cats": [
+   "ai",
+   "data",
+   "education"
+  ]
+ },
+ {
+  "slug": "google-container-optimized-os",
+  "cats": [
+   "cloud",
+   "browsers-os"
+  ]
+ },
+ {
+  "slug": "google-dataflow",
+  "cats": [
+   "cloud",
+   "data"
+  ]
+ },
+ {
+  "slug": "google-dataproc",
+  "cats": [
+   "cloud",
+   "data"
+  ]
+ },
+ {
+  "slug": "google-domains",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "google-drive",
+  "cats": [
+   "cloud",
+   "productivity"
+  ]
+ },
+ {
+  "slug": "google-one",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "google-play",
+  "cats": [
+   "software",
+   "commerce"
+  ]
+ },
+ {
+  "slug": "google-pub-sub",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "google",
+  "cats": [
+   "search",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "gurobi",
+  "cats": [
+   "data",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "http-dynamic-streaming",
+  "cats": [
+   "media",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "hashicorp",
+  "cats": [
+   "dev-tools",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "heroku-redis",
+  "cats": [
+   "cloud",
+   "data"
+  ]
+ },
+ {
+  "slug": "hetzner",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "hostgator",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "hostinger",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "hyperx",
+  "cats": [
+   "hardware",
+   "gaming"
+  ]
+ },
+ {
+  "slug": "ibm",
+  "cats": [
+   "enterprise",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "infinityfree",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "infomaniak",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "intello",
+  "cats": [
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "ionos",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "iron",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "istio",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "jenkins",
+  "cats": [
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "keeper",
+  "cats": [
+   "security"
+  ]
+ },
+ {
+  "slug": "keycdn",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "kinsta",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "knative",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "koyeb",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "kubespray",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "kuma",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "let-s-cloud",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "linkerd",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "linode",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "losant",
+  "cats": [
+   "hardware",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "m5stack",
+  "cats": [
+   "hardware"
+  ]
+ },
+ {
+  "slug": "mega",
+  "cats": [
+   "cloud",
+   "security"
+  ]
+ },
+ {
+  "slug": "manageiq",
+  "cats": [
+   "cloud",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "media-server",
+  "cats": [
+   "media",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "mediafire",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "mercado-libre",
+  "cats": [
+   "commerce"
+  ]
+ },
+ {
+  "slug": "mesos",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "microsoft-azure",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "microsoft-edge",
+  "cats": [
+   "browsers-os"
+  ]
+ },
+ {
+  "slug": "microsoft-onedrive",
+  "cats": [
+   "cloud",
+   "productivity"
+  ]
+ },
+ {
+  "slug": "microsoft",
+  "cats": [
+   "enterprise",
+   "software"
+  ]
+ },
+ {
+  "slug": "minio",
+  "cats": [
+   "cloud",
+   "data"
+  ]
+ },
+ {
+  "slug": "mist-io",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "modal",
+  "cats": [
+   "cloud",
+   "ai"
+  ]
+ },
+ {
+  "slug": "morpheus",
+  "cats": [
+   "cloud",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "namesilo",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "namecheap",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "netapp",
+  "cats": [
+   "hardware",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "netease-cloud-music",
+  "cats": [
+   "media"
+  ]
+ },
+ {
+  "slug": "netdata",
+  "cats": [
+   "dev-tools",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "netim",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "netlify",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "neverinstall",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "nextcloud",
+  "cats": [
+   "cloud",
+   "productivity"
+  ]
+ },
+ {
+  "slug": "nhost",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "nutanix",
+  "cats": [
+   "cloud",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "ovh",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "omada-cloud",
+  "cats": [
+   "hardware",
+   "telecom"
+  ]
+ },
+ {
+  "slug": "openfaas",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "opennebula",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "openshift",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "openstack",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "opentelemetry",
+  "cats": [
+   "dev-tools",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "pangolin",
+  "cats": [
+   "security",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "pantheon",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "paperspace",
+  "cats": [
+   "cloud",
+   "ai"
+  ]
+ },
+ {
+  "slug": "parse",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "peer-5",
+  "cats": [
+   "cloud",
+   "media"
+  ]
+ },
+ {
+  "slug": "platform-sh",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "plesk",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "pro-tools",
+  "cats": [
+   "media",
+   "design"
+  ]
+ },
+ {
+  "slug": "proton-drive",
+  "cats": [
+   "cloud",
+   "security"
+  ]
+ },
+ {
+  "slug": "protonet",
+  "cats": [
+   "cloud",
+   "hardware"
+  ]
+ },
+ {
+  "slug": "putty",
+  "cats": [
+   "dev-tools",
+   "software"
+  ]
+ },
+ {
+  "slug": "pythonanywhere",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "quay",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "qwiklabs",
+  "cats": [
+   "education",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "rackspace",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "rainyun",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "rclone",
+  "cats": [
+   "cloud",
+   "software"
+  ]
+ },
+ {
+  "slug": "realm",
+  "cats": [
+   "data",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "red-hat-open-shift",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "red-hat",
+  "cats": [
+   "browsers-os",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "release",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "render",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "robohelp-server",
+  "cats": [
+   "enterprise",
+   "productivity"
+  ]
+ },
+ {
+  "slug": "rook",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "rumahweb",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "runframe",
+  "cats": [
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "rustfs",
+  "cats": [
+   "cloud",
+   "data"
+  ]
+ },
+ {
+  "slug": "scaleway",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "scalingo",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "seafile",
+  "cats": [
+   "cloud",
+   "productivity"
+  ]
+ },
+ {
+  "slug": "section",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "selenium",
+  "cats": [
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "server-fault",
+  "cats": [
+   "social",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "serverless",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "shadow",
+  "cats": [
+   "gaming",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "shopware",
+  "cats": [
+   "commerce",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "soldera",
+  "cats": [
+   "energy"
+  ]
+ },
+ {
+  "slug": "sonarqube-cloud",
+  "cats": [
+   "dev-tools",
+   "security"
+  ]
+ },
+ {
+  "slug": "sonarqube-server",
+  "cats": [
+   "dev-tools",
+   "security"
+  ]
+ },
+ {
+  "slug": "spaceship",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "speedypage",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "surge",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "tailscale",
+  "cats": [
+   "security",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "thymeleaf",
+  "cats": [
+   "frameworks"
+  ]
+ },
+ {
+  "slug": "tomcat",
+  "cats": [
+   "dev-tools",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "trello",
+  "cats": [
+   "productivity"
+  ]
+ },
+ {
+  "slug": "tresorit",
+  "cats": [
+   "cloud",
+   "security"
+  ]
+ },
+ {
+  "slug": "upcloud",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "vexxhost",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "vmware",
+  "cats": [
+   "cloud",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "vercel",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "vitess",
+  "cats": [
+   "data",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "vultr",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "wp-engine",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "wasabi",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "weread",
+  "cats": [
+   "media",
+   "education"
+  ]
+ },
+ {
+  "slug": "weave",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "wiki-js",
+  "cats": [
+   "productivity",
+   "software"
+  ]
+ },
+ {
+  "slug": "wing",
+  "cats": [
+   "languages",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "yandex-cloud",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "zaia-endless",
+  "cats": [
+   "ai",
+   "enterprise"
+  ]
+ },
+ {
+  "slug": "zeabur",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "bunny-net",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "containerd",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "etcd",
+  "cats": [
+   "data",
+   "cloud"
+  ]
+ },
+ {
+  "slug": "flannel",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "icloud",
+  "cats": [
+   "cloud",
+   "productivity"
+  ]
+ },
+ {
+  "slug": "jsdelivr",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "kops",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "n8n",
+  "cats": [
+   "productivity",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "netcup",
+  "cats": [
+   "cloud"
+  ]
+ },
+ {
+  "slug": "owncloud",
+  "cats": [
+   "cloud",
+   "productivity"
+  ]
+ },
+ {
+  "slug": "pagekite",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "pfsense",
+  "cats": [
+   "security",
+   "browsers-os"
+  ]
+ },
+ {
+  "slug": "putio",
+  "cats": [
+   "cloud",
+   "media"
+  ]
+ },
+ {
+  "slug": "quobyte",
+  "cats": [
+   "cloud",
+   "data"
+  ]
+ },
+ {
+  "slug": "tsuru",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ },
+ {
+  "slug": "unpkg",
+  "cats": [
+   "cloud",
+   "dev-tools"
+  ]
+ }
+]

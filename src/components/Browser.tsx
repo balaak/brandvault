@@ -49,8 +49,11 @@ export function Browser({ index }: { index: LogoIndex }) {
       new Fuse(index.logos, {
         keys: [
           { name: "name", weight: 1 },
+          // Aliases carry former names, abbreviations and misspellings —
+          // "twitter" must find X, "gcp" must find Google Cloud.
           { name: "aliases", weight: 0.9 },
           { name: "slug", weight: 0.6 },
+          { name: "tags", weight: 0.45 },
           { name: "categories", weight: 0.3 },
         ],
         threshold: 0.34,
@@ -66,10 +69,54 @@ export function Browser({ index }: { index: LogoIndex }) {
     return base.filter((l) => l.categories.some((c) => cats.includes(c)));
   }, [query, cats, fuse, index.logos]);
 
+  /**
+   * The Essentials bundle.
+   *
+   * Opening "AI" and being shown 377 alphabetised logos, almost none of them
+   * recognisable, is the single worst thing about a directory this size. When
+   * exactly one category is active we pin its curated tier above the grid;
+   * with no filter at all we pin the strongest marks overall. It is suppressed
+   * during a search, where the user has already told us what they want.
+   */
+  const essentialCat = cats.length === 1 ? cats[0] : null;
+  const searching = query.trim().length >= 2;
+
+  const essentials = useMemo(() => {
+    if (searching) return [];
+    if (essentialCat) {
+      return index.logos
+        .filter((l) => l.essential?.[essentialCat] !== undefined)
+        .sort((a, b) => a.essential![essentialCat]! - b.essential![essentialCat]!);
+    }
+    if (cats.length === 0) {
+      return index.logos
+        .filter((l) => l.essential && Math.min(...Object.values(l.essential)) <= 6)
+        .sort(
+          (a, b) =>
+            Math.min(...Object.values(a.essential!)) - Math.min(...Object.values(b.essential!)) ||
+            a.name.localeCompare(b.name),
+        )
+        .slice(0, 24);
+    }
+    return [];
+  }, [searching, essentialCat, cats.length, index.logos]);
+
+  const essentialSlugs = useMemo(() => new Set(essentials.map((l) => l.slug)), [essentials]);
+
+  // The grid below shows everything else, so a pinned logo isn't listed twice.
+  const gridResults = useMemo(
+    () => (essentials.length ? results.filter((l) => !essentialSlugs.has(l.slug)) : results),
+    [results, essentials.length, essentialSlugs],
+  );
+
   useEffect(() => setLimit(CHUNK), [query, cats]);
 
-  const visible = useMemo(() => results.slice(0, limit), [results, limit]);
-  const visibleSlugs = useMemo(() => visible.map((l) => l.slug), [visible]);
+  const visible = useMemo(() => gridResults.slice(0, limit), [gridResults, limit]);
+  // Shift-range select must span the pinned row and the grid as one sequence.
+  const visibleSlugs = useMemo(
+    () => [...essentials.map((l) => l.slug), ...visible.map((l) => l.slug)],
+    [essentials, visible],
+  );
 
   /* --------------------------------------------------------- selection */
   const sel = useSelection(visibleSlugs);
@@ -88,7 +135,7 @@ export function Browser({ index }: { index: LogoIndex }) {
     if (!el) return;
     const io = new IntersectionObserver(
       (entries) => {
-        if (entries[0].isIntersecting) setLimit((n) => Math.min(n + CHUNK, results.length));
+        if (entries[0].isIntersecting) setLimit((n) => Math.min(n + CHUNK, gridResults.length));
       },
       { rootMargin: "800px" },
     );
@@ -169,6 +216,52 @@ export function Browser({ index }: { index: LogoIndex }) {
           <EmptyState query={query} onClear={() => { setQuery(""); setCats([]); }} />
         ) : (
           <>
+            {essentials.length > 0 && (
+              <section className="mb-10" aria-labelledby="essentials-heading">
+                <div className="mb-3 flex items-baseline gap-2">
+                  <h2 id="essentials-heading" className="text-[15px] font-semibold tracking-[-0.01em] text-ink">
+                    {essentialCat
+                      ? `Popular in ${index.categories.find((c) => c.id === essentialCat)?.label}`
+                      : "Popular"}
+                  </h2>
+                  <span className="text-[13px] text-faint">
+                    {essentials.length} most-used
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => sel.selectMany(essentials.map((l) => l.slug))}
+                    className="ml-auto rounded-lg px-2.5 py-1 text-[13px] font-medium text-muted transition-colors hover:bg-surface hover:text-ink"
+                  >
+                    Select all {essentials.length}
+                  </button>
+                </div>
+                <div
+                  className="grid gap-x-4 gap-y-6"
+                  style={{ gridTemplateColumns: "repeat(auto-fill, minmax(150px, 1fr))" }}
+                >
+                  {essentials.map((logo, i) => (
+                    <LogoTile
+                      key={logo.slug}
+                      logo={logo}
+                      index={i}
+                      selected={sel.isSelected(logo.slug)}
+                      selectionMode={sel.count > 0}
+                      onToggle={sel.toggle}
+                      onRange={sel.selectRange}
+                      onOpen={setOpen}
+                    />
+                  ))}
+                </div>
+                <div className="mt-10 flex items-center gap-3">
+                  <span className="h-px flex-1 bg-line" />
+                  <span className="text-[13px] text-faint">
+                    {gridResults.length.toLocaleString()} more
+                  </span>
+                  <span className="h-px flex-1 bg-line" />
+                </div>
+              </section>
+            )}
+
             <div
               className="grid gap-x-4 gap-y-6"
               style={{ gridTemplateColumns: "repeat(auto-fill, minmax(150px, 1fr))" }}
@@ -187,9 +280,10 @@ export function Browser({ index }: { index: LogoIndex }) {
               ))}
             </div>
             <div ref={sentinel} className="h-20" aria-hidden />
-            {limit < results.length && (
+            {limit < gridResults.length && (
               <p className="pb-8 text-center text-[13px] text-faint">
-                Showing {visible.length.toLocaleString()} of {results.length.toLocaleString()}
+                Showing {(essentials.length + visible.length).toLocaleString()} of{" "}
+                {results.length.toLocaleString()}
               </p>
             )}
           </>

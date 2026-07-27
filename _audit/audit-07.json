@@ -1,0 +1,20 @@
+[
+  {
+    "sheet": "sheet-40.png",
+    "name": "Stenciljs",
+    "issue": "BLANK",
+    "note": "tile is effectively empty - only a faint pale-grey sliver renders (palest colours present are #F4F4F4/#A7A7A7, 1.9% coverage). The adjacent 'Stencil' tile shows the correct solid black parallelogram-stack mark, so this variant is a broken render"
+  },
+  {
+    "sheet": "sheet-40.png",
+    "name": "Stripe",
+    "issue": "BLANK",
+    "note": "renders as a featureless solid indigo (#533AFD) parallelogram with no artwork inside - the white 'stripe' wordmark that belongs on the panel is missing, leaving a meaningless coloured fragment"
+  },
+  {
+    "sheet": "sheet-42.png",
+    "name": "Terramate",
+    "issue": "BLANK",
+    "note": "tile is 100% pure white - a single unique colour across the whole artwork area, no mark rendered at all"
+  }
+]

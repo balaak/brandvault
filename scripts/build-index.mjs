@@ -74,7 +74,12 @@ function sanitiseSvg(svg) {
   s = s.replace(/\son[a-z]+\s*=\s*"[^"]*"/gi, '');
   s = s.replace(/\son[a-z]+\s*=\s*'[^']*'/gi, '');
   s = s.replace(/(href|xlink:href)\s*=\s*["']\s*(https?:|javascript:)[^"']*["']/gi, '');
-  s = s.replace(/<image\b[^>]*>/gi, ''); // no raster passengers
+  // Drop only rasters that would phone home. An <image> with a data: URI is
+  // self-contained and safe — stripping those blanked two logos whose entire
+  // artwork was a <pattern> filled by an embedded PNG.
+  s = s.replace(/<image\b[^>]*>/gi, (tag) =>
+    /(?:xlink:)?href\s*=\s*["']\s*data:/i.test(tag) ? tag : '',
+  );
   s = s.trim();
 
   // A mark with width/height but no viewBox renders at a fixed pixel size and
@@ -121,6 +126,8 @@ const TITLE_FIXUPS = {
   powerpoint: 'PowerPoint', onedrive: 'OneDrive', dropbox: 'Dropbox',
   salesforce: 'Salesforce', shopify: 'Shopify', spacex: 'SpaceX',
   playstation: 'PlayStation', xbox: 'Xbox', appstore: 'App Store',
+  adobexd: 'Adobe XD', primevideo: 'Prime Video', hbomax: 'HBO Max',
+  imdb: 'IMDb', tidal: 'TIDAL', vscode: 'VS Code', xd: 'Adobe XD',
 
   // Brands present only in Lobe or Devicon, whose titles are derived from
   // filenames and so arrive squashed and sentence-cased ("Azuredevops").
@@ -261,13 +268,20 @@ function loadGilbarbara() {
     const b = upsert(it.name, {
       website: it.url, aliases: [it.shortname], source: 'gilbarbara',
     });
+    // gilbarbara ships `brand.svg` (often a full lockup) alongside
+    // `brand-icon.svg` (the symbol). We prefer symbols in a grid, so plain
+    // files carry a penalty — but ONLY when a separate icon actually exists.
+    // Treating a brand's sole asset as a lockup demoted it below far worse
+    // artwork from other sources: Stripe shipped as a bare indigo
+    // parallelogram with no wordmark, and gRPC as a corner fragment.
+    const hasSeparateIcon = (it.files || []).some((f) => /-icon\.svg$/i.test(f));
     for (const f of it.files || []) {
       const file = path.join(dir, 'logos', f);
       const isIconOnly = /-icon\.svg$/i.test(f);
       const isWordmark = /-wordmark|-text\.svg$/i.test(f);
       addAsset(b, {
         source: 'gilbarbara', file,
-        variant: isWordmark ? 'wordmark' : isIconOnly ? 'icon' : 'lockup',
+        variant: isWordmark ? 'wordmark' : isIconOnly || !hasSeparateIcon ? 'icon' : 'lockup',
         theme: 'any', colour: true,
       });
       ok++;
@@ -456,6 +470,19 @@ const OVERRIDES = (() => {
   catch { return {}; }
 })();
 
+const loadAudit = (name, fallback) => {
+  try { return JSON.parse(read(path.join(ROOT, '_audit', name))); }
+  catch { return fallback; }
+};
+
+/** Reviewed category corrections — take precedence over everything. */
+const RECAT = loadAudit('recat-merged.json', {});
+/** { slug: { categoryId: rank } } — the curated "essentials" tier. */
+const ESSENTIALS = loadAudit('essentials-merged.json', {});
+/** { slug: [tag] } plus alias additions merged in separately. */
+const TAGS = loadAudit('tags-merged.json', {});
+const ALIASES = loadAudit('aliases-merged.json', {});
+
 // Keyword backfill for the ~2,800 brands no source categorises.
 const KEYWORD_RULES = [
   ['ai', /\b(ai|gpt|llm|neural|model|infer|chat ?bot|copilot|diffusion|tensor|hugging)\b/i],
@@ -480,6 +507,13 @@ const KEYWORD_RULES = [
 ];
 
 function categorise(b, slug) {
+  // Reviewed recategorisation beats the original classification pass, which
+  // left `software` as a dumping ground holding Docker, Git, npm and AWS.
+  const re = RECAT[slug];
+  if (re?.length) {
+    const valid = re.filter((c) => VALID_CATS.has(c));
+    if (valid.length) return valid;
+  }
   // Agent classification wins outright where it exists.
   const ov = OVERRIDES[slug];
   if (ov?.length) {
@@ -511,8 +545,101 @@ function categorise(b, slug) {
 // Which asset becomes the brand's primary mark. Colour beats monochrome;
 // a self-contained icon beats a wide lockup; light-bg beats dark-bg.
 const SOURCE_RANK = { gilbarbara: 0, svgl: 1, lobe: 2, devicon: 3, 'simple-icons': 4 };
+
+/**
+ * Cheap pre-filter for "might be invisible on a white tile": every literal
+ * paint is white AND nothing is painted with a gradient or pattern.
+ *
+ * The url() exclusion is the load-bearing part. Without it this flags all 60+
+ * AWS service marks, which are white glyphs sitting on a gradient-filled
+ * square — 95% ink coverage and perfectly visible.
+ */
+const maybeInvisible = (svg) => {
+  const paints = [...svg.matchAll(/(?:fill|stroke)="([^"]+)"/g)]
+    .map((m) => m[1])
+    .filter((v) => v !== 'none');
+  if (!paints.length) return false;
+  if (paints.some((v) => v.startsWith('url('))) return false;
+  return paints.every((v) => /^#?(fff|ffffff|white)$/i.test(v.replace('#', '')));
+};
+
+/**
+ * Files confirmed to render as blank on white. Populated by a rasterising
+ * pass before scoring, because paint attributes alone cannot tell a genuinely
+ * white-on-white mark from one with a coloured backdrop.
+ */
+const INVISIBLE = new Set();
+
+async function findInvisibleAssets(allAssets) {
+  const { default: sharp } = await import('sharp');
+  const candidates = [...new Set(allAssets.map((a) => a.file))].filter((f) => {
+    try { return maybeInvisible(read(f)); } catch { return false; }
+  });
+
+  for (const file of candidates) {
+    try {
+      const { data } = await sharp(file, { density: 200 })
+        .resize(64, 64, { fit: 'contain', background: '#ffffff' })
+        .flatten({ background: '#ffffff' })
+        .greyscale()
+        .raw()
+        .toBuffer({ resolveWithObject: true });
+      let ink = 0;
+      for (let i = 0; i < data.length; i++) if (data[i] < 245) ink++;
+      if (ink / data.length < 0.005) INVISIBLE.add(file);
+    } catch {
+      /* unreadable by the rasteriser is handled elsewhere */
+    }
+  }
+  return { checked: candidates.length, invisible: INVISIBLE.size };
+}
+
+const isInvisible = (file) => INVISIBLE.has(file);
+
+/**
+ * Force the source of a brand's primary mark.
+ *
+ * Automated checks catch assets that render blank, but not ones that render as
+ * a *fragment* — a single stray path has similar ink coverage to a real mark,
+ * so only review catches those. Each entry below was flagged by visual audit:
+ *
+ *   zapier  Lobe ships a 198-byte file containing one bar of the asterisk.
+ *   grpc    Devicon's `original` renders as a tiny corner fragment.
+ *
+ * Also used where gilbarbara's plain lockup is the only decent artwork and the
+ * icon-preference penalty would otherwise hand the slot to a worse source.
+ */
+const PRIMARY_SOURCE_OVERRIDE = {
+  zapier: 'simple-icons',
+  grpc: 'gilbarbara',
+  stripe: 'gilbarbara',   // SVGL ships only the parallelogram, no wordmark
+  materializecss: 'devicon', // shares artwork with the unrelated Materialize DB
+  // Devicon's `original` for Stencil is a near-white mark that reads as an
+  // empty sliver; `plain` is the real one. Too light to trip the blank check,
+  // too light to use.
+  stenciljs: { source: 'devicon', match: 'stenciljs-plain.svg' },
+};
+
+/** Resolve an override entry against a brand's sorted asset list. */
+function applyOverride(key, sorted) {
+  const o = PRIMARY_SOURCE_OVERRIDE[key];
+  if (!o) return null;
+  if (typeof o === 'string') return sorted.find((a) => a.source === o) ?? null;
+  return sorted.find((a) => a.source === o.source && a.file.endsWith(o.match)) ?? null;
+}
+
+/**
+ * Brands whose only available artwork is white-on-transparent. Nothing is
+ * wrong with the file — it simply needs a dark backdrop to be seen, which the
+ * UI provides rather than us recolouring someone's trademark.
+ */
+const NEEDS_DARK_BG = new Set(['datatables', 'terramate']);
+
 function scoreAsset(a) {
   let s = 0;
+  // Dominates every other preference: a beautiful colour mark that renders as
+  // an empty square is worse than a plain monochrome one.
+  if (isInvisible(a.file)) s += 10_000;
   if (!a.colour) s += 100;
   if (a.variant === 'wordmark') s += 50;
   if (a.variant === 'lockup') s += 10;
@@ -521,11 +648,15 @@ function scoreAsset(a) {
   return s;
 }
 
-function main() {
+async function main() {
   console.log('Loading sources…');
   loadSimpleIcons(); loadGilbarbara(); loadSvgl(); loadLobe(); loadDevicon();
   console.log(JSON.stringify(stats, null, 2));
   console.log(`\nMerged into ${brands.size} unique brands.`);
+
+  const everyAsset = [...brands.values()].flatMap((b) => b.assets);
+  const inv = await findInvisibleAssets(everyAsset);
+  console.log(`Blank-render check: ${inv.checked} candidates rasterised, ${inv.invisible} confirmed invisible.`);
 
   fs.rmSync(OUT_SVG, { recursive: true, force: true });
   fs.mkdirSync(OUT_SVG, { recursive: true });
@@ -540,7 +671,8 @@ function main() {
     const sorted = [...b.assets].sort((x, y) => scoreAsset(x) - scoreAsset(y));
 
     const pick = (fn) => sorted.find(fn);
-    const primary = sorted[0];
+    // A review-driven override wins over the automatic scoring.
+    const primary = applyOverride(b.key, sorted) ?? sorted[0];
     const mono = pick((a) => !a.colour && a.variant === 'icon');
     const wordmark = pick((a) => a.variant === 'wordmark');
 
@@ -575,9 +707,14 @@ function main() {
       guidelines: b.guidelines || null,
       categories: categorise(b, slug),
       vendors: [...b.vendors],
-      aliases: [...b.aliases].filter((a) => normKey(a) !== b.key).slice(0, 8),
+      aliases: [...new Set([...b.aliases, ...(ALIASES[slug] ?? [])])]
+        .filter((a) => normKey(a) !== b.key)
+        .slice(0, 12),
       sources: [...b.sources],
       variants,
+      ...(NEEDS_DARK_BG.has(b.key) ? { darkBg: true } : {}),
+      ...(TAGS[slug]?.length ? { tags: TAGS[slug] } : {}),
+      ...(ESSENTIALS[slug] ? { essential: ESSENTIALS[slug] } : {}),
     });
   }
 

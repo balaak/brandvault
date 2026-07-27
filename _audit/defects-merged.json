@@ -1,0 +1,44 @@
+[
+ {
+  "sheet": "sheet-11.png",
+  "name": "DataTables",
+  "issue": "BLANK",
+  "note": "tile renders completely empty (pure white, 0% ink coverage) — row 6, col 6, between DataStax and date-fns"
+ },
+ {
+  "sheet": "sheet-12.png",
+  "name": "Developer Student Club",
+  "issue": "BLANK",
+  "note": "tile renders completely empty (pure white, 0% ink coverage) — row 2, col 2, between Devbox and Development Containers; caption text overlaps the neighbouring Development Containers label"
+ },
+ {
+  "sheet": "sheet-18.png",
+  "name": "gRPC",
+  "issue": "BLANK",
+  "note": "tile is ~99% empty white; only a tiny teal two-diamond fragment sits in the upper-left corner instead of the full gRPC mark. Ink coverage measured at 0.9% vs ~10-40% for normal tiles"
+ },
+ {
+  "sheet": "sheet-19.png",
+  "name": "HBO Max",
+  "issue": "OUTDATED",
+  "note": "shows the standalone lowercase 'max' wordmark from the 2023-2025 Max rebrand; the service reverted to HBO Max branding in mid-2025, so this wordmark is superseded"
+ },
+ {
+  "sheet": "sheet-25.png",
+  "name": "MailChimp",
+  "issue": "OUTDATED",
+  "note": "shows the pre-2018 full-colour Freddie mascot wearing the blue mail-carrier cap; Mailchimp's current mark is the simplified black Freddie face on Cavendish yellow"
+ },
+ {
+  "sheet": "sheet-26.png",
+  "name": "Materialize CSS",
+  "issue": "WRONG_BRAND",
+  "note": "pixel-identical to the adjacent 'Materialize' tile - that pink ribbon-wave M belongs to Materialize (materialize.com, the streaming database), not the MaterializeCSS front-end framework"
+ },
+ {
+  "sheet": "sheet-48.png",
+  "name": "Zapier",
+  "issue": "BLANK",
+  "note": "renders as a single solid orange horizontal bar — only one arm of Zapier's 8-point asterisk mark survived; unusable fragment"
+ }
+]

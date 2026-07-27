@@ -1,0 +1,22 @@
+{
+  "name": "brandvault",
+  "version": "1.0.0",
+  "description": "4,772 brand logos in clean SVG, for humans and AI agents. CLI + MCP server. No signup, no API key.",
+  "keywords": [
+    "logos", "brand", "svg", "icons", "mcp", "mcp-server", "ai-agents",
+    "brand-assets", "logo-api", "cli", "design", "claude", "cursor"
+  ],
+  "homepage": "https://balaak.github.io/brandvault",
+  "repository": { "type": "git", "url": "git+https://github.com/balaak/brandvault.git", "directory": "cli" },
+  "bugs": "https://github.com/balaak/brandvault/issues",
+  "license": "MIT",
+  "author": "91pixels",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "bin": { "brandvault": "bin/brandvault.mjs" },
+  "exports": { ".": "./src/core.mjs" },
+  "files": ["bin", "src", "data", "README.md"],
+  "scripts": {
+    "test": "node test/smoke.mjs"
+  }
+}

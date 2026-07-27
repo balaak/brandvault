@@ -58,6 +58,12 @@ export function useSelection(visibleSlugs: string[]) {
     setSelected((prev) => new Set([...prev, ...visibleSlugs]));
   }, [visibleSlugs]);
 
+  /** Add an explicit set — used by "select all" on the Essentials bundle. */
+  const selectMany = useCallback((slugs: string[]) => {
+    setSelected((prev) => new Set([...prev, ...slugs]));
+    anchorRef.current = slugs[slugs.length - 1] ?? null;
+  }, []);
+
   const clear = useCallback(() => {
     setSelected(new Set());
     anchorRef.current = null;
@@ -151,6 +157,7 @@ export function useSelection(visibleSlugs: string[]) {
     toggle,
     selectRange,
     selectAllVisible,
+    selectMany,
     clear,
     groups,
     saveGroup,

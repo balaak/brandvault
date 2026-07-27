@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><path fill="#efa500" d="M64 60.74l25.65-25.65h-51.3L64 60.74z"/><path fill="#8dd737" d="M7.91 4.65l25.83 25.84h56.17L64.07 4.65H7.91zM67.263 63.993l28.08-28.08 27.951 27.953-28.08 28.079z"/><path fill="#60b5cc" d="M123.35 57.42V4.65H70.58l52.77 52.77z"/><path fill="#34495e" d="M60.74 64L4.65 7.91V120.1L60.74 64z"/><path fill="#efa500" d="M98.47 95.21l24.88 24.89V70.33L98.47 95.21z"/><path fill="#60b5cc" d="M64 67.26L7.91 123.35h112.18L64 67.26z"/></svg>
+<svg width="256px" height="256px" viewBox="0 0 256 256" version="1.1" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid">
+    <title>Elm</title>
+    <g>
+        <polygon points="8.52852758 256 127.927914 136.600614 247.3273 256" fill="#1293D8"></polygon>
+        <polygon points="0 8.67270025 119.399386 128.072086 4.84790665e-14 247.471472" fill="#1293D8"></polygon>
+        <polygon fill-opacity="0.75" points="136.594522 0 256 0 256 119.405478" fill="#1293D8"></polygon>
+        <polygon points="136.456441 128.072086 191.89187 183.507516 247.3273 128.072086 191.89187 72.6366571" fill="#1293D8"></polygon>
+        <polygon fill-opacity="0.75" points="8.52852758 0.144172676 119.399386 0.144172676 171.423404 52.1681909 60.5525458 52.1681909" fill="#1293D8"></polygon>
+        <polygon fill-opacity="0.75" points="183.363343 64.1081295 127.927914 119.543559 72.4924844 64.1081295" fill="#1293D8"></polygon>
+        <polygon fill-opacity="0.75" points="255.855827 247.471472 200.420398 192.036043 255.855827 136.600614" fill="#1293D8"></polygon>
+    </g>
+</svg>

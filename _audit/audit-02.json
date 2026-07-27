@@ -1,0 +1,14 @@
+[
+  {
+    "sheet": "sheet-11.png",
+    "name": "DataTables",
+    "issue": "BLANK",
+    "note": "tile renders completely empty (pure white, 0% ink coverage) — row 6, col 6, between DataStax and date-fns"
+  },
+  {
+    "sheet": "sheet-12.png",
+    "name": "Developer Student Club",
+    "issue": "BLANK",
+    "note": "tile renders completely empty (pure white, 0% ink coverage) — row 2, col 2, between Devbox and Development Containers; caption text overlaps the neighbouring Development Containers label"
+  }
+]

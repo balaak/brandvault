@@ -29,3 +29,12 @@ yarn-debug.log*
 yarn-error.log*
 .vercel
 *.tsbuildinfo
+
+# Audit working files. The reviewed OUTPUTS (*-merged.json) are committed —
+# they hold the curation and defect findings and must survive a rebuild.
+# The rasterised PNGs and contact sheets (~48 MB) are regenerable.
+/_audit/png/
+/_audit/sheets/
+/_audit/cats/
+/_audit/all.json
+/_audit/ink.json

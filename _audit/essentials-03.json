@@ -1,0 +1,661 @@
+{
+  "commerce": [
+    {
+      "slug": "shopify",
+      "rank": 1
+    },
+    {
+      "slug": "ebay",
+      "rank": 2
+    },
+    {
+      "slug": "etsy",
+      "rank": 3
+    },
+    {
+      "slug": "alibaba-com",
+      "rank": 4
+    },
+    {
+      "slug": "aliexpress",
+      "rank": 5
+    },
+    {
+      "slug": "woo",
+      "rank": 6
+    },
+    {
+      "slug": "bigcommerce",
+      "rank": 7
+    },
+    {
+      "slug": "prestashop",
+      "rank": 8
+    },
+    {
+      "slug": "app-store",
+      "rank": 9
+    },
+    {
+      "slug": "google-play",
+      "rank": 10
+    },
+    {
+      "slug": "target",
+      "rank": 11
+    },
+    {
+      "slug": "ikea",
+      "rank": 12
+    },
+    {
+      "slug": "shopee",
+      "rank": 13
+    },
+    {
+      "slug": "mercado-libre",
+      "rank": 14
+    },
+    {
+      "slug": "rakuten",
+      "rank": 15
+    },
+    {
+      "slug": "zalando",
+      "rank": 16
+    },
+    {
+      "slug": "h-and-m",
+      "rank": 17
+    },
+    {
+      "slug": "tesco",
+      "rank": 18
+    },
+    {
+      "slug": "carrefour",
+      "rank": 19
+    },
+    {
+      "slug": "uber-eats",
+      "rank": 20
+    }
+  ],
+  "finance": [
+    {
+      "slug": "stripe",
+      "rank": 1
+    },
+    {
+      "slug": "paypal",
+      "rank": 2
+    },
+    {
+      "slug": "visa",
+      "rank": 3
+    },
+    {
+      "slug": "mastercard",
+      "rank": 4
+    },
+    {
+      "slug": "american-express",
+      "rank": 5
+    },
+    {
+      "slug": "square",
+      "rank": 6
+    },
+    {
+      "slug": "apple-pay",
+      "rank": 7
+    },
+    {
+      "slug": "google-pay",
+      "rank": 8
+    },
+    {
+      "slug": "cash-app",
+      "rank": 9
+    },
+    {
+      "slug": "venmo",
+      "rank": 10
+    },
+    {
+      "slug": "discover",
+      "rank": 11
+    },
+    {
+      "slug": "adyen",
+      "rank": 12
+    },
+    {
+      "slug": "revolut",
+      "rank": 13
+    },
+    {
+      "slug": "razorpay",
+      "rank": 14
+    },
+    {
+      "slug": "paytm",
+      "rank": 15
+    },
+    {
+      "slug": "intuit",
+      "rank": 16
+    },
+    {
+      "slug": "xero",
+      "rank": 17
+    },
+    {
+      "slug": "robinhood",
+      "rank": 18
+    },
+    {
+      "slug": "hsbc",
+      "rank": 19
+    },
+    {
+      "slug": "afterpay",
+      "rank": 20
+    }
+  ],
+  "crypto": [
+    {
+      "slug": "bitcoin",
+      "rank": 1
+    },
+    {
+      "slug": "ethereum",
+      "rank": 2
+    },
+    {
+      "slug": "solana",
+      "rank": 3
+    },
+    {
+      "slug": "coinbase",
+      "rank": 4
+    },
+    {
+      "slug": "binance",
+      "rank": 5
+    },
+    {
+      "slug": "metamask",
+      "rank": 6
+    },
+    {
+      "slug": "tether",
+      "rank": 7
+    },
+    {
+      "slug": "xrp",
+      "rank": 8
+    },
+    {
+      "slug": "cardano",
+      "rank": 9
+    },
+    {
+      "slug": "polygon",
+      "rank": 10
+    },
+    {
+      "slug": "dogecoin",
+      "rank": 11
+    },
+    {
+      "slug": "opensea",
+      "rank": 12
+    },
+    {
+      "slug": "chainlink",
+      "rank": 13
+    },
+    {
+      "slug": "litecoin",
+      "rank": 14
+    },
+    {
+      "slug": "ripple",
+      "rank": 15
+    },
+    {
+      "slug": "bnb-chain",
+      "rank": 16
+    },
+    {
+      "slug": "trust-wallet",
+      "rank": 17
+    },
+    {
+      "slug": "walletconnect",
+      "rank": 18
+    },
+    {
+      "slug": "trezor",
+      "rank": 19
+    },
+    {
+      "slug": "polkadot",
+      "rank": 20
+    }
+  ],
+  "productivity": [
+    {
+      "slug": "notion",
+      "rank": 1
+    },
+    {
+      "slug": "asana",
+      "rank": 2
+    },
+    {
+      "slug": "linear",
+      "rank": 3
+    },
+    {
+      "slug": "jira-software",
+      "rank": 4
+    },
+    {
+      "slug": "airtable",
+      "rank": 5
+    },
+    {
+      "slug": "monday",
+      "rank": 6
+    },
+    {
+      "slug": "miro",
+      "rank": 7
+    },
+    {
+      "slug": "todoist",
+      "rank": 8
+    },
+    {
+      "slug": "google-drive",
+      "rank": 9
+    },
+    {
+      "slug": "google-docs",
+      "rank": 10
+    },
+    {
+      "slug": "google-sheets",
+      "rank": 11
+    },
+    {
+      "slug": "google-calendar",
+      "rank": 12
+    },
+    {
+      "slug": "microsoft-office",
+      "rank": 13
+    },
+    {
+      "slug": "microsoft-excel",
+      "rank": 14
+    },
+    {
+      "slug": "microsoft-word",
+      "rank": 15
+    },
+    {
+      "slug": "evernote",
+      "rank": 16
+    },
+    {
+      "slug": "calendly",
+      "rank": 17
+    },
+    {
+      "slug": "box",
+      "rank": 18
+    },
+    {
+      "slug": "basecamp",
+      "rank": 19
+    },
+    {
+      "slug": "typeform",
+      "rank": 20
+    }
+  ],
+  "communication": [
+    {
+      "slug": "slack",
+      "rank": 1
+    },
+    {
+      "slug": "zoom",
+      "rank": 2
+    },
+    {
+      "slug": "gmail",
+      "rank": 3
+    },
+    {
+      "slug": "discord",
+      "rank": 4
+    },
+    {
+      "slug": "microsoft-outlook",
+      "rank": 5
+    },
+    {
+      "slug": "google-meet",
+      "rank": 6
+    },
+    {
+      "slug": "signal",
+      "rank": 7
+    },
+    {
+      "slug": "mailchimp",
+      "rank": 8
+    },
+    {
+      "slug": "sendgrid",
+      "rank": 9
+    },
+    {
+      "slug": "mailgun",
+      "rank": 10
+    },
+    {
+      "slug": "loom",
+      "rank": 11
+    },
+    {
+      "slug": "imessage",
+      "rank": 12
+    },
+    {
+      "slug": "proton-mail",
+      "rank": 13
+    },
+    {
+      "slug": "google-chat",
+      "rank": 14
+    },
+    {
+      "slug": "resend",
+      "rank": 15
+    },
+    {
+      "slug": "onesignal",
+      "rank": 16
+    },
+    {
+      "slug": "line",
+      "rank": 17
+    },
+    {
+      "slug": "kakaotalk",
+      "rank": 18
+    },
+    {
+      "slug": "viber",
+      "rank": 19
+    },
+    {
+      "slug": "vonage",
+      "rank": 20
+    }
+  ],
+  "enterprise": [
+    {
+      "slug": "sap",
+      "rank": 1
+    },
+    {
+      "slug": "oracle",
+      "rank": 2
+    },
+    {
+      "slug": "ibm",
+      "rank": 3
+    },
+    {
+      "slug": "hubspot",
+      "rank": 4
+    },
+    {
+      "slug": "atlassian",
+      "rank": 5
+    },
+    {
+      "slug": "zendesk",
+      "rank": 6
+    },
+    {
+      "slug": "intercom",
+      "rank": 7
+    },
+    {
+      "slug": "accenture",
+      "rank": 8
+    },
+    {
+      "slug": "vmware",
+      "rank": 9
+    },
+    {
+      "slug": "mailchimp",
+      "rank": 10
+    },
+    {
+      "slug": "google-ads",
+      "rank": 11
+    },
+    {
+      "slug": "google-tag-manager",
+      "rank": 12
+    },
+    {
+      "slug": "semrush",
+      "rank": 13
+    },
+    {
+      "slug": "pipedrive",
+      "rank": 14
+    },
+    {
+      "slug": "surveymonkey",
+      "rank": 15
+    },
+    {
+      "slug": "qualtrics",
+      "rank": 16
+    },
+    {
+      "slug": "fedex",
+      "rank": 17
+    },
+    {
+      "slug": "ups",
+      "rank": 18
+    },
+    {
+      "slug": "upwork",
+      "rank": 19
+    },
+    {
+      "slug": "palantir",
+      "rank": 20
+    }
+  ],
+  "gaps": [
+    {
+      "category": "commerce",
+      "expected": "Amazon",
+      "note": "absent from entire library (only amazon-chime, amazon-connect, amazon-q, amazon-web-services exist)"
+    },
+    {
+      "category": "commerce",
+      "expected": "Walmart",
+      "note": "absent from entire library"
+    },
+    {
+      "category": "commerce",
+      "expected": "Flipkart",
+      "note": "absent from entire library"
+    },
+    {
+      "category": "commerce",
+      "expected": "Magento",
+      "note": "miscategorised - exists as [magento] in frameworks.txt and languages.txt, not commerce"
+    },
+    {
+      "category": "commerce",
+      "expected": "Squarespace",
+      "note": "miscategorised - exists as [squarespace] in design.txt and cloud.txt, not commerce"
+    },
+    {
+      "category": "commerce",
+      "expected": "Wix",
+      "note": "miscategorised - exists as [wix] in design.txt, not commerce"
+    },
+    {
+      "category": "commerce",
+      "expected": "WooCommerce",
+      "note": "present under rebranded name 'Woo' [woo] - selected at rank 6"
+    },
+    {
+      "category": "finance",
+      "expected": "Plaid",
+      "note": "absent from entire library"
+    },
+    {
+      "category": "finance",
+      "expected": "Klarna",
+      "note": "miscategorised - exists as [klarna] in design.txt, not finance"
+    },
+    {
+      "category": "finance",
+      "expected": "Wise",
+      "note": "miscategorised - exists as [wise] in design.txt, not finance"
+    },
+    {
+      "category": "finance",
+      "expected": "QuickBooks",
+      "note": "miscategorised - exists as [quickbooks] in design.txt; parent brand Intuit [intuit] selected at rank 16 instead"
+    },
+    {
+      "category": "finance",
+      "expected": "Coinbase",
+      "note": "not in finance category; exists as [coinbase] in crypto - selected there at rank 4"
+    },
+    {
+      "category": "crypto",
+      "expected": "Ledger",
+      "note": "absent from entire library; Trezor [trezor] selected as hardware-wallet stand-in at rank 19"
+    },
+    {
+      "category": "crypto",
+      "expected": "Uniswap",
+      "note": "absent from entire library"
+    },
+    {
+      "category": "productivity",
+      "expected": "Trello",
+      "note": "miscategorised - exists as [trello] in cloud.txt and software.txt, not productivity"
+    },
+    {
+      "category": "productivity",
+      "expected": "ClickUp",
+      "note": "miscategorised - exists as [clickup] in cloud.txt and software.txt, not productivity"
+    },
+    {
+      "category": "productivity",
+      "expected": "Obsidian",
+      "note": "miscategorised - exists as [obsidian] in ai.txt and software.txt, not productivity"
+    },
+    {
+      "category": "productivity",
+      "expected": "Slack",
+      "note": "not in productivity category; exists as [slack] in communication - selected there at rank 1"
+    },
+    {
+      "category": "communication",
+      "expected": "WhatsApp",
+      "note": "miscategorised - exists as [whatsapp] in social.txt, not communication"
+    },
+    {
+      "category": "communication",
+      "expected": "Telegram",
+      "note": "miscategorised - exists as [telegram] in social.txt, not communication"
+    },
+    {
+      "category": "communication",
+      "expected": "Microsoft Teams",
+      "note": "miscategorised - exists as [microsoft-teams] in social.txt and software.txt, not communication"
+    },
+    {
+      "category": "communication",
+      "expected": "Skype",
+      "note": "miscategorised - exists as [skype] in social.txt, not communication"
+    },
+    {
+      "category": "communication",
+      "expected": "Twilio",
+      "note": "miscategorised - exists as [twilio] in security.txt and software.txt; Vonage [vonage] selected as CPaaS stand-in at rank 20"
+    },
+    {
+      "category": "communication",
+      "expected": "Intercom",
+      "note": "not in communication category; exists as [intercom] in enterprise - selected there at rank 7"
+    },
+    {
+      "category": "enterprise",
+      "expected": "Workday",
+      "note": "absent from entire library"
+    },
+    {
+      "category": "enterprise",
+      "expected": "ServiceNow",
+      "note": "absent from entire library"
+    },
+    {
+      "category": "enterprise",
+      "expected": "DocuSign",
+      "note": "absent from entire library"
+    },
+    {
+      "category": "enterprise",
+      "expected": "Salesforce",
+      "note": "miscategorised - exists as [salesforce] in software.txt, not enterprise"
+    },
+    {
+      "category": "enterprise",
+      "expected": "Adobe",
+      "note": "miscategorised - exists as [adobe] in design.txt and software.txt; enterprise has neither"
+    },
+    {
+      "category": "enterprise",
+      "expected": "Cisco",
+      "note": "miscategorised - exists as [cisco] in hardware.txt, not enterprise"
+    },
+    {
+      "category": "enterprise",
+      "expected": "Dropbox",
+      "note": "miscategorised - exists as [dropbox] in cloud.txt and software.txt, not enterprise"
+    },
+    {
+      "category": "enterprise",
+      "expected": "Zapier",
+      "note": "miscategorised - exists as [zapier] in ai.txt, not enterprise"
+    },
+    {
+      "category": "enterprise",
+      "expected": "Box",
+      "note": "not in enterprise category; exists as [box] in productivity - selected there at rank 18"
+    }
+  ]
+}

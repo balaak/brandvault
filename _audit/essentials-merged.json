@@ -1,0 +1,1742 @@
+{
+ "claude": {
+  "ai": 1
+ },
+ "openai": {
+  "ai": 2
+ },
+ "gemini": {
+  "ai": 3
+ },
+ "github-copilot": {
+  "ai": 4
+ },
+ "midjourney": {
+  "ai": 5
+ },
+ "cursor": {
+  "ai": 6
+ },
+ "perplexity": {
+  "ai": 7,
+  "search": 2
+ },
+ "hugging-face": {
+  "ai": 8
+ },
+ "grok": {
+  "ai": 9
+ },
+ "deepseek": {
+  "ai": 10
+ },
+ "mistral": {
+  "ai": 11
+ },
+ "meta-ai": {
+  "ai": 12
+ },
+ "codex": {
+  "ai": 13
+ },
+ "ollama": {
+  "ai": 14
+ },
+ "n8n": {
+  "ai": 15
+ },
+ "anthropic": {
+  "ai": 16
+ },
+ "stability-ai": {
+  "ai": 17
+ },
+ "elevenlabs": {
+  "ai": 18
+ },
+ "nvidia": {
+  "ai": 19,
+  "hardware": 4
+ },
+ "runway": {
+  "ai": 20
+ },
+ "figma": {
+  "design": 1
+ },
+ "adobe-photoshop": {
+  "design": 2
+ },
+ "adobe-illustrator": {
+  "design": 3
+ },
+ "canva": {
+  "design": 4
+ },
+ "sketch": {
+  "design": 5
+ },
+ "adobe-xd": {
+  "design": 6
+ },
+ "framer": {
+  "design": 7
+ },
+ "adobe-after-effects": {
+  "design": 8
+ },
+ "adobe-indesign": {
+  "design": 9
+ },
+ "dribbble": {
+  "design": 10
+ },
+ "behance": {
+  "design": 11
+ },
+ "blender": {
+  "design": 12,
+  "software": 9
+ },
+ "rive": {
+  "design": 13
+ },
+ "adobe": {
+  "design": 14,
+  "software": 1
+ },
+ "affinity-designer": {
+  "design": 15
+ },
+ "miro": {
+  "design": 16,
+  "productivity": 7
+ },
+ "adobe-lightroom": {
+  "design": 17
+ },
+ "lottiefiles": {
+  "design": 18
+ },
+ "google-fonts": {
+  "design": 19
+ },
+ "unsplash": {
+  "design": 20
+ },
+ "netflix": {
+  "media": 1
+ },
+ "spotify": {
+  "media": 2
+ },
+ "prime-video": {
+  "media": 3
+ },
+ "disney": {
+  "media": 4
+ },
+ "twitch": {
+  "media": 5
+ },
+ "apple-music": {
+  "media": 6
+ },
+ "hbo-max": {
+  "media": 7
+ },
+ "vimeo": {
+  "media": 8
+ },
+ "soundcloud": {
+  "media": 9
+ },
+ "hulu": {
+  "media": 10
+ },
+ "apple-tv": {
+  "media": 11
+ },
+ "paramount": {
+  "media": 12
+ },
+ "audible": {
+  "media": 13
+ },
+ "imdb": {
+  "media": 14
+ },
+ "youtube-music": {
+  "media": 15
+ },
+ "crunchyroll": {
+  "media": 16
+ },
+ "tidal": {
+  "media": 17
+ },
+ "plex": {
+  "media": 18
+ },
+ "rotten-tomatoes": {
+  "media": 19
+ },
+ "shazam": {
+  "media": 20
+ },
+ "instagram": {
+  "social": 1
+ },
+ "x": {
+  "social": 2
+ },
+ "linkedin": {
+  "social": 3
+ },
+ "youtube": {
+  "social": 4
+ },
+ "facebook": {
+  "social": 5
+ },
+ "tiktok": {
+  "social": 6
+ },
+ "whatsapp": {
+  "social": 7
+ },
+ "reddit": {
+  "social": 8
+ },
+ "discord": {
+  "social": 9,
+  "communication": 4
+ },
+ "pinterest": {
+  "social": 10
+ },
+ "snapchat": {
+  "social": 11
+ },
+ "telegram": {
+  "social": 12
+ },
+ "threads": {
+  "social": 13
+ },
+ "bluesky": {
+  "social": 14
+ },
+ "mastodon": {
+  "social": 15
+ },
+ "product-hunt": {
+  "social": 16
+ },
+ "patreon": {
+  "social": 17
+ },
+ "quora": {
+  "social": 18
+ },
+ "tumblr": {
+  "social": 19
+ },
+ "imgur": {
+  "social": 20
+ },
+ "google": {
+  "search": 1
+ },
+ "duckduckgo": {
+  "search": 3
+ },
+ "brave": {
+  "search": 4,
+  "browsers-os": 13
+ },
+ "algolia": {
+  "search": 5
+ },
+ "elasticsearch": {
+  "search": 6,
+  "data": 6
+ },
+ "ecosia": {
+  "search": 7,
+  "nonprofit": 17
+ },
+ "startpage": {
+  "search": 8
+ },
+ "qwant": {
+  "search": 9
+ },
+ "meilisearch": {
+  "search": 10
+ },
+ "typesense": {
+  "search": 11
+ },
+ "searxng": {
+  "search": 12
+ },
+ "steam": {
+  "gaming": 1
+ },
+ "playstation": {
+  "gaming": 2
+ },
+ "xbox": {
+  "gaming": 3
+ },
+ "roblox": {
+  "gaming": 4
+ },
+ "ea": {
+  "gaming": 5
+ },
+ "ubisoft": {
+  "gaming": 6
+ },
+ "riot-games": {
+  "gaming": 7
+ },
+ "valve": {
+  "gaming": 8
+ },
+ "rockstar-games": {
+  "gaming": 9
+ },
+ "activision": {
+  "gaming": 10
+ },
+ "sega": {
+  "gaming": 11
+ },
+ "itch-io": {
+  "gaming": 12
+ },
+ "godot": {
+  "gaming": 13
+ },
+ "square-enix": {
+  "gaming": 14
+ },
+ "konami": {
+  "gaming": 15
+ },
+ "atari": {
+  "gaming": 16
+ },
+ "battle-net": {
+  "gaming": 17
+ },
+ "fortnite": {
+  "gaming": 18
+ },
+ "league-of-legends": {
+  "gaming": 19
+ },
+ "gog-com": {
+  "gaming": 20
+ },
+ "github": {
+  "dev-tools": 1
+ },
+ "gitlab": {
+  "dev-tools": 2
+ },
+ "visual-studio-code": {
+  "dev-tools": 3
+ },
+ "jira-software": {
+  "dev-tools": 4,
+  "productivity": 4
+ },
+ "github-actions": {
+  "dev-tools": 5
+ },
+ "terraform": {
+  "dev-tools": 6
+ },
+ "jenkins": {
+  "dev-tools": 7
+ },
+ "vite": {
+  "dev-tools": 8
+ },
+ "webpack": {
+  "dev-tools": 9
+ },
+ "xcode": {
+  "dev-tools": 10
+ },
+ "android-studio": {
+  "dev-tools": 11
+ },
+ "intellij-idea": {
+  "dev-tools": 12
+ },
+ "confluence": {
+  "dev-tools": 13
+ },
+ "circleci": {
+  "dev-tools": 14
+ },
+ "ansible": {
+  "dev-tools": 15
+ },
+ "helm": {
+  "dev-tools": 16
+ },
+ "prometheus": {
+  "dev-tools": 17
+ },
+ "linear": {
+  "dev-tools": 18,
+  "productivity": 3
+ },
+ "insomnia": {
+  "dev-tools": 19
+ },
+ "curl": {
+  "dev-tools": 20
+ },
+ "react": {
+  "frameworks": 1
+ },
+ "next-js": {
+  "frameworks": 2
+ },
+ "vue": {
+  "frameworks": 3
+ },
+ "angular": {
+  "frameworks": 4
+ },
+ "tailwind-css": {
+  "frameworks": 5
+ },
+ "node-js": {
+  "frameworks": 6
+ },
+ "svelte": {
+  "frameworks": 7
+ },
+ "nuxt": {
+  "frameworks": 8
+ },
+ "django": {
+  "frameworks": 9
+ },
+ "laravel": {
+  "frameworks": 10
+ },
+ "express": {
+  "frameworks": 11
+ },
+ "flutter": {
+  "frameworks": 12
+ },
+ "spring-boot": {
+  "frameworks": 13
+ },
+ "rails": {
+  "frameworks": 14
+ },
+ "net": {
+  "frameworks": 15
+ },
+ "astro": {
+  "frameworks": 16
+ },
+ "reactnative": {
+  "frameworks": 17
+ },
+ "fastapi": {
+  "frameworks": 18
+ },
+ "bootstrap": {
+  "frameworks": 19
+ },
+ "shadcn-ui": {
+  "frameworks": 20
+ },
+ "javascript": {
+  "languages": 1
+ },
+ "typescript": {
+  "languages": 2
+ },
+ "python": {
+  "languages": 3
+ },
+ "java": {
+  "languages": 4
+ },
+ "c-sharp-c": {
+  "languages": 5
+ },
+ "go": {
+  "languages": 6
+ },
+ "rust": {
+  "languages": 7
+ },
+ "php": {
+  "languages": 8
+ },
+ "swift": {
+  "languages": 9
+ },
+ "kotlin": {
+  "languages": 10
+ },
+ "ruby": {
+  "languages": 11
+ },
+ "c": {
+  "languages": 12
+ },
+ "html5": {
+  "languages": 13
+ },
+ "css": {
+  "languages": 14
+ },
+ "dart": {
+  "languages": 15
+ },
+ "scala": {
+  "languages": 16
+ },
+ "elixir": {
+  "languages": 17
+ },
+ "bash": {
+  "languages": 18
+ },
+ "google-cloud": {
+  "cloud": 1
+ },
+ "microsoft-azure": {
+  "cloud": 2
+ },
+ "cloudflare": {
+  "cloud": 3,
+  "security": 3
+ },
+ "vercel": {
+  "cloud": 4
+ },
+ "netlify": {
+  "cloud": 5
+ },
+ "firebase": {
+  "cloud": 6
+ },
+ "aws-lambda": {
+  "cloud": 7
+ },
+ "aws-s3-simple-storage-service": {
+  "cloud": 8
+ },
+ "render": {
+  "cloud": 9
+ },
+ "fly-io": {
+  "cloud": 10
+ },
+ "linode": {
+  "cloud": 11
+ },
+ "openshift": {
+  "cloud": 12
+ },
+ "fastly": {
+  "cloud": 13
+ },
+ "akamai": {
+  "cloud": 14
+ },
+ "hetzner": {
+  "cloud": 15
+ },
+ "vultr": {
+  "cloud": 16
+ },
+ "scaleway": {
+  "cloud": 17
+ },
+ "hashicorp": {
+  "cloud": 18
+ },
+ "vmware": {
+  "cloud": 19,
+  "enterprise": 9
+ },
+ "red-hat": {
+  "cloud": 20,
+  "browsers-os": 12
+ },
+ "postgresql": {
+  "data": 1
+ },
+ "mysql": {
+  "data": 2
+ },
+ "mongodb": {
+  "data": 3
+ },
+ "redis": {
+  "data": 4
+ },
+ "sqlite": {
+  "data": 5
+ },
+ "supabase": {
+  "data": 7
+ },
+ "apache-kafka": {
+  "data": 8
+ },
+ "databricks": {
+  "data": 9
+ },
+ "google-analytics": {
+  "data": 10
+ },
+ "tableau": {
+  "data": 11
+ },
+ "microsoft-power-bi": {
+  "data": 12
+ },
+ "apache-spark": {
+  "data": 13
+ },
+ "mariadb": {
+  "data": 14
+ },
+ "airflow": {
+  "data": 15
+ },
+ "clickhouse": {
+  "data": 16
+ },
+ "microsoft-sql-server": {
+  "data": 17
+ },
+ "oracle": {
+  "data": 18,
+  "enterprise": 2
+ },
+ "dbt": {
+  "data": 19
+ },
+ "duckdb": {
+  "data": 20
+ },
+ "auth0": {
+  "security": 1
+ },
+ "okta": {
+  "security": 2
+ },
+ "1password": {
+  "security": 4
+ },
+ "bitwarden": {
+  "security": 5
+ },
+ "lastpass": {
+  "security": 6
+ },
+ "let-s-encrypt": {
+  "security": 7
+ },
+ "snyk": {
+  "security": 8
+ },
+ "keycloak": {
+  "security": 9
+ },
+ "clerk": {
+  "security": 10
+ },
+ "nordvpn": {
+  "security": 11
+ },
+ "openssl": {
+  "security": 12
+ },
+ "wireguard": {
+  "security": 13
+ },
+ "proton-mail": {
+  "security": 14,
+  "communication": 13
+ },
+ "jwt": {
+  "security": 15
+ },
+ "owasp": {
+  "security": 16,
+  "nonprofit": 18
+ },
+ "hackerone": {
+  "security": 17
+ },
+ "burp-suite": {
+  "security": 18
+ },
+ "workos": {
+  "security": 19
+ },
+ "palo-alto-networks": {
+  "security": 20
+ },
+ "shopify": {
+  "commerce": 1
+ },
+ "ebay": {
+  "commerce": 2
+ },
+ "etsy": {
+  "commerce": 3
+ },
+ "alibaba-com": {
+  "commerce": 4
+ },
+ "aliexpress": {
+  "commerce": 5
+ },
+ "woo": {
+  "commerce": 6
+ },
+ "bigcommerce": {
+  "commerce": 7
+ },
+ "prestashop": {
+  "commerce": 8
+ },
+ "app-store": {
+  "commerce": 9
+ },
+ "google-play": {
+  "commerce": 10
+ },
+ "target": {
+  "commerce": 11
+ },
+ "ikea": {
+  "commerce": 12,
+  "consumer-goods": 3
+ },
+ "shopee": {
+  "commerce": 13
+ },
+ "mercado-libre": {
+  "commerce": 14
+ },
+ "rakuten": {
+  "commerce": 15
+ },
+ "zalando": {
+  "commerce": 16,
+  "fashion": 14
+ },
+ "h-and-m": {
+  "commerce": 17,
+  "fashion": 4
+ },
+ "tesco": {
+  "commerce": 18
+ },
+ "carrefour": {
+  "commerce": 19
+ },
+ "uber-eats": {
+  "commerce": 20,
+  "food-drink": 7
+ },
+ "stripe": {
+  "finance": 1
+ },
+ "paypal": {
+  "finance": 2
+ },
+ "visa": {
+  "finance": 3
+ },
+ "mastercard": {
+  "finance": 4
+ },
+ "american-express": {
+  "finance": 5
+ },
+ "square": {
+  "finance": 6
+ },
+ "apple-pay": {
+  "finance": 7
+ },
+ "google-pay": {
+  "finance": 8
+ },
+ "cash-app": {
+  "finance": 9
+ },
+ "venmo": {
+  "finance": 10
+ },
+ "discover": {
+  "finance": 11
+ },
+ "adyen": {
+  "finance": 12
+ },
+ "revolut": {
+  "finance": 13
+ },
+ "razorpay": {
+  "finance": 14
+ },
+ "paytm": {
+  "finance": 15
+ },
+ "intuit": {
+  "finance": 16
+ },
+ "xero": {
+  "finance": 17
+ },
+ "robinhood": {
+  "finance": 18
+ },
+ "hsbc": {
+  "finance": 19
+ },
+ "afterpay": {
+  "finance": 20
+ },
+ "bitcoin": {
+  "crypto": 1
+ },
+ "ethereum": {
+  "crypto": 2
+ },
+ "solana": {
+  "crypto": 3
+ },
+ "coinbase": {
+  "crypto": 4
+ },
+ "binance": {
+  "crypto": 5
+ },
+ "metamask": {
+  "crypto": 6
+ },
+ "tether": {
+  "crypto": 7
+ },
+ "xrp": {
+  "crypto": 8
+ },
+ "cardano": {
+  "crypto": 9
+ },
+ "polygon": {
+  "crypto": 10
+ },
+ "dogecoin": {
+  "crypto": 11
+ },
+ "opensea": {
+  "crypto": 12
+ },
+ "chainlink": {
+  "crypto": 13
+ },
+ "litecoin": {
+  "crypto": 14
+ },
+ "ripple": {
+  "crypto": 15
+ },
+ "bnb-chain": {
+  "crypto": 16
+ },
+ "trust-wallet": {
+  "crypto": 17
+ },
+ "walletconnect": {
+  "crypto": 18
+ },
+ "trezor": {
+  "crypto": 19
+ },
+ "polkadot": {
+  "crypto": 20
+ },
+ "notion": {
+  "productivity": 1
+ },
+ "asana": {
+  "productivity": 2
+ },
+ "airtable": {
+  "productivity": 5
+ },
+ "monday": {
+  "productivity": 6
+ },
+ "todoist": {
+  "productivity": 8
+ },
+ "google-drive": {
+  "productivity": 9
+ },
+ "google-docs": {
+  "productivity": 10
+ },
+ "google-sheets": {
+  "productivity": 11
+ },
+ "google-calendar": {
+  "productivity": 12
+ },
+ "microsoft-office": {
+  "productivity": 13
+ },
+ "microsoft-excel": {
+  "productivity": 14
+ },
+ "microsoft-word": {
+  "productivity": 15
+ },
+ "evernote": {
+  "productivity": 16
+ },
+ "calendly": {
+  "productivity": 17
+ },
+ "box": {
+  "productivity": 18
+ },
+ "basecamp": {
+  "productivity": 19
+ },
+ "typeform": {
+  "productivity": 20
+ },
+ "slack": {
+  "communication": 1
+ },
+ "zoom": {
+  "communication": 2
+ },
+ "gmail": {
+  "communication": 3
+ },
+ "microsoft-outlook": {
+  "communication": 5
+ },
+ "google-meet": {
+  "communication": 6
+ },
+ "signal": {
+  "communication": 7
+ },
+ "mailchimp": {
+  "communication": 8,
+  "enterprise": 10
+ },
+ "sendgrid": {
+  "communication": 9
+ },
+ "mailgun": {
+  "communication": 10
+ },
+ "loom": {
+  "communication": 11
+ },
+ "imessage": {
+  "communication": 12
+ },
+ "google-chat": {
+  "communication": 14
+ },
+ "resend": {
+  "communication": 15
+ },
+ "onesignal": {
+  "communication": 16
+ },
+ "line": {
+  "communication": 17
+ },
+ "kakaotalk": {
+  "communication": 18
+ },
+ "viber": {
+  "communication": 19
+ },
+ "vonage": {
+  "communication": 20
+ },
+ "sap": {
+  "enterprise": 1
+ },
+ "ibm": {
+  "enterprise": 3
+ },
+ "hubspot": {
+  "enterprise": 4
+ },
+ "atlassian": {
+  "enterprise": 5
+ },
+ "zendesk": {
+  "enterprise": 6
+ },
+ "intercom": {
+  "enterprise": 7
+ },
+ "accenture": {
+  "enterprise": 8
+ },
+ "google-ads": {
+  "enterprise": 11
+ },
+ "google-tag-manager": {
+  "enterprise": 12
+ },
+ "semrush": {
+  "enterprise": 13
+ },
+ "pipedrive": {
+  "enterprise": 14
+ },
+ "surveymonkey": {
+  "enterprise": 15
+ },
+ "qualtrics": {
+  "enterprise": 16
+ },
+ "fedex": {
+  "enterprise": 17
+ },
+ "ups": {
+  "enterprise": 18
+ },
+ "upwork": {
+  "enterprise": 19
+ },
+ "palantir": {
+  "enterprise": 20
+ },
+ "apple": {
+  "hardware": 1,
+  "consumer-goods": 1
+ },
+ "samsung": {
+  "hardware": 2,
+  "consumer-goods": 2
+ },
+ "intel": {
+  "hardware": 3
+ },
+ "amd": {
+  "hardware": 5
+ },
+ "qualcomm": {
+  "hardware": 6
+ },
+ "dell": {
+  "hardware": 7
+ },
+ "hp": {
+  "hardware": 8
+ },
+ "lenovo": {
+  "hardware": 9
+ },
+ "asus": {
+  "hardware": 10
+ },
+ "sony": {
+  "hardware": 11
+ },
+ "xiaomi": {
+  "hardware": 12
+ },
+ "cisco": {
+  "hardware": 13
+ },
+ "raspberry-pi": {
+  "hardware": 14
+ },
+ "arduino": {
+  "hardware": 15
+ },
+ "arm": {
+  "hardware": 16
+ },
+ "bose": {
+  "hardware": 17
+ },
+ "dji": {
+  "hardware": 18
+ },
+ "motorola": {
+  "hardware": 19
+ },
+ "nikon": {
+  "hardware": 20
+ },
+ "chrome": {
+  "browsers-os": 1
+ },
+ "safari": {
+  "browsers-os": 2
+ },
+ "firefox": {
+  "browsers-os": 3
+ },
+ "edge": {
+  "browsers-os": 4
+ },
+ "windows": {
+  "browsers-os": 5
+ },
+ "macos": {
+  "browsers-os": 6
+ },
+ "ios": {
+  "browsers-os": 7
+ },
+ "linux-tux": {
+  "browsers-os": 8
+ },
+ "debian": {
+  "browsers-os": 9
+ },
+ "arch-linux": {
+  "browsers-os": 10
+ },
+ "fedora": {
+  "browsers-os": 11
+ },
+ "opera": {
+  "browsers-os": 14
+ },
+ "chromium": {
+  "browsers-os": 15
+ },
+ "mozilla": {
+  "browsers-os": 16,
+  "nonprofit": 5
+ },
+ "linux-mint": {
+  "browsers-os": 17
+ },
+ "kali-linux": {
+  "browsers-os": 18
+ },
+ "gnome": {
+  "browsers-os": 19
+ },
+ "tor-browser": {
+  "browsers-os": 20
+ },
+ "tesla": {
+  "automotive": 1
+ },
+ "toyota": {
+  "automotive": 2
+ },
+ "bmw": {
+  "automotive": 3
+ },
+ "volkswagen": {
+  "automotive": 4
+ },
+ "honda": {
+  "automotive": 5
+ },
+ "ford": {
+  "automotive": 6
+ },
+ "porsche": {
+  "automotive": 7
+ },
+ "ferrari": {
+  "automotive": 8
+ },
+ "hyundai": {
+  "automotive": 9
+ },
+ "nissan": {
+  "automotive": 10
+ },
+ "volvo": {
+  "automotive": 11
+ },
+ "kia": {
+  "automotive": 12
+ },
+ "chevrolet": {
+  "automotive": 13
+ },
+ "jeep": {
+  "automotive": 14
+ },
+ "lamborghini": {
+  "automotive": 15
+ },
+ "mazda": {
+  "automotive": 16
+ },
+ "subaru": {
+  "automotive": 17
+ },
+ "uber": {
+  "automotive": 18,
+  "travel": 4
+ },
+ "lyft": {
+  "automotive": 19
+ },
+ "rolls-royce": {
+  "automotive": 20
+ },
+ "airbnb": {
+  "travel": 1
+ },
+ "booking-com": {
+  "travel": 2
+ },
+ "google-maps": {
+  "travel": 3
+ },
+ "expedia": {
+  "travel": 5
+ },
+ "tripadvisor": {
+  "travel": 6
+ },
+ "emirates": {
+  "travel": 7
+ },
+ "delta": {
+  "travel": 8
+ },
+ "lufthansa": {
+  "travel": 9
+ },
+ "marriott": {
+  "travel": 10
+ },
+ "hilton": {
+  "travel": 11
+ },
+ "qatar-airways": {
+  "travel": 12
+ },
+ "british-airways": {
+  "travel": 13
+ },
+ "american-airlines": {
+  "travel": 14
+ },
+ "united-airlines": {
+  "travel": 15
+ },
+ "singapore-airlines": {
+  "travel": 16
+ },
+ "air-france": {
+  "travel": 17
+ },
+ "waze": {
+  "travel": 18
+ },
+ "boeing": {
+  "travel": 19,
+  "industrial": 2
+ },
+ "airbus": {
+  "travel": 20,
+  "industrial": 3
+ },
+ "coca-cola": {
+  "food-drink": 1
+ },
+ "mcdonald-s": {
+  "food-drink": 2
+ },
+ "starbucks": {
+  "food-drink": 3
+ },
+ "kfc": {
+  "food-drink": 4
+ },
+ "burger-king": {
+  "food-drink": 5
+ },
+ "red-bull": {
+  "food-drink": 6
+ },
+ "doordash": {
+  "food-drink": 8
+ },
+ "deliveroo": {
+  "food-drink": 9
+ },
+ "zomato": {
+  "food-drink": 10
+ },
+ "swiggy": {
+  "food-drink": 11
+ },
+ "taco-bell": {
+  "food-drink": 12
+ },
+ "lidl": {
+  "food-drink": 13
+ },
+ "aldi-sud": {
+  "food-drink": 14
+ },
+ "instacart": {
+  "food-drink": 15
+ },
+ "just-eat": {
+  "food-drink": 16
+ },
+ "unilever": {
+  "food-drink": 17
+ },
+ "hellofresh": {
+  "food-drink": 18
+ },
+ "nike": {
+  "fashion": 1,
+  "sports": 1
+ },
+ "adidas": {
+  "fashion": 2,
+  "sports": 2
+ },
+ "zara": {
+  "fashion": 3
+ },
+ "puma": {
+  "fashion": 5,
+  "sports": 10
+ },
+ "uniqlo": {
+  "fashion": 6
+ },
+ "new-balance": {
+  "fashion": 7,
+  "sports": 14
+ },
+ "under-armour": {
+  "fashion": 8,
+  "sports": 12
+ },
+ "reebok": {
+  "fashion": 9,
+  "sports": 13
+ },
+ "the-north-face": {
+  "fashion": 10
+ },
+ "jordan": {
+  "fashion": 11,
+  "sports": 11
+ },
+ "dior": {
+  "fashion": 12
+ },
+ "fila": {
+  "fashion": 13
+ },
+ "stockx": {
+  "fashion": 15
+ },
+ "cnn": {
+  "news": 1
+ },
+ "new-york-times": {
+  "news": 2
+ },
+ "the-guardian": {
+  "news": 3
+ },
+ "the-washington-post": {
+  "news": 4
+ },
+ "techcrunch": {
+  "news": 5
+ },
+ "substack": {
+  "news": 6
+ },
+ "google-news": {
+  "news": 7
+ },
+ "apple-news": {
+  "news": 8
+ },
+ "nbc": {
+  "news": 9
+ },
+ "yahoo": {
+  "news": 10
+ },
+ "cnet": {
+  "news": 11
+ },
+ "buzzfeed": {
+  "news": 12
+ },
+ "ign": {
+  "news": 13
+ },
+ "ars-technica": {
+  "news": 14
+ },
+ "der-spiegel": {
+  "news": 15
+ },
+ "telegraph": {
+  "news": 16
+ },
+ "rss": {
+  "news": 17
+ },
+ "smashing-magazine": {
+  "news": 18
+ },
+ "coursera": {
+  "education": 1
+ },
+ "udemy": {
+  "education": 2
+ },
+ "khan-academy": {
+  "education": 3
+ },
+ "edx": {
+  "education": 4
+ },
+ "wikipedia": {
+  "education": 5,
+  "nonprofit": 1
+ },
+ "codecademy": {
+  "education": 6
+ },
+ "skillshare": {
+  "education": 7
+ },
+ "udacity": {
+  "education": 8
+ },
+ "pluralsight": {
+  "education": 9
+ },
+ "w3schools": {
+  "education": 10
+ },
+ "google-scholar": {
+  "education": 11
+ },
+ "google-classroom": {
+  "education": 12
+ },
+ "hackerrank": {
+  "education": 13
+ },
+ "datacamp": {
+  "education": 14
+ },
+ "kahoot": {
+  "education": 15
+ },
+ "quizlet": {
+  "education": 16
+ },
+ "geeksforgeeks": {
+  "education": 17
+ },
+ "o-reilly": {
+  "education": 18
+ },
+ "arxiv": {
+  "education": 19
+ },
+ "researchgate": {
+  "education": 20
+ },
+ "fitbit": {
+  "health": 1
+ },
+ "strava": {
+  "health": 2,
+  "sports": 16
+ },
+ "garmin": {
+  "health": 3
+ },
+ "peloton": {
+  "health": 4
+ },
+ "headspace": {
+  "health": 5
+ },
+ "world-health-organization": {
+  "health": 6,
+  "nonprofit": 4
+ },
+ "gsk": {
+  "health": 7
+ },
+ "merck": {
+  "health": 8
+ },
+ "abbott": {
+  "health": 9
+ },
+ "abbvie": {
+  "health": 10
+ },
+ "google-fit": {
+  "health": 11
+ },
+ "pubmed": {
+  "health": 12
+ },
+ "fifa": {
+  "sports": 3
+ },
+ "nba": {
+  "sports": 4
+ },
+ "premier-league": {
+  "sports": 5
+ },
+ "f1": {
+  "sports": 6
+ },
+ "ufc": {
+  "sports": 7
+ },
+ "nhl": {
+  "sports": 8
+ },
+ "mlb": {
+  "sports": 9
+ },
+ "wwe": {
+  "sports": 15
+ },
+ "dazn": {
+  "sports": 17
+ },
+ "vodafone": {
+  "telecom": 1
+ },
+ "at-and-t": {
+  "telecom": 2
+ },
+ "verizon": {
+  "telecom": 3
+ },
+ "nokia": {
+  "telecom": 4
+ },
+ "ericsson": {
+  "telecom": 5
+ },
+ "deutsche-telekom": {
+  "telecom": 6
+ },
+ "orange": {
+  "telecom": 7
+ },
+ "jio": {
+  "telecom": 8
+ },
+ "airtel": {
+  "telecom": 9
+ },
+ "o2": {
+  "telecom": 10
+ },
+ "bt": {
+  "telecom": 11
+ },
+ "telefonica": {
+  "telecom": 12
+ },
+ "spacex": {
+  "telecom": 13,
+  "industrial": 5
+ },
+ "wi-fi": {
+  "telecom": 14
+ },
+ "speedtest": {
+  "telecom": 15
+ },
+ "virgin-media": {
+  "telecom": 16
+ },
+ "bosch": {
+  "consumer-goods": 4
+ },
+ "3m": {
+  "consumer-goods": 5,
+  "industrial": 8
+ },
+ "de-longhi": {
+  "consumer-goods": 6
+ },
+ "husqvarna": {
+  "consumer-goods": 7,
+  "industrial": 9
+ },
+ "yale": {
+  "consumer-goods": 8
+ },
+ "nasa": {
+  "industrial": 1,
+  "nonprofit": 2
+ },
+ "siemens": {
+  "industrial": 4
+ },
+ "caterpillar": {
+  "industrial": 6
+ },
+ "john-deere": {
+  "industrial": 7
+ },
+ "shell": {
+  "energy": 1
+ },
+ "general-electric": {
+  "energy": 2
+ },
+ "schneider-electric": {
+  "energy": 3
+ },
+ "abb": {
+  "energy": 4
+ },
+ "tata": {
+  "energy": 5
+ },
+ "reliance-industries-limited": {
+  "energy": 6
+ },
+ "national-grid": {
+  "energy": 7
+ },
+ "united-nations": {
+  "nonprofit": 3
+ },
+ "wikimedia-foundation": {
+  "nonprofit": 6
+ },
+ "creative-commons": {
+  "nonprofit": 7
+ },
+ "internet-archive": {
+  "nonprofit": 8
+ },
+ "european-union": {
+  "nonprofit": 9
+ },
+ "ieee": {
+  "nonprofit": 10
+ },
+ "w3c": {
+  "nonprofit": 11
+ },
+ "gnu": {
+  "nonprofit": 12
+ },
+ "isro": {
+  "nonprofit": 13
+ },
+ "gofundme": {
+  "nonprofit": 14
+ },
+ "open-source-initiative": {
+  "nonprofit": 15
+ },
+ "unicode": {
+  "nonprofit": 16
+ },
+ "photoshop": {
+  "software": 2
+ },
+ "illustrator": {
+  "software": 3
+ },
+ "microsoft": {
+  "software": 4
+ },
+ "android": {
+  "software": 5
+ },
+ "docker": {
+  "software": 6
+ },
+ "git": {
+  "software": 7
+ },
+ "kubernetes": {
+  "software": 8
+ },
+ "wordpress": {
+  "software": 10
+ },
+ "amazon-web-services": {
+  "software": 11
+ },
+ "premiere": {
+  "software": 12
+ },
+ "after-effects": {
+  "software": 13
+ },
+ "indesign": {
+  "software": 14
+ },
+ "lightroom": {
+  "software": 15
+ },
+ "unity": {
+  "software": 16
+ },
+ "unreal-engine": {
+  "software": 17
+ },
+ "salesforce": {
+  "software": 18
+ },
+ "dropbox": {
+  "software": 19
+ },
+ "stack-overflow": {
+  "software": 20
+ }
+}

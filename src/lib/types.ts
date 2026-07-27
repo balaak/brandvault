@@ -17,6 +17,12 @@ export type Logo = {
   aliases: string[];
   sources: string[];
   variants: Variant[];
+  /** Search keywords describing what the brand is or does. */
+  tags?: string[];
+  /** Curated recognition tier: { categoryId: rank }, rank 1 = most essential. */
+  essential?: Record<string, number>;
+  /** Artwork is white-on-transparent; the tile must supply a dark backdrop. */
+  darkBg?: boolean;
 };
 
 export type Category = { id: string; label: string; count: number };

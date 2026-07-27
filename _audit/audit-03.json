@@ -1,0 +1,8 @@
+[
+  {
+    "sheet": "sheet-18.png",
+    "name": "gRPC",
+    "issue": "BLANK",
+    "note": "tile is ~99% empty white; only a tiny teal two-diamond fragment sits in the upper-left corner instead of the full gRPC mark. Ink coverage measured at 0.9% vs ~10-40% for normal tiles"
+  }
+]

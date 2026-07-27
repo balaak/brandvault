@@ -1,0 +1,14 @@
+[
+  {
+    "sheet": "sheet-25.png",
+    "name": "MailChimp",
+    "issue": "OUTDATED",
+    "note": "shows the pre-2018 full-colour Freddie mascot wearing the blue mail-carrier cap; Mailchimp's current mark is the simplified black Freddie face on Cavendish yellow"
+  },
+  {
+    "sheet": "sheet-26.png",
+    "name": "Materialize CSS",
+    "issue": "WRONG_BRAND",
+    "note": "pixel-identical to the adjacent 'Materialize' tile - that pink ribbon-wave M belongs to Materialize (materialize.com, the streaming database), not the MaterializeCSS front-end framework"
+  }
+]

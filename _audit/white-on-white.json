@@ -1,0 +1,32 @@
+[
+ {
+  "slug": "datatables",
+  "name": "DataTables",
+  "alt": "NONE"
+ },
+ {
+  "slug": "oauth",
+  "name": "OAuth",
+  "alt": "mono"
+ },
+ {
+  "slug": "ohmyzsh",
+  "name": "Ohmyzsh",
+  "alt": "mono"
+ },
+ {
+  "slug": "shotgrid",
+  "name": "Shotgrid",
+  "alt": "mono/wordmark"
+ },
+ {
+  "slug": "terramate",
+  "name": "Terramate",
+  "alt": "wordmark"
+ },
+ {
+  "slug": "yunohost",
+  "name": "YunoHost",
+  "alt": "mono"
+ }
+]
