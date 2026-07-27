@@ -70,7 +70,16 @@ export function search(query, { category, essential, limit = 20 } = {}) {
     scored.push([score, l]);
   }
 
-  scored.sort((a, b) => b[0] - a[0] || a[1].n.localeCompare(b[1].n));
+  // When the caller asked for essentials, curation rank is the answer they
+  // want — not textual similarity. Querying "ai" with essential_only would
+  // otherwise return Meta AI / Stability AI (the names containing "ai") and
+  // omit Claude entirely, which is the single most essential AI brand.
+  if (essential) {
+    const key = (l) => (category ? l.e?.[category] : Math.min(...Object.values(l.e ?? {}))) ?? 1e6;
+    scored.sort((a, b) => key(a[1]) - key(b[1]) || b[0] - a[0]);
+  } else {
+    scored.sort((a, b) => b[0] - a[0] || a[1].n.localeCompare(b[1].n));
+  }
   return scored.slice(0, limit).map(([, l]) => expand(l));
 }
 

@@ -27,12 +27,17 @@ const TOOLS = [
     inputSchema: {
       type: "object",
       properties: {
-        query: { type: "string", description: "Brand name or keyword, e.g. 'figma', 'stripe', 'netflix'" },
+        query: {
+          type: "string",
+          description:
+            "Brand name or keyword, e.g. 'figma', 'stripe', 'netflix'. OMIT this to browse — " +
+            "with category + essential_only and no query you get that category's curated list " +
+            "in rank order, which is what you want when building a logo wall.",
+        },
         category: { type: "string", description: "Optional category id — call list_categories for valid ids" },
         essential_only: { type: "boolean", description: "Only curated, widely-recognised brands" },
         limit: { type: "number", description: "Max results (default 20)" },
       },
-      required: ["query"],
     },
   },
   {
